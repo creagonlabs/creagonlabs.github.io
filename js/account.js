@@ -253,39 +253,76 @@
 
   /* ---------------- header and dialog ---------------- */
 
+  function avatarOf(name) {
+    return '<span class="account-avatar" aria-hidden="true">' +
+      esc((name.match(/[A-Za-z0-9]/) || ['P'])[0].toUpperCase()) + '</span>';
+  }
+
   function renderAccount() {
-    var host = document.getElementById('account');
-    if (!host) return;
-    if (!session) {
-      host.innerHTML = '<button class="account-open" type="button" id="signin-open" data-auth-open>Sign in</button>';
-      return;
-    }
-    var name = username();
-    host.innerHTML =
-      '<button class="account-name" type="button" id="account-name" aria-expanded="false" aria-haspopup="menu" aria-controls="account-menu">' +
-      '<span class="account-avatar" aria-hidden="true">' + esc((name.match(/[A-Za-z0-9]/) || ['P'])[0].toUpperCase()) + '</span>' +
-      '<span class="account-label">' + esc(name) + '</span></button>' +
-      '<div class="account-menu" id="account-menu" role="menu" hidden>' +
-      '<a role="menuitem" href="' + BASE + 'saved.html">My saves</a>' +
-      '<a role="menuitem" href="' + BASE + 'index.html#continue-section">Continue playing</a>' +
-      '<button role="menuitem" type="button" id="signout">Sign out</button>' +
-      '</div>';
+    var hosts = document.querySelectorAll('[data-account]');
+    Array.prototype.forEach.call(hosts, function (host) {
+      var panel = host.getAttribute('data-account') === 'panel';
+      if (!session) {
+        host.innerHTML = '<button class="account-open" type="button" data-auth-open>Sign in</button>';
+        return;
+      }
+      var name = username();
+      if (panel) {
+        host.innerHTML =
+          '<p class="panel-account-name">Signed in as <b>' + esc(name) + '</b></p>' +
+          '<a class="panel-link" href="' + BASE + 'saved.html">My saves</a>' +
+          '<a class="panel-link" href="' + BASE + 'index.html#continue-section">Continue playing</a>' +
+          '<button class="panel-link" type="button" data-signout>Sign out</button>';
+        return;
+      }
+      host.innerHTML =
+        '<button class="account-name" type="button" data-account-toggle aria-expanded="false" aria-haspopup="menu" aria-controls="account-menu">' +
+        avatarOf(name) + '<span class="account-label">' + esc(name) + '</span></button>' +
+        '<div class="account-menu" id="account-menu" role="menu" hidden>' +
+        '<a role="menuitem" href="' + BASE + 'saved.html">My saves</a>' +
+        '<a role="menuitem" href="' + BASE + 'index.html#continue-section">Continue playing</a>' +
+        '<button role="menuitem" type="button" data-signout>Sign out</button>' +
+        '</div>';
+    });
   }
 
   function closeMenu() {
-    var menu = document.getElementById('account-menu');
-    var btn = document.getElementById('account-name');
+    var menu = document.querySelector('.account-menu');
+    var btn = document.querySelector('[data-account-toggle]');
     if (menu) menu.hidden = true;
     if (btn) btn.setAttribute('aria-expanded', 'false');
   }
 
   function toggleMenu() {
-    var menu = document.getElementById('account-menu');
-    var btn = document.getElementById('account-name');
+    var menu = document.querySelector('.account-menu');
+    var btn = document.querySelector('[data-account-toggle]');
     if (!menu || !btn) return;
     var open = menu.hidden;
     menu.hidden = !open;
     btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  }
+
+  function closeMobileMenu() {
+    var panel = document.getElementById('mobile-menu');
+    var btn = document.getElementById('menu-open');
+    if (!panel) return;
+    panel.hidden = true;
+    if (btn) {
+      btn.setAttribute('aria-expanded', 'false');
+      btn.setAttribute('aria-label', 'Open menu');
+    }
+  }
+
+  function toggleMobileMenu() {
+    var panel = document.getElementById('mobile-menu');
+    var btn = document.getElementById('menu-open');
+    if (!panel) return;
+    var open = panel.hidden;
+    panel.hidden = !open;
+    if (btn) {
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    }
   }
 
   function authModal() { return document.getElementById('auth-modal'); }
@@ -376,6 +413,8 @@
   function afterSignIn(message) {
     renderAccount();
     closeAuth();
+    closeMenu();
+    closeMobileMenu();
     clearForms();
     toast(message || ('Signed in as ' + username()));
     ready = pushLocalSaves().then(loadSaves);
@@ -421,6 +460,7 @@
     var token = session ? session.access_token : '';
     signOutLocal();
     closeMenu();
+    closeMobileMenu();
     toast('Signed out.');
     if (token) {
       fetch(URL + '/auth/v1/logout', { method: 'POST', headers: { apikey: KEY, Authorization: 'Bearer ' + token } })
@@ -431,16 +471,20 @@
   document.addEventListener('click', function (e) {
     var t = e.target;
     if (!t || !t.closest) return;
+    var menuBtn = t.closest('#menu-open');
+    if (menuBtn) { e.preventDefault(); toggleMobileMenu(); return; }
     var opener = t.closest('[data-auth-open]');
-    if (opener) { e.preventDefault(); openAuth('signin'); return; }
+    if (opener) { e.preventDefault(); closeMobileMenu(); openAuth('signin'); return; }
     var closer = t.closest('[data-auth-close]');
     if (closer) { e.preventDefault(); closeAuth(); return; }
     var tab = t.closest('[data-auth-tab]');
     if (tab) { e.preventDefault(); setMode(tab.getAttribute('data-auth-tab')); return; }
-    var nameBtn = t.closest('#account-name');
+    var nameBtn = t.closest('[data-account-toggle]');
     if (nameBtn) { e.preventDefault(); toggleMenu(); return; }
-    if (t.closest('#signout')) { e.preventDefault(); signOut(); return; }
-    if (t.closest('#account-menu')) { closeMenu(); return; }
+    if (t.closest('[data-signout]')) { e.preventDefault(); signOut(); return; }
+    if (t.closest('#mobile-menu a')) { closeMobileMenu(); return; }
+    if (t.closest('.account-menu')) { closeMenu(); return; }
+    if (!t.closest('#mobile-menu')) closeMobileMenu();
     closeMenu();
   });
 
@@ -449,6 +493,7 @@
     var modal = authModal();
     if (modal && modal.classList.contains('open')) closeAuth();
     closeMenu();
+    closeMobileMenu();
   });
 
   var modal = authModal();
