@@ -32,7 +32,7 @@ const VIEW = { width: 1280, height: 720 };
 const BATCH_SIZE = 25;
 const COVERAGE_MIN = 0.25; // calibrated blank-frame line: Pig Game renders 10%, real games 26%+
 const SCROLL_SLOP = 32; // a few pixels of rounding is not a scroll
-const LOAD_TIMEOUT = 12000;
+const LOAD_TIMEOUT = 8000;
 const SPDX = new Set([
   'MIT', 'Apache-2.0', 'GPL-2.0', 'GPL-3.0', 'LGPL-2.1', 'LGPL-3.0', 'AGPL-3.0',
   'MPL-2.0', 'BSD-2-Clause', 'BSD-3-Clause', 'ISC', 'Unlicense', 'CC0-1.0',
@@ -162,7 +162,7 @@ function harness(url) {
 }
 
 async function shotOf(el) {
-  return Buffer.from(await withTimeout(el.screenshot({ type: 'png' }), 6000, 'did not paint a frame'));
+  return Buffer.from(await withTimeout(el.screenshot({ type: 'png' }), 5000, 'did not paint a frame'));
 }
 
 async function probe(page, game) {
@@ -244,15 +244,15 @@ async function probe(page, game) {
       );
       result.loadMs = Date.now() - started;
     } catch (e) {
-      result.reasons.push('did not finish loading in 12 seconds');
+      result.reasons.push('did not finish loading in 8 seconds');
     }
 
     // let the game start, then look until two frames in a row look the same
     frameEl = await page.$('#game-frame');
-    await new Promise((r) => setTimeout(r, 1500));
+    await new Promise((r) => setTimeout(r, 1200));
     if (frameEl) {
       let stableRuns = 0;
-      for (let i = 0; i < 7; i++) {
+      for (let i = 0; i < 4; i++) {
         const png = await shotOf(frameEl);
         const seen = analyse(png);
         if (bufA) {
@@ -262,13 +262,13 @@ async function probe(page, game) {
           result.motion = diff;
           if (stableRuns >= 1) {
             bufB = png; shotB = seen;
-            result.settleMs = 1500 + (i + 1) * 600;
+            result.settleMs = 1200 + (i + 1) * 500;
             break;
           }
         }
         bufA = png; shotA = seen;
-        if (i === 6) { bufB = png; shotB = seen; result.settleMs = 1500 + (i + 1) * 600; }
-        else await new Promise((r) => setTimeout(r, 600));
+        if (i === 3) { bufB = png; shotB = seen; result.settleMs = 1200 + (i + 1) * 500; }
+        else await new Promise((r) => setTimeout(r, 500));
       }
       if (!shotB) { bufB = bufA; shotB = shotA; }
     }
@@ -283,7 +283,7 @@ async function probe(page, game) {
             text: ((document.body && document.body.innerText) || '').slice(0, 400),
             canvases: document.querySelectorAll('canvas').length
           }));
-          waiting = /loading|please wait|initiali[sz]|starting|preparing/.test(String(sig.text).toLowerCase()) || sig.canvases > 0;
+          waiting = /loading|please wait|initiali[sz]|starting|preparing/.test(String(sig.text).toLowerCase());
         }
       } catch (e) { /* cross-origin read is still possible, this is only a hint */ }
       if (waiting) {
@@ -542,7 +542,7 @@ function recompute(proof, byId) {
       const t = Date.now();
       let result;
       try {
-        result = await withTimeout(probe(page, game), 30000, 'game did not answer');
+        result = await withTimeout(probe(page, game), 18000, 'game did not answer');
       } catch (e) {
         // a page that stopped answering can poison the whole browser: start a clean one
         await browser.close().catch(() => {});
@@ -564,7 +564,7 @@ function recompute(proof, byId) {
       log('  ' + (result.pass ? 'PASS' : 'FAIL') + ' ' + game.id + ' ' + Math.round((result.coverage || 0) * 100) + '% {score=' + result.score + '}' +
         (result.reasons.length ? ' :: ' + result.reasons.join('; ') : '') + ' (' + Math.round((Date.now() - t) / 100) / 10 + 's)');
       await withTimeout(page.goto('about:blank'), 5000, 'blank').catch(() => {});
-      await new Promise((r) => setTimeout(r, 150));
+      await new Promise((r) => setTimeout(r, 50));
     }
 
     await page.close().catch(() => {});

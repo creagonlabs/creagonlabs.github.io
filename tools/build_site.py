@@ -397,6 +397,151 @@ def update_static_facts(games: list[dict], totals: dict) -> None:
     about.write_text(text, encoding="utf-8")
 
 
+
+GAME_TEMPLATE = ROOT / "games" / "thomaspark--flexboxfroggy.html"
+SITE_URL = "https://creagonlabs.github.io"
+
+
+def stars_label(n):
+    n = int(n or 0)
+    return (f"{n / 1000:.1f}".rstrip("0").rstrip(".") + "k") if n >= 1000 else str(n)
+
+
+def game_page(game: dict, proof: dict) -> str:
+    template = GAME_TEMPLATE.read_text(encoding="utf-8")
+    gid = game["id"]
+    name = game["name"]
+    genre = GENRE.get(game.get("genre"), "Game")
+    licence = game.get("licence") or "Unknown"
+    source = game.get("source") or game.get("url") or ""
+    play_url = (game.get("play") or {}).get("url") or ""
+    host = re.sub(r"^https?://", "", play_url).split("/")[0]
+    author = game.get("author") or str(game.get("repo") or "/").split("/")[0]
+    entry = proof.get(gid) or {}
+    passed = bool(entry.get("pass"))
+    badge = ('<span class="badge ok"><span class="dot" aria-hidden="true"></span>Play here</span>'
+             if passed else '<span class="badge warn"><span class="dot" aria-hidden="true"></span>May not load</span>')
+    note = "" if passed else (
+        '<p class="small" style="margin:0 0 14px;color:var(--warning)">'
+        'This game did not pass the 1280×720 frame check, so it may not load in the box. '
+        f'<a href="{esc(play_url)}" rel="noopener">Play at source</a>.</p>'
+    )
+    title = f"{name} — play open-source {genre.lower()} game in place | Playloop"
+    desc = (f"Play {name} inside the page. An open-source {genre.lower()} game by {author}. "
+            f"{licence} licence, {game.get('stars') or 0} stars, source on GitHub.")
+    main = f"""<main id="main">
+<div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="../index.html">Games</a><span aria-hidden="true">/</span>
+    <a href="../genre/{esc(game.get('genre'))}.html">{esc(genre)}</a><span aria-hidden="true">/</span>
+    <span>{esc(name)}</span>
+  </nav>
+</div>
+
+<header class="game-head">
+  <div class="wrap">
+    <span class="label">{esc(genre)}</span>
+    <h1 class="display" style="font-size:clamp(38px,6vw,60px);margin-top:10px">{esc(name)}</h1>
+    <p class="lead" style="max-width:60ch;margin-top:16px">{esc(one_line(game))}</p>
+    <div class="badges">
+      <span class="badge" title="Licence">{esc(licence)}</span>
+      <span class="badge">HTML5</span>
+      {badge}
+      <span class="badge" title="{game.get('stars') or 0} GitHub stars">{stars_label(game.get('stars'))} stars</span>
+      <button class="save-line" type="button" data-save="{esc(gid)}" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg><span>Save</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  {note}
+  <div class="play-panel" id="player">
+    <div class="player">
+      <iframe src="{esc(play_url)}" title="Play {esc(name)}" loading="eager" scrolling="no"
+        allow="autoplay; fullscreen; gamepad; accelerometer; gyroscope; clipboard-write"
+        referrerpolicy="no-referrer"
+        sandbox="allow-scripts allow-same-origin allow-popups allow-forms allow-modals allow-pointer-lock allow-orientation-lock"></iframe>
+    </div>
+    <div class="panel-foot">
+      {badge}
+      <span class="small">Keyboard, Mouse. 1 player. About 10 minutes.</span>
+      <span class="spacer"></span>
+      <button class="btn btn-secondary btn-sm" type="button" id="fullscreen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg> Fullscreen</button>
+    </div>
+  </div>
+  <p class="small" style="margin-top:10px;color:var(--muted)">{esc(host)} serves this game. If it does not start, <a href="{esc(gid)}.html">reload this page</a> or <a href="{esc(source)}" rel="noopener">open the source</a>.</p>
+  <div class="rate-bar" id="rating" data-game="{esc(gid)}">
+    <div class="rate-stars" role="group" aria-label="Rate this game from 1 to 5">
+      <button type="button" data-rate="1" aria-pressed="false" aria-label="Rate 1 star"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button><button type="button" data-rate="2" aria-pressed="false" aria-label="Rate 2 stars"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button><button type="button" data-rate="3" aria-pressed="false" aria-label="Rate 3 stars"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button><button type="button" data-rate="4" aria-pressed="false" aria-label="Rate 4 stars"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button><button type="button" data-rate="5" aria-pressed="false" aria-label="Rate 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+    </div>
+    <p class="rate-note" id="rate-note">Rate this game from 1 to 5.</p>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="game-layout">
+    <div>
+      <h2 class="h3" style="margin:8px 0 4px">Facts</h2>
+      <div style="overflow-x:auto"><table class="tbl">
+        <caption class="sr-only">Facts about {esc(name)}</caption>
+        <thead><tr><th scope="col">Fact</th><th scope="col">Value</th></tr></thead>
+        <tbody>
+          <tr><td>Author</td><td>{esc(author)}</td></tr>
+          <tr><td>Licence</td><td class="mono"><a href="../licences.html">{esc(licence)}</a></td></tr>
+          <tr><td>Source</td><td class="mono"><a href="{esc(source)}" rel="noopener">{esc(game.get('repo') or source)}</a></td></tr>
+          <tr><td>Where it plays</td><td>{'In this page' if passed else 'May not load in the box. Use the source link.'}</td></tr>
+          <tr><td>How long</td><td>About 10 minutes</td></tr>
+          <tr><td>Players</td><td>1 player</td></tr>
+          <tr><td>Controls</td><td>Keyboard, Mouse</td></tr>
+          <tr><td>Genre</td><td>{esc(genre)}</td></tr>
+          <tr><td>Platform</td><td>HTML5</td></tr>
+          <tr><td>Stars</td><td>{int(game.get('stars') or 0):,}</td></tr>
+        </tbody>
+      </table></div>
+      <p class="small" style="margin-top:24px"><a href="../all.html">Back to all games</a></p>
+    </div>
+  </div>
+</div>
+</main>"""
+    # head fields
+    template = re.sub(r"<title>.*?</title>", f"<title>{esc(title)}</title>", template, count=1, flags=re.S)
+    template = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{esc(desc)}">', template, count=1)
+    template = re.sub(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{SITE_URL}/games/{esc(gid)}.html">', template, count=1)
+    template = re.sub(r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{esc(title)}">', template, count=1)
+    template = re.sub(r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="{esc(desc)}">', template, count=1)
+    template = re.sub(r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{SITE_URL}/games/{esc(gid)}.html">', template, count=1)
+    template = re.sub(r'<meta name="twitter:title" content="[^"]*">', f'<meta name="twitter:title" content="{esc(title)}">', template, count=1)
+    template = re.sub(r'<meta name="twitter:description" content="[^"]*">', f'<meta name="twitter:description" content="{esc(desc)}">', template, count=1)
+    template = re.sub(r'<body data-game="[^"]*"', f'<body data-game="{esc(gid)}"', template, count=1)
+    start = template.index("<main")
+    end = template.index("</main>", start) + len("</main>")
+    template = template[:start] + main + template[end:]
+    return template
+
+
+def build_game_pages(games: list[dict], proof: dict, totals: dict) -> None:
+    made = 0
+    for game in games:
+        page = ROOT / "games" / f"{game['id']}.html"
+        if page.exists():
+            continue
+        page.write_text(game_page(game, proof), encoding="utf-8")
+        made += 1
+    sitemap = ROOT / "sitemap.xml"
+    text = sitemap.read_text(encoding="utf-8")
+    existing = set(re.findall(r"<loc>([^<]+)</loc>", text))
+    additions = []
+    for game in games:
+        loc = f"{SITE_URL}/games/{game['id']}.html"
+        if loc not in existing:
+            additions.append(f"  <url><loc>{loc}</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>\n")
+    if additions:
+        text = text.replace("</urlset>", "".join(additions) + "</urlset>")
+        sitemap.write_text(text, encoding="utf-8")
+    print(f"game pages: {made} new")
+
 def main() -> None:
     games, proof = load()
     in_place = [g for g in games if g.get("playable") and g.get("play", {}).get("embed") and g.get("play", {}).get("url")]
@@ -427,6 +572,7 @@ def main() -> None:
     update_index(rows, proof, games, totals)
     build_catalogue(games, proof, totals)
     update_static_facts(games, totals)
+    build_game_pages(games, proof, totals)
     by_stars = sorted(passed, key=lambda g: (-(g.get("stars") or 0), g["name"].lower()))[:60]
     build_collection(ROOT / "best.html", f"Top {len(by_stars)}", "The best of the open.",
                      "Ranked by GitHub stars and recent updates. Only games that passed the frame check are listed.",

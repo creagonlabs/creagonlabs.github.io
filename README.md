@@ -1,6 +1,6 @@
 # Playloop
 
-**1,362 open-source games. 888 open on the author's own site. An in-place game reaches the home page only after it passes a real frame check.**
+**2,458 open-source games. 487 are proven to play in the page, 888 open on the author's own site, and every in-place game carries a gate verdict.**
 
 Live site: <https://creagonlabs.github.io>
 
