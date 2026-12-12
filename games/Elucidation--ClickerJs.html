@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Clicker game — play open-source simulation game in place | Playloop</title>
-<meta name="description" content="Play Clicker game inside the page. An open-source simulation game by Elucidation. Apache-2.0 licence, 30 stars, source on GitHub.">
+<title>Clicker game — play open-source simulation game at source | Playloop</title>
+<meta name="description" content="Play Clicker game on elucidation.github.io in a new tab. An open-source simulation game by Elucidation. Apache-2.0 licence, 30 stars, source on GitHub.">
 <link rel="canonical" href="https://creagonlabs.github.io/games/Elucidation--ClickerJs.html">
 <meta name="theme-color" content="#0B0B0C">
 <meta name="color-scheme" content="dark light">
 <meta property="og:site_name" content="Playloop">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Clicker game — play open-source simulation game in place | Playloop">
-<meta property="og:description" content="Play Clicker game inside the page. An open-source simulation game by Elucidation. Apache-2.0 licence, 30 stars, source on GitHub.">
+<meta property="og:title" content="Clicker game — play open-source simulation game at source | Playloop">
+<meta property="og:description" content="Play Clicker game on elucidation.github.io in a new tab. An open-source simulation game by Elucidation. Apache-2.0 licence, 30 stars, source on GitHub.">
 <meta property="og:url" content="https://creagonlabs.github.io/games/Elucidation--ClickerJs.html">
 <meta property="og:image" content="https://creagonlabs.github.io/assets/og-cover.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Clicker game — play open-source simulation game in place | Playloop">
-<meta name="twitter:description" content="Play Clicker game inside the page. An open-source simulation game by Elucidation. Apache-2.0 licence, 30 stars, source on GitHub.">
+<meta name="twitter:title" content="Clicker game — play open-source simulation game at source | Playloop">
+<meta name="twitter:description" content="Play Clicker game on elucidation.github.io in a new tab. An open-source simulation game by Elucidation. Apache-2.0 licence, 30 stars, source on GitHub.">
 <meta name="twitter:image" content="https://creagonlabs.github.io/assets/og-cover.png">
 <link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="../assets/app-icon-1024.png">
@@ -133,7 +133,7 @@
     <div class="badges">
       <span class="badge" title="Licence">Apache-2.0</span>
       <span class="badge">HTML5</span>
-      <span class="badge ok"><span class="dot" aria-hidden="true"></span>Play here</span>
+      <span class="badge off"><span class="dot" aria-hidden="true"></span>Plays off site</span>
       <span class="badge" title="30 GitHub stars">30 stars</span>
       <button class="save-line" type="button" data-save="Elucidation--ClickerJs" aria-pressed="false">
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg><span>Save</span>
@@ -144,20 +144,21 @@
 
 <div class="wrap">
   <div class="play-panel" id="player">
-    <div class="player">
-      <iframe src="http://elucidation.github.io/ClickerJs" title="Play Clicker game" loading="eager"
-        allow="autoplay; fullscreen; gamepad; accelerometer; gyroscope; clipboard-write"
-        referrerpolicy="no-referrer"
-        sandbox="allow-scripts allow-same-origin allow-popups allow-forms allow-modals allow-pointer-lock allow-orientation-lock"></iframe>
+    <div class="offsite-panel">
+      <span class="badge off"><span class="dot" aria-hidden="true"></span>Plays off site</span>
+      <h2 style="font-size:clamp(22px,3vw,28px);letter-spacing:-.03em;margin-top:12px">Play Clicker game on elucidation.github.io</h2>
+      <p class="small muted" style="max-width:52ch">This game does not allow our page to load it in a frame. The button opens the game on
+the author's own site in a new tab. Nothing is downloaded or copied here.</p>
+      <a class="btn btn-primary" href="https://elucidation.github.io/ClickerJs" target="_blank" rel="noopener">Play at source ↗</a>
     </div>
     <div class="panel-foot">
-      <span class="badge ok"><span class="dot" aria-hidden="true"></span>Play here</span>
+      <span class="badge off"><span class="dot" aria-hidden="true"></span>Plays off site</span>
       <span class="small">Keyboard. 1 player. About 5 minutes.</span>
       <span class="spacer"></span>
-      <button class="btn btn-secondary btn-sm" type="button" id="fullscreen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg> Fullscreen</button>
+      
     </div>
   </div>
-  <p class="small" style="margin-top:10px;color:var(--muted)">elucidation.github.io serves this game. If it does not start, <a href="Elucidation--ClickerJs.html">reload this page</a>.</p>
+  <p class="small" style="margin-top:10px;color:var(--muted)">Play at source is hosted by elucidation.github.io. The Apache-2.0 licence applies there.</p>
   <div class="rate-bar" id="rating" data-game="Elucidation--ClickerJs">
     <div class="rate-stars" role="group" aria-label="Rate this game from 1 to 5">
       <button type="button" data-rate="1" aria-pressed="false" aria-label="Rate 1 star"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button><button type="button" data-rate="2" aria-pressed="false" aria-label="Rate 2 stars"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button><button type="button" data-rate="3" aria-pressed="false" aria-label="Rate 3 stars"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button><button type="button" data-rate="4" aria-pressed="false" aria-label="Rate 4 stars"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button><button type="button" data-rate="5" aria-pressed="false" aria-label="Rate 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
@@ -177,7 +178,7 @@
     <tr><td>Author</td><td><a href="https://github.com/Elucidation" rel="noopener">Elucidation</a></td></tr>
     <tr><td>Licence</td><td class="mono"><a href="../licences.html">Apache-2.0</a></td></tr>
     <tr><td>Source</td><td class="mono"><a href="https://github.com/Elucidation/ClickerJs" rel="noopener">Elucidation/ClickerJs ↗</a></td></tr>
-    <tr><td>Where it plays</td><td>In this page</td></tr>
+    <tr><td>Where it plays</td><td>On the author's site (new tab)</td></tr>
     <tr><td>Last updated</td><td>unknown</td></tr>
     <tr><td>How long</td><td>5 to 20 minutes</td></tr>
     <tr><td>Players</td><td>1 player</td></tr>
@@ -269,13 +270,7 @@
   </div>
 </article></div>
 
-      <h2 class="h3" style="margin:40px 0 8px">Embed this game</h2>
-      <p class="small muted" style="margin-bottom:12px">elucidation.github.io allows framing, so the game can sit inside another page.</p>
-      <div class="code">
-        <div class="bar"><span>embed.html</span><button type="button" data-copy>Copy</button></div>
-        <pre>&lt;iframe src=&quot;http://elucidation.github.io/ClickerJs&quot; width=&quot;960&quot; height=&quot;540&quot; loading=&quot;lazy&quot; allowfullscreen title=&quot;Clicker game&quot;&gt;&lt;/iframe&gt;</pre>
-      </div>
-      <p class="small muted" style="margin-top:10px">Keep the author's credit. The Apache-2.0 licence still applies.</p>
+      
 
       <div class="prose" style="margin-top:40px">
         <h2>About Clicker game</h2>

@@ -1517,3 +1517,74 @@ details p { color: var(--muted); font-size: 15px; margin-top: 10px; }
 .all-list li { flex-wrap: wrap; }
 .all-list li > a { min-width: 0; overflow-wrap: anywhere; }
 .all-list .tail { white-space: normal; }
+/* ---------- filter dropdowns (no native selects) ---------- */
+
+.filter-wrap { position: relative; min-width: 0; }
+.filter { position: relative; gap: 8px; padding-right: 26px; }
+.filter .filter-name { color: var(--muted); }
+.filter .filter-value { color: var(--text); }
+.filter[aria-expanded="true"] { color: var(--text); border-color: var(--text); }
+.filter[data-filter]::after {
+  content: "";
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  width: 5px;
+  height: 5px;
+  border-right: 1px solid var(--muted);
+  border-bottom: 1px solid var(--muted);
+  transform: translateY(-70%) rotate(45deg);
+  pointer-events: none;
+}
+.filter[data-filter][aria-expanded="true"]::after { border-color: var(--text); }
+
+.filter-list {
+  position: absolute;
+  left: 0;
+  top: calc(100% + 6px);
+  z-index: 60;
+  min-width: 180px;
+  width: max-content;
+  max-width: min(320px, calc(100vw - 24px));
+  max-height: min(320px, 55vh);
+  overflow: auto;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-md);
+  box-shadow: var(--shadow-2);
+}
+.filter-list[hidden] { display: none; }
+.filter-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: var(--r-sm);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.2;
+  letter-spacing: 0;
+  text-transform: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.filter-list li:hover,
+.filter-list li[data-active="true"] {
+  background: var(--surface-3);
+  background: color-mix(in srgb, var(--line-strong) 45%, transparent);
+}
+.filter-list li[aria-selected="true"] { background: var(--surface-2); }
+.filter-list li[aria-selected="true"]::after {
+  content: "";
+  width: 9px;
+  height: 5px;
+  margin-left: auto;
+  border-left: 1.5px solid var(--muted);
+  border-bottom: 1.5px solid var(--muted);
+  transform: rotate(-45deg) translateY(-2px);
+}
+.filter-list:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
