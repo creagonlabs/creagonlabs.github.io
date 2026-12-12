@@ -672,6 +672,13 @@
     ready.then(function () { logPlay(game); });
   }
 
+  if (session) {
+    document.documentElement.classList.add('account-syncing');
+    var unsync = function () { document.documentElement.classList.remove('account-syncing'); };
+    ready.then(unsync, unsync);
+    setTimeout(unsync, 8000);
+  }
+
   window.Playloop = {
     savedIds: savedIds,
     isSaved: isSaved,

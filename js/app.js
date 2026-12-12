@@ -276,6 +276,22 @@
     });
   });
 
+  /* ---------------- search clear ---------------- */
+
+  Array.prototype.forEach.call(document.querySelectorAll('form.search'), function (form) {
+    var input = form.querySelector('input[name="q"]');
+    var clear = form.querySelector('[data-search-clear]');
+    if (!input || !clear) return;
+    function sync() { clear.hidden = !input.value; }
+    input.addEventListener('input', sync);
+    clear.addEventListener('click', function () {
+      input.value = '';
+      input.dispatchEvent(new Event('input', { bubbles: true }));
+      input.focus();
+    });
+    sync();
+  });
+
   /* ---------------- game data ---------------- */
 
   var gamesPromise = null;
@@ -383,6 +399,16 @@
   function renderCards(list, host, base) {
     host.innerHTML = list.map(function (g) { return card(g, base || ''); }).join('');
     syncSaveButtons();
+  }
+
+  function skeletons(host, count) {
+    if (!host) return;
+    var one = '<article class="card is-skeleton" aria-hidden="true">' +
+      '<div class="shot sk" style="border-radius:0"></div>' +
+      '<div class="body"><span class="sk" style="height:18px;width:72%"></span>' +
+      '<span class="sk" style="height:12px;width:94%"></span>' +
+      '<span class="sk" style="height:12px;width:38%;margin-top:10px"></span></div></article>';
+    host.innerHTML = new Array(count + 1).join(one);
   }
 
   /* ---------------- random game (R) ---------------- */
@@ -766,6 +792,7 @@
       }
     });
 
+    skeletons(grid, 8);
     loadGames().then(function (data) {
       all = data;
       readUrl();
@@ -832,6 +859,7 @@
   var savedGrid = document.getElementById('saved-grid');
   if (savedGrid) {
     var emptyState = document.getElementById('saved-empty');
+    skeletons(savedGrid, 4);
     function renderSaved() {
       loadGames().then(function (games) {
         var ids = savedIds();
