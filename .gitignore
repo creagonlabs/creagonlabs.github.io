@@ -1,4 +1,5 @@
 node_modules/
 libs/
 .quality/
+__pycache__/
 *.log
