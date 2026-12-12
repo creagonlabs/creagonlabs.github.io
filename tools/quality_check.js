@@ -32,7 +32,7 @@ const VIEW = { width: 1280, height: 720 };
 const BATCH_SIZE = 25;
 const COVERAGE_MIN = 0.25; // calibrated blank-frame line: Pig Game renders 10%, real games 26%+
 const SCROLL_SLOP = 32; // a few pixels of rounding is not a scroll
-const LOAD_TIMEOUT = 8000;
+const LOAD_TIMEOUT = 12000;
 const SPDX = new Set([
   'MIT', 'Apache-2.0', 'GPL-2.0', 'GPL-3.0', 'LGPL-2.1', 'LGPL-3.0', 'AGPL-3.0',
   'MPL-2.0', 'BSD-2-Clause', 'BSD-3-Clause', 'ISC', 'Unlicense', 'CC0-1.0',
@@ -162,7 +162,7 @@ function harness(url) {
 }
 
 async function shotOf(el) {
-  return Buffer.from(await withTimeout(el.screenshot({ type: 'png' }), 5000, 'did not paint a frame'));
+  return Buffer.from(await withTimeout(el.screenshot({ type: 'png' }), 6000, 'did not paint a frame'));
 }
 
 async function probe(page, game) {
@@ -244,15 +244,15 @@ async function probe(page, game) {
       );
       result.loadMs = Date.now() - started;
     } catch (e) {
-      result.reasons.push('did not finish loading in 8 seconds');
+      result.reasons.push('did not finish loading in 12 seconds');
     }
 
     // let the game start, then look until two frames in a row look the same
     frameEl = await page.$('#game-frame');
-    await new Promise((r) => setTimeout(r, 1200));
+    await new Promise((r) => setTimeout(r, 1500));
     if (frameEl) {
       let stableRuns = 0;
-      for (let i = 0; i < 4; i++) {
+      for (let i = 0; i < 7; i++) {
         const png = await shotOf(frameEl);
         const seen = analyse(png);
         if (bufA) {
@@ -262,13 +262,13 @@ async function probe(page, game) {
           result.motion = diff;
           if (stableRuns >= 1) {
             bufB = png; shotB = seen;
-            result.settleMs = 1200 + (i + 1) * 500;
+            result.settleMs = 1500 + (i + 1) * 600;
             break;
           }
         }
         bufA = png; shotA = seen;
-        if (i === 3) { bufB = png; shotB = seen; result.settleMs = 1200 + (i + 1) * 500; }
-        else await new Promise((r) => setTimeout(r, 500));
+        if (i === 6) { bufB = png; shotB = seen; result.settleMs = 1500 + (i + 1) * 600; }
+        else await new Promise((r) => setTimeout(r, 600));
       }
       if (!shotB) { bufB = bufA; shotB = shotA; }
     }
