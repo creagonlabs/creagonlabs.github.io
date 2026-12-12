@@ -140,7 +140,10 @@
 
   /* ---------------- favourites ---------------- */
 
-  function savedIds() { return read(SAVED_KEY); }
+  function savedIds() {
+    if (window.Playloop && Playloop.savedIds) return Playloop.savedIds();
+    return read(SAVED_KEY);
+  }
 
   function isSaved(id) { return savedIds().indexOf(id) !== -1; }
 
@@ -165,6 +168,7 @@
     e.preventDefault();
     e.stopPropagation();
     var id = btn.getAttribute('data-save');
+    if (window.Playloop && Playloop.toggleSave) { Playloop.toggleSave(id); return; }
     var saved = savedIds();
     var at = saved.indexOf(id);
     if (at === -1) {
@@ -626,6 +630,7 @@
       readUrl();
       render(true);
       renderRecent();
+      renderContinue();
     }).catch(function (err) {
       els.count.textContent = 'Could not load the game list.';
       grid.innerHTML = '<div class="empty"><b>The catalogue did not load.</b>' +
@@ -661,6 +666,24 @@
     }
 
     document.addEventListener('playloop:saved', function () { /* stars already synced */ });
+
+    /* continue playing: the signed-in person's last games, hidden otherwise */
+    function renderContinue() {
+      var section = document.getElementById('continue-section');
+      var host = document.getElementById('continue-grid');
+      if (!section || !host || !window.Playloop || !Playloop.continueGames) return;
+      Playloop.continueGames(6).then(function (ids) {
+        if (!ids || !ids.length) return;
+        var list = ids.map(function (id) {
+          return all.filter(function (g) { return g.id === id; })[0];
+        }).filter(Boolean);
+        if (!list.length) return;
+        host.innerHTML = list.map(function (g) { return card(g); }).join('');
+        syncSaveButtons();
+        section.hidden = false;
+      }).catch(function () { /* stays hidden */ });
+    }
+    document.addEventListener('playloop:account', renderContinue);
   }
 
   /* ---------------- saved page ---------------- */
