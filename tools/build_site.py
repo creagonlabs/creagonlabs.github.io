@@ -515,6 +515,24 @@ def game_page(game: dict, proof: dict) -> str:
     template = re.sub(r'<meta name="twitter:title" content="[^"]*">', f'<meta name="twitter:title" content="{esc(title)}">', template, count=1)
     template = re.sub(r'<meta name="twitter:description" content="[^"]*">', f'<meta name="twitter:description" content="{esc(desc)}">', template, count=1)
     template = re.sub(r'<body data-game="[^"]*"', f'<body data-game="{esc(gid)}"', template, count=1)
+    owner = str(game.get('repo') or '').split('/')[0]
+    ld = {
+        '@context': 'https://schema.org',
+        '@type': 'VideoGame',
+        'name': name,
+        'url': f'{SITE_URL}/games/{gid}.html',
+        'author': {'@type': 'Person', 'name': author, 'url': f'https://github.com/{owner}' if owner else source},
+        'genre': genre,
+        'gamePlatform': ['Web browser'],
+        'applicationCategory': 'Game',
+        'operatingSystem': 'Any',
+        'isAccessibleForFree': True,
+        'license': f'https://spdx.org/licenses/{licence}.html' if licence != 'Unknown' else source,
+        'codeRepository': source,
+    }
+    template = re.sub(r'<script type="application/ld\+json">.*?</script>',
+                      lambda _m: '<script type="application/ld+json">\n' + json.dumps(ld, ensure_ascii=False, indent=1) + '\n</script>',
+                      template, count=1, flags=re.S)
     start = template.index("<main")
     end = template.index("</main>", start) + len("</main>")
     template = template[:start] + main + template[end:]
@@ -525,7 +543,8 @@ def build_game_pages(games: list[dict], proof: dict, totals: dict) -> None:
     made = 0
     for game in games:
         page = ROOT / "games" / f"{game['id']}.html"
-        if page.exists():
+        # Pages shipped before the hunt batch are hand-built; only rebuild the batch pages.
+        if page.exists() and "hunt_genre" not in game:
             continue
         page.write_text(game_page(game, proof), encoding="utf-8")
         made += 1

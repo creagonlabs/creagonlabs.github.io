@@ -3,7 +3,7 @@
   "viewport": "1280x720",
   "coverageMin": 0.25,
   "scrollSlop": 32,
-  "updated": "2026-12-12T23:16:34.621Z",
+  "updated": "2026-12-12T23:25:46.256Z",
   "batches": [
     {
       "n": 1,
@@ -3900,6 +3900,58 @@
         "rollingstorms-wave-field",
         "js13kgames-we-fight-back"
       ]
+    },
+    {
+      "n": 64,
+      "started": "2026-12-12T23:24:55.504Z",
+      "finished": "2026-12-12T23:25:03.489Z",
+      "promise": "one browser, one page, 25 games",
+      "checked": [
+        "khansaad1275-termux-games"
+      ],
+      "passed": [],
+      "failed": [
+        "khansaad1275-termux-games"
+      ]
+    },
+    {
+      "n": 65,
+      "started": "2026-12-12T23:25:03.832Z",
+      "finished": "2026-12-12T23:25:20.881Z",
+      "promise": "one browser, one page, 25 games",
+      "checked": [
+        "leimao-console-snake"
+      ],
+      "passed": [],
+      "failed": [
+        "leimao-console-snake"
+      ]
+    },
+    {
+      "n": 66,
+      "started": "2026-12-12T23:25:21.196Z",
+      "finished": "2026-12-12T23:25:36.023Z",
+      "promise": "one browser, one page, 25 games",
+      "checked": [
+        "kol-mm-naiwa"
+      ],
+      "passed": [
+        "kol-mm-naiwa"
+      ],
+      "failed": []
+    },
+    {
+      "n": 67,
+      "started": "2026-12-12T23:25:36.407Z",
+      "finished": "2026-12-12T23:25:46.256Z",
+      "promise": "one browser, one page, 25 games",
+      "checked": [
+        "misstery13-syncopation"
+      ],
+      "passed": [
+        "misstery13-syncopation"
+      ],
+      "failed": []
     }
   ],
   "games": {
@@ -27274,10 +27326,9 @@
       "id": "khansaad1275-termux-games",
       "url": "https://www.learntermux.tech/2020/02/Termux-Games-Script.html",
       "viewport": "1280x720",
-      "checked": "2026-12-12T22:12:19.596Z",
+      "checked": "2026-12-12T23:25:03.163Z",
       "pass": false,
       "reasons": [
-        "did not finish loading in 8 seconds",
         "needs a scroll at 1280x720"
       ],
       "coverage": 0.5208,
@@ -27294,20 +27345,20 @@
       "httpStatus": 200,
       "finalUrl": "https://www.learntermux.tech/2020/02/Termux-Games-Script.html",
       "title": "How to install Termux-Games Script 🎮📑",
-      "loadMs": null,
+      "loadMs": 3926,
       "stable": true,
       "screenshot": ".quality/shots/khansaad1275-termux-games.png",
-      "score": 50,
+      "score": 55,
       "parts": {
         "coverage": 0.5208,
         "proof": 0,
         "licence": 1,
         "description": 1,
         "popularity": 0.7705846203519181,
-        "speed": 0
+        "speed": 0.5
       },
       "motion": 0,
-      "settleMs": 2200,
+      "settleMs": 2700,
       "ink": 0.3656,
       "colours": 630,
       "background": "#ffffff",
@@ -28159,15 +28210,20 @@
       "id": "leimao-console-snake",
       "url": "https://leimao.github.io/project/Console-Snake/",
       "viewport": "1280x720",
-      "checked": "2026-12-12T22:13:52.309Z",
+      "checked": "2026-12-12T23:25:20.533Z",
       "pass": false,
       "reasons": [
-        "did not finish loading in 8 seconds",
+        "did not finish loading in 12 seconds",
+        "nearly empty: content covers 23% of the frame",
         "needs a scroll at 1280x720"
       ],
-      "coverage": 0.3194,
+      "coverage": 0.2292,
       "visible": true,
-      "consoleErrors": [],
+      "consoleErrors": [
+        "Unexpected token ';'",
+        "SecurityError: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
+        "Cannot set property Package of #<Object> which has only a getter"
+      ],
       "frameEscape": false,
       "needsScroll": true,
       "pluginPrompt": false,
@@ -28179,9 +28235,9 @@
       "loadMs": null,
       "stable": true,
       "screenshot": ".quality/shots/leimao-console-snake.png",
-      "score": 38,
+      "score": 34,
       "parts": {
-        "coverage": 0.3194,
+        "coverage": 0.2292,
         "proof": 0,
         "licence": 1,
         "description": 0.6,
@@ -28189,9 +28245,9 @@
         "speed": 0
       },
       "motion": 0.0001,
-      "settleMs": 2200,
-      "ink": 0.0695,
-      "colours": 526,
+      "settleMs": 2700,
+      "ink": 0.0668,
+      "colours": 528,
       "background": "#ffffff",
       "textSample": "LEI MAO'S LOG BOOK CURRICULUM BLOG ARTICLES PROJECTS PUBLICATIONS READINGS LIFE ESSAY PHOTOGRAPHY ARCHIVES CATEGORIES TAGS FAQS Console Snake Game 12-15-2019 12",
       "canvas": 0,
@@ -47170,11 +47226,9 @@
       "id": "kol-mm-naiwa",
       "url": "https://game.zhihui.ink/naiwa/",
       "viewport": "1280x720",
-      "checked": "2026-12-12T22:45:02.316Z",
-      "pass": false,
-      "reasons": [
-        "did not finish loading in 8 seconds"
-      ],
+      "checked": "2026-12-12T23:25:35.804Z",
+      "pass": true,
+      "reasons": [],
       "coverage": 0.8403,
       "visible": true,
       "consoleErrors": [],
@@ -47186,20 +47240,20 @@
       "httpStatus": 200,
       "finalUrl": "https://game.zhihui.ink/naiwa/",
       "title": "奶蛙的结合 · 池塘奇遇",
-      "loadMs": null,
+      "loadMs": 10262,
       "stable": true,
       "screenshot": ".quality/shots/kol-mm-naiwa.png",
-      "score": 44,
+      "score": 66,
       "parts": {
         "coverage": 0.8403,
-        "proof": 0,
+        "proof": 1,
         "licence": 1,
         "description": 0.2,
         "popularity": 0.1590404182398875,
-        "speed": 0
+        "speed": 0.2
       },
       "motion": 0,
-      "settleMs": 2200,
+      "settleMs": 2700,
       "ink": 0.7224,
       "colours": 1603,
       "background": "#fff6e5",
@@ -49130,37 +49184,42 @@
       "id": "misstery13-syncopation",
       "url": "https://syncopation-eight.vercel.app/",
       "viewport": "1280x720",
-      "checked": "2026-12-12T22:48:32.486Z",
-      "pass": false,
-      "reasons": [
-        "did not finish loading in 8 seconds",
-        "the game frame disappeared",
-        "nearly empty: content covers 0% of the frame",
-        "no visible game"
+      "checked": "2026-12-12T23:25:46.052Z",
+      "pass": true,
+      "reasons": [],
+      "coverage": 1,
+      "visible": true,
+      "consoleErrors": [
+        "SecurityError: Failed to read the 'localStorage' property from 'Window': Access is denied for this document."
       ],
-      "coverage": 0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": true,
+      "frameEscape": false,
       "needsScroll": false,
       "pluginPrompt": false,
       "errorPage": false,
       "download": false,
-      "httpStatus": null,
-      "finalUrl": "",
-      "title": "",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 22,
+      "httpStatus": 200,
+      "finalUrl": "https://syncopation-eight.vercel.app/",
+      "title": "Syncopation - Menú Principal",
+      "loadMs": 743,
+      "stable": false,
+      "screenshot": ".quality/shots/misstery13-syncopation.png",
+      "score": 87,
       "parts": {
-        "coverage": 0,
-        "proof": 0,
+        "coverage": 1,
+        "proof": 1,
         "licence": 1,
         "description": 1,
         "popularity": 0.1590404182398875,
-        "speed": 0
-      }
+        "speed": 1
+      },
+      "motion": 0.5886,
+      "settleMs": 5700,
+      "ink": 0.4739,
+      "colours": 327,
+      "background": "#f6ffff",
+      "textSample": "",
+      "canvas": 2,
+      "elements": 83
     },
     "stevenwithaph-tennis": {
       "id": "stevenwithaph-tennis",
