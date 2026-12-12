@@ -305,6 +305,28 @@
     return gamesPromise;
   }
 
+  /* the quality gate's list: only these games may appear on the home page */
+  var homePromise = null;
+  var PROVEN = null;
+  var PROOF_FAILED = null;
+  function loadHome() {
+    if (!homePromise) {
+      homePromise = fetch(BASE + 'data/home.json')
+        .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+        .then(function (data) {
+          PROVEN = data.grid || [];
+          PROOF_FAILED = data.failed || [];
+          return data;
+        });
+    }
+    return homePromise;
+  }
+
+  var gridEl = document.getElementById('grid');
+  var HOME_MODE = !!(gridEl && gridEl.getAttribute('data-grid') === 'home');
+  var CATALOGUE_MODE = !!(gridEl && gridEl.getAttribute('data-grid') === 'catalogue');
+  function isProven(id) { return !PROVEN || PROVEN.indexOf(id) !== -1; }
+
   /* ---------------- favourites ---------------- */
 
   function savedIds() {
@@ -360,15 +382,22 @@
 
   /* ---------------- cards ---------------- */
 
-  function card(game, base) {
+  function card(game, base, opts) {
+    opts = opts || {};
     var genre = game.genre === 'other' ? 'Other' : (GENRE_LABEL[game.genre] || 'Game');
     var minutes = game.minutes || 10;
     var players = game.players || 1;
     var author = game.author || game.repo.split('/')[0];
-    var where = game.playable
-      ? '<span class="badge ok here"><span class="dot"></span>Play here</span>'
-      : '<span class="badge off here"><span class="dot"></span>Plays off site</span>';
-    return '<article class="card">' +
+    var warn = !!opts.catalogue && game.playable && !isProven(game.id);
+    var where = warn
+      ? '<span class="badge warn here"><span class="dot"></span>May not load in the box</span>'
+      : (game.playable
+        ? '<span class="badge ok here"><span class="dot"></span>Play here</span>'
+        : '<span class="badge off here"><span class="dot"></span>Plays off site</span>');
+    var source = warn && game.play && game.play.url
+      ? '<a class="cat-source" href="' + esc(game.play.url) + '" target="_blank" rel="noopener">Play at source</a>'
+      : '';
+    return '<article class="card" data-game-id="' + esc(game.id) + '">' +
       '<div class="shot" aria-hidden="true">' + cover(game) +
       '<span class="badge">' + esc(game.licence) + '</span>' +
       where +
@@ -379,6 +408,7 @@
       '<p class="one-line">' + esc(oneLine(game)) + '</p>' +
       '<div class="by"><span>' + esc(author) + '</span><span aria-hidden="true">·</span><span>' + minutes + ' min</span>' +
       '<span aria-hidden="true">·</span><span>' + (players === 2 ? '2 players' : '1 player') + '</span></div>' +
+      source +
       '</div></article>';
   }
 
@@ -396,8 +426,8 @@
       'letter-spacing="-12">' + esc(initials) + '</text></svg>';
   }
 
-  function renderCards(list, host, base) {
-    host.innerHTML = list.map(function (g) { return card(g, base || ''); }).join('');
+  function renderCards(list, host, base, opts) {
+    host.innerHTML = list.map(function (g) { return card(g, base || '', opts); }).join('');
     syncSaveButtons();
   }
 
@@ -414,9 +444,12 @@
   /* ---------------- random game (R) ---------------- */
 
   function surprise() {
-    loadGames().then(function (games) {
-      if (!games.length) return;
-      var pick = games[Math.floor(Math.random() * games.length)];
+    var ready = HOME_MODE ? loadHome().catch(function () { return null; }) : Promise.resolve(null);
+    Promise.all([loadGames(), ready]).then(function (both) {
+      var games = both[0];
+      var pool = HOME_MODE && PROVEN ? games.filter(function (g) { return isProven(g.id); }) : games;
+      if (!pool.length) return;
+      var pick = pool[Math.floor(Math.random() * pool.length)];
       location.href = BASE + 'games/' + pick.id + '.html';
     }).catch(function () { toast('The game list did not load.'); });
   }
@@ -481,9 +514,11 @@
     shown = palItems.slice(0, 10);
     renderPalette(0);
     setTimeout(function () { palInput.focus(); }, 20);
-    loadGames().then(function (games) {
+    var pre = HOME_MODE ? loadHome().catch(function () { return null; }) : Promise.resolve();
+    pre.then(function () { return loadGames(); }).then(function (games) {
       var current = palInput.value;
-      var gameItems = games.map(function (g) {
+      var listed = HOME_MODE && PROVEN ? games.filter(function (g) { return isProven(g.id); }) : games;
+      var gameItems = listed.map(function (g) {
         return {
           label: g.name,
           href: BASE + 'games/' + g.id + '.html',
@@ -619,7 +654,7 @@
       var list = sortGames(all.filter(match));
       if (reset) state.shown = PAGE;
       var slice = list.slice(0, state.shown);
-      renderCards(slice, grid);
+      renderCards(slice, grid, '', CATALOGUE_MODE ? { catalogue: true } : null);
       if (!list.length) {
         grid.innerHTML = '<div class="empty">' +
           '<svg viewBox="0 0 56 56" aria-hidden="true"><use href="#mark"/></svg>' +
@@ -724,8 +759,9 @@
     });
 
     skeletons(grid, 8);
-    loadGames().then(function (data) {
-      all = data;
+    var ready = (HOME_MODE || CATALOGUE_MODE) ? loadHome() : Promise.resolve(null);
+    ready.then(function () { return loadGames(); }).then(function (data) {
+      all = HOME_MODE ? data.filter(function (g) { return isProven(g.id); }) : data;
       readUrl();
       render(true);
       renderRecent();

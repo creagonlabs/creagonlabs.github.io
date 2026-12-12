@@ -1920,3 +1920,34 @@ kbd {
   .account-signup { display: none; }
 }
 #games > .wrap { padding-top: 26px; }
+
+/* ---------- quality gate: home rows and catalogue marks ---------- */
+
+.home-row { border-bottom: 1px solid var(--line); }
+.home-row .grid { margin-top: 4px; }
+.row-count {
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.row-note { color: var(--muted); font-size: 14.5px; line-height: 1.5; max-width: 72ch; margin: -10px 0 24px; }
+.badge.warn { color: var(--warning); border-color: var(--warning); }
+.cat-source {
+  position: relative;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  color: var(--text);
+  font-size: 13.5px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.cat-source:hover { color: var(--muted); }
+.all-list li { flex-wrap: wrap; }
+.all-list .warn-note { color: var(--warning); }
+.all-list .here-note { color: var(--success); }
+.all-list .cat-source { margin-left: auto; }

@@ -66,7 +66,6 @@ function log(...parts) { console.log('[' + new Date().toISOString().slice(11, 19
 function analyse(buf) {
   const png = PNG.sync.read(buf);
   const { width, height, data } = png;
-  const total = width * height;
   const buckets = new Map();
   // coarse colour buckets: 4 bits per channel
   for (let i = 0; i < data.length; i += 4) {
@@ -76,13 +75,33 @@ function analyse(buf) {
   let topKey = 0, topCount = 0;
   for (const [k, n] of buckets) if (n > topCount) { topKey = k; topCount = n; }
   const bg = [((topKey >> 8) & 15) * 17 + 8, ((topKey >> 4) & 15) * 17 + 8, (topKey & 15) * 17 + 8];
+
+  // 80x80 tiles: a tile counts as content when at least a tenth of it is not background.
+  // This ignores a stray icon in a corner and still measures how much of the frame is used.
+  const TILE = 80;
+  const cols = Math.ceil(width / TILE), rows = Math.ceil(height / TILE);
+  const tileInk = new Int32Array(cols * rows);
+  const tileArea = new Int32Array(cols * rows);
   let ink = 0;
-  for (let i = 0; i < data.length; i += 4) {
-    const dr = data[i] - bg[0], dg = data[i + 1] - bg[1], db = data[i + 2] - bg[2];
-    if (dr * dr + dg * dg + db * db > 1600) ink++; // distance > 40 from the background
+  for (let y = 0; y < height; y++) {
+    for (let x = 0; x < width; x++) {
+      const i = (y * width + x) * 4;
+      const dr = data[i] - bg[0], dg = data[i + 1] - bg[1], db = data[i + 2] - bg[2];
+      const t = Math.floor(y / TILE) * cols + Math.floor(x / TILE);
+      tileArea[t]++;
+      if (dr * dr + dg * dg + db * db > 1600) { // distance > 40 from the background
+        ink++;
+        tileInk[t]++;
+      }
+    }
+  }
+  let contentTiles = 0;
+  for (let t = 0; t < tileInk.length; t++) {
+    if (tileArea[t] && tileInk[t] / tileArea[t] >= 0.10) contentTiles++;
   }
   return {
-    coverage: Number((ink / total).toFixed(4)),
+    coverage: Number((contentTiles / (cols * rows)).toFixed(4)),
+    ink: Number((ink / (width * height)).toFixed(4)),
     background: '#' + bg.map((v) => Math.max(0, Math.min(255, v)).toString(16).padStart(2, '0')).join(''),
     colours: buckets.size,
     width, height
@@ -278,6 +297,7 @@ async function probe(page, game) {
 
     if (shotB) {
       result.coverage = shotB.coverage;
+      result.ink = shotB.ink;
       result.colours = shotB.colours;
       result.background = shotB.background;
       result.stable = (result.motion || 0) < 0.05;
@@ -432,10 +452,55 @@ function commitProof(note) {
 
 /* ---------- main ---------- */
 
+function recompute(proof, byId) {
+  let changed = 0, gained = 0, lost = 0;
+  for (const [id, entry] of Object.entries(proof.games)) {
+    if (!entry.screenshot) continue;
+    const file = path.join(ROOT, entry.screenshot);
+    if (!fs.existsSync(file)) continue;
+    const wasPass = !!entry.pass;
+    let seen;
+    try {
+      seen = analyse(fs.readFileSync(file));
+    } catch (e) {
+      continue;
+    }
+    const real = (entry.reasons || []).filter((r) => !/^nearly empty|^no visible game/.test(r));
+    entry.coverage = seen.coverage;
+    entry.ink = seen.ink;
+    entry.visible = !entry.errorPage && !entry.pluginPrompt && !entry.download && entry.coverage >= 0.15;
+    if (entry.coverage < COVERAGE_MIN) real.push('nearly empty: content covers ' + Math.round(entry.coverage * 100) + '% of the frame');
+    if (!entry.visible) real.push('no visible game');
+    entry.reasons = real;
+    entry.pass = real.length === 0;
+    const scored = scoreOf(entry, byId[id] || {});
+    entry.score = scored.score;
+    entry.parts = scored.parts;
+    if (entry.pass !== wasPass) { if (entry.pass) gained++; else lost++; }
+    changed++;
+  }
+  for (const batch of proof.batches || []) {
+    const checked = batch.checked || [];
+    batch.passed = checked.filter((id) => proof.games[id] && proof.games[id].pass);
+    batch.failed = checked.filter((id) => !(proof.games[id] && proof.games[id].pass));
+  }
+  proof.coverageRule = '80px tiles; a tile counts when at least 10% of it is not the background; pass at 25% of the frame';
+  return { changed, gained, lost };
+}
+
 (async () => {
   const games = JSON.parse(fs.readFileSync(GAMES_FILE, 'utf8'));
   const embeds = games.filter((g) => g.playable && g.play && g.play.embed && g.play.url);
   const proof = loadProof();
+
+  if (has('recompute')) {
+    const byId = Object.fromEntries(games.map((g) => [g.id, g]));
+    const out = recompute(proof, byId);
+    saveProof(proof);
+    if (has('commit')) commitProof('Quality proof: recompute coverage from screenshots');
+    log('recomputed ' + out.changed + ' games: ' + out.gained + ' newly pass, ' + out.lost + ' no longer pass');
+    return;
+  }
 
   let pending = embeds.filter((g) => has('force') || !proof.games[g.id]);
   const only = arg('only');

@@ -1,6 +1,6 @@
 # Playloop
 
-**218 open-source games. 190 play in the page, 28 open on the author's own site.**
+**1,362 open-source games. 888 open on the author's own site. An in-place game reaches the home page only after it passes a real frame check.**
 
 Live site: <https://creagonlabs.github.io>
 
@@ -19,23 +19,27 @@ We write our own descriptions, generate our own covers and do not copy listings,
 or design from other game sites. Nothing is mirrored or re-hosted: an in-place game is loaded from
 the author's own files.
 
-There are no accounts, no ads, no trackers and no API calls from the browser. The site is static.
-The only runtime data is `data/games.json`.
+An account is optional: sign in to keep saves and ratings on every device. There are no ads and no
+trackers. The site is static. The runtime data is `data/games.json`, `data/home.json` and the
+quality proof in `data/quality-proof.json`.
 
 ## How the catalogue is built
 
-The tools live in `tools/` in the source project, not in this repository. They use the public
-GitHub API, keep only repositories with a recognised open licence, find the real playable build,
-check the framing headers, and load every game in a real iframe before it is listed.
+The tools are in `tools/`. They use the public GitHub API, keep only repositories with a recognised
+open licence, find the real playable build, and load every in-place game in a real iframe at
+1280x720 before it can reach the home page.
 
 ```
-python3 tools/fetch_games.py --skip-search   # rebuild data/games.json from the cached searches
-python3 tools/build_site.py                  # write the site into arcade/
-python3 tools/check_arcade.py                # proof, licences, authors, links, tags, sitemap
+node tools/quality_check.js --commit         # prove 25 in-place games per batch
+python3 tools/build_site.py                  # home rows, catalogue and the proof-backed counts
+python3 tools/check_arcade.py                # fails if an unproven game reaches a home row
 ```
 
-`arcade/` is published as-is to this repository root. `SOURCES.md` explains the rules, the
-rejection reasons and the current counts.
+The proof is appended to `data/quality-proof.json` after every batch. A game with no proof is held
+out of the home rows until it passes. A game that fails the check stays in the full A–Z catalogue,
+marked “may not load in the box”, with a link to its source.
+
+This repository is the published site. `SOURCES.md` explains the rules and the rejection reasons.
 
 ## Licence and credit
 
