@@ -1,0 +1,13 @@
+{
+  "name": "playloop-quality",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Quality gate for Playloop in-place games",
+  "scripts": {
+    "quality": "node tools/quality_check.js"
+  },
+  "dependencies": {
+    "pngjs": "^7.0.0",
+    "puppeteer": "^23.11.1"
+  }
+}

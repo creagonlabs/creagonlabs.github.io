@@ -1,0 +1,531 @@
+#!/usr/bin/env node
+/*
+ * Playloop quality gate.
+ *
+ * Opens every in-place game in a headless Chromium iframe at 1280x720, lets it
+ * settle, screenshots it and records what actually rendered. Results are saved
+ * to data/quality-proof.json, one batch at a time.
+ *
+ * Machine rules: one browser at a time, one page at a time, 25 games per batch,
+ * every page and browser closed between batches. Never runs workers in parallel.
+ *
+ * Usage:
+ *   node tools/quality_check.js                # next batches, 25 games each
+ *   node tools/quality_check.js --max-batches 2
+ *   node tools/quality_check.js --only im-parsa--pig-game
+ *   node tools/quality_check.js --force         # re-check games already proved
+ *   node tools/quality_check.js --commit        # git commit the proof per batch
+ */
+'use strict';
+
+const fs = require('fs');
+const path = require('path');
+const { execFileSync } = require('child_process');
+const puppeteer = require('puppeteer');
+const { PNG } = require('pngjs');
+
+const ROOT = path.resolve(__dirname, '..');
+const GAMES_FILE = path.join(ROOT, 'data/games.json');
+const PROOF_FILE = path.join(ROOT, 'data/quality-proof.json');
+const SHOT_DIR = path.join(ROOT, '.quality/shots');
+const VIEW = { width: 1280, height: 720 };
+const BATCH_SIZE = 25;
+const COVERAGE_MIN = 0.25; // calibrated blank-frame line: Pig Game renders 10%, real games 26%+
+const SCROLL_SLOP = 32; // a few pixels of rounding is not a scroll
+const LOAD_TIMEOUT = 20000;
+const SPDX = new Set([
+  'MIT', 'Apache-2.0', 'GPL-2.0', 'GPL-3.0', 'LGPL-2.1', 'LGPL-3.0', 'AGPL-3.0',
+  'MPL-2.0', 'BSD-2-Clause', 'BSD-3-Clause', 'ISC', 'Unlicense', 'CC0-1.0',
+  'Zlib', '0BSD', 'CC-BY-4.0', 'CC-BY-SA-4.0', 'EPL-2.0'
+]);
+const BAD_PAGE = /(this site can.t be reached|err_connection|err_name_not_resolved|err_empty_response|404 not found|page not found|403 forbidden|access denied|account suspended|domain (is )?for sale|index of \/)/i;
+const PLUGIN = /(unity web player|adobe flash|download unity|install unity|web player is required|enable flash|ruffle is required|please install .{0,20}(plugin|player))/i;
+const DOWNLOAD = /attachment|application\/(zip|x-zip-compressed|octet-stream|pdf)/i;
+
+const args = process.argv.slice(2);
+function arg(name, fallback) {
+  const at = args.indexOf('--' + name);
+  return at === -1 ? fallback : args[at + 1];
+}
+const has = (name) => args.includes('--' + name);
+
+function stamp() { return new Date().toISOString(); }
+function withTimeout(promise, ms, label) {
+  let timer;
+  return Promise.race([
+    promise,
+    new Promise((_, reject) => {
+      timer = setTimeout(() => reject(new Error(label + ' after ' + Math.round(ms / 1000) + 's')), ms);
+    })
+  ]).finally(() => clearTimeout(timer));
+}
+function log(...parts) { console.log('[' + new Date().toISOString().slice(11, 19) + ']', ...parts); }
+
+/* ---------- pixel analysis ---------- */
+
+function analyse(buf) {
+  const png = PNG.sync.read(buf);
+  const { width, height, data } = png;
+  const total = width * height;
+  const buckets = new Map();
+  // coarse colour buckets: 4 bits per channel
+  for (let i = 0; i < data.length; i += 4) {
+    const key = ((data[i] >> 4) << 8) | ((data[i + 1] >> 4) << 4) | (data[i + 2] >> 4);
+    buckets.set(key, (buckets.get(key) || 0) + 1);
+  }
+  let topKey = 0, topCount = 0;
+  for (const [k, n] of buckets) if (n > topCount) { topKey = k; topCount = n; }
+  const bg = [((topKey >> 8) & 15) * 17 + 8, ((topKey >> 4) & 15) * 17 + 8, (topKey & 15) * 17 + 8];
+  let ink = 0;
+  for (let i = 0; i < data.length; i += 4) {
+    const dr = data[i] - bg[0], dg = data[i + 1] - bg[1], db = data[i + 2] - bg[2];
+    if (dr * dr + dg * dg + db * db > 1600) ink++; // distance > 40 from the background
+  }
+  return {
+    coverage: Number((ink / total).toFixed(4)),
+    background: '#' + bg.map((v) => Math.max(0, Math.min(255, v)).toString(16).padStart(2, '0')).join(''),
+    colours: buckets.size,
+    width, height
+  };
+}
+
+function pixelDiff(a, b) {
+  if (!a || !b || a.width !== b.width || a.height !== b.height) return 1;
+  let n = 0;
+  for (let i = 0; i < a.data.length; i += 4) {
+    if (Math.abs(a.data[i] - b.data[i]) > 12 ||
+        Math.abs(a.data[i + 1] - b.data[i + 1]) > 12 ||
+        Math.abs(a.data[i + 2] - b.data[i + 2]) > 12) n++;
+  }
+  return Number((n / (a.width * a.height)).toFixed(4));
+}
+
+/* ---------- scoring ---------- */
+
+function descriptionScore(game) {
+  const text = String(game.repo_description || '').trim();
+  const words = text.split(/\s+/).filter(Boolean).length;
+  if (words >= 8 && text.length >= 40) return 1;
+  if (words >= 4) return 0.6;
+  return 0.2;
+}
+
+function scoreOf(p, game) {
+  const licence = SPDX.has(game.licence) ? 1 : (game.licence ? 0.5 : 0);
+  const description = descriptionScore(game);
+  const popularity = Math.min(1, Math.log10((game.stars || 0) + 1) / 3);
+  const speed = !p.loadMs ? 0 : (p.loadMs < 1500 ? 1 : p.loadMs < 3500 ? 0.8 : p.loadMs < 7000 ? 0.5 : 0.2);
+  const parts = {
+    coverage: p.coverage,
+    proof: p.pass ? 1 : 0,
+    licence,
+    description,
+    popularity,
+    speed
+  };
+  const score = 0.35 * parts.coverage + 0.2 * parts.proof + 0.1 * licence +
+    0.1 * description + 0.15 * popularity + 0.1 * speed;
+  return { score: Math.round(score * 100), parts };
+}
+
+/* ---------- one game ---------- */
+
+function harness(url) {
+  return '<!doctype html><html><head><meta charset="utf-8"><style>' +
+    'html,body{margin:0;padding:0;background:#0b0b0c;overflow:hidden}' +
+    '#game-frame{display:block;width:1280px;height:720px;border:0;background:#0b0b0c}' +
+    '</style></head><body><iframe id="game-frame" ' +
+    'allow="autoplay; fullscreen; gamepad; accelerometer; gyroscope; clipboard-write" ' +
+    'referrerpolicy="no-referrer" ' +
+    'sandbox="allow-scripts allow-same-origin allow-popups allow-forms allow-modals allow-pointer-lock allow-orientation-lock" ' +
+    'onload="this.setAttribute(\'data-loaded\',\'1\')" src="' + String(url).replace(/&/g, '&amp;').replace(/"/g, '&quot;') +
+    '"></iframe></body></html>';
+}
+
+async function shotOf(el) {
+  return Buffer.from(await withTimeout(el.screenshot({ type: 'png' }), 9000, 'did not paint a frame'));
+}
+
+async function probe(page, game) {
+  const errors = [];
+  const downloads = [];
+  let status = null;
+  let escaped = false;
+  let mainNavigated = false;
+
+  const onConsole = (msg) => {
+    if (msg.type() === 'error') {
+      const text = msg.text().replace(/\s+/g, ' ').slice(0, 300);
+      if (errors.length < 12 && !errors.includes(text)) errors.push(text);
+    }
+  };
+  const onError = (err) => {
+    const text = String(err && err.message || err).replace(/\s+/g, ' ').slice(0, 300);
+    if (errors.length < 12 && !errors.includes(text)) errors.push(text);
+  };
+  const onPopup = () => { escaped = true; };
+  const onNav = (frame) => {
+    if (frame === page.mainFrame()) {
+      const url = frame.url();
+      if (url && url !== 'about:blank' && !url.startsWith('data:')) mainNavigated = true;
+    }
+  };
+  const onResponse = (res) => {
+    const url = res.url();
+    if (url === game.play.url || url.startsWith(game.play.url)) {
+      status = res.status();
+      const cd = res.headers()['content-disposition'] || '';
+      const ct = res.headers()['content-type'] || '';
+      if (DOWNLOAD.test(cd) || DOWNLOAD.test(ct)) downloads.push(url);
+    }
+  };
+
+  page.on('console', onConsole);
+  page.on('pageerror', onError);
+  page.on('popup', onPopup);
+  page.on('framenavigated', onNav);
+  page.on('response', onResponse);
+
+  const result = {
+    id: game.id,
+    url: game.play.url,
+    viewport: VIEW.width + 'x' + VIEW.height,
+    checked: stamp(),
+    pass: false,
+    reasons: [],
+    coverage: 0,
+    visible: false,
+    consoleErrors: [],
+    frameEscape: false,
+    needsScroll: false,
+    pluginPrompt: false,
+    errorPage: false,
+    download: false,
+    httpStatus: null,
+    finalUrl: '',
+    title: '',
+    loadMs: null,
+    stable: true,
+    screenshot: null,
+    score: 0,
+    parts: {}
+  };
+
+  const started = Date.now();
+  let shotA = null, shotB = null;
+  let frameEl = null;
+  let bufA = null, bufB = null;
+
+  try {
+    await page.setContent(harness(game.play.url), { waitUntil: 'domcontentloaded', timeout: LOAD_TIMEOUT });
+    try {
+      await page.waitForFunction(
+        () => { const f = document.getElementById('game-frame'); return f && f.getAttribute('data-loaded') === '1'; },
+        { timeout: LOAD_TIMEOUT, polling: 120 }
+      );
+      result.loadMs = Date.now() - started;
+    } catch (e) {
+      result.reasons.push('did not finish loading in 20 seconds');
+    }
+
+    // let the game start, then look until two frames in a row look the same
+    frameEl = await page.$('#game-frame');
+    await new Promise((r) => setTimeout(r, 2000));
+    if (frameEl) {
+      let stableRuns = 0;
+      for (let i = 0; i < 7; i++) {
+        const png = await shotOf(frameEl);
+        const seen = analyse(png);
+        if (bufA) {
+          const diff = pixelDiff(PNG.sync.read(bufA), PNG.sync.read(png));
+          const stable = diff < 0.015 && Math.abs(seen.coverage - shotA.coverage) < 0.03;
+          stableRuns = stable ? stableRuns + 1 : 0;
+          result.motion = diff;
+          if (stableRuns >= 1) {
+            bufB = png; shotB = seen;
+            result.settleMs = 2000 + (i + 1) * 800;
+            break;
+          }
+        }
+        bufA = png; shotA = seen;
+        if (i === 6) { bufB = png; shotB = seen; result.settleMs = 2000 + (i + 1) * 800; }
+        else await new Promise((r) => setTimeout(r, 800));
+      }
+      if (!shotB) { bufB = bufA; shotB = shotA; }
+    }
+
+    // a game that is still loading gets one short extra chance to start
+    if (shotB && shotB.coverage < 0.05 && frameEl) {
+      let waiting = false;
+      try {
+        const f = page.frames().find((fr) => fr !== page.mainFrame());
+        if (f) {
+          const sig = await f.evaluate(() => ({
+            text: ((document.body && document.body.innerText) || '').slice(0, 400),
+            canvases: document.querySelectorAll('canvas').length
+          }));
+          waiting = /loading|please wait|initiali[sz]|starting|preparing/.test(String(sig.text).toLowerCase()) || sig.canvases > 0;
+        }
+      } catch (e) { /* cross-origin read is still possible, this is only a hint */ }
+      if (waiting) {
+        await new Promise((r) => setTimeout(r, 3000));
+        const png = await shotOf(frameEl);
+        bufB = png; shotB = analyse(png);
+        result.settleMs = (result.settleMs || 0) + 3000;
+        result.waitedForLoad = true;
+      }
+    }
+
+    if (shotB) {
+      result.coverage = shotB.coverage;
+      result.colours = shotB.colours;
+      result.background = shotB.background;
+      result.stable = (result.motion || 0) < 0.05;
+    }
+
+    const frames = page.frames();
+    const gameFrame = frames.find((f) => f !== page.mainFrame());
+
+    if (gameFrame) {
+      result.finalUrl = gameFrame.url();
+      try {
+        const info = await gameFrame.evaluate(() => {
+          const de = document.documentElement;
+          const body = document.body || {};
+          const text = ((document.body && document.body.innerText) || '').trim();
+          const canvases = Array.from(document.querySelectorAll('canvas'));
+          return {
+            title: document.title || '',
+            text: text.slice(0, 6000),
+            textLength: text.length,
+            scrollHeight: Math.max(de ? de.scrollHeight : 0, body.scrollHeight || 0),
+            clientHeight: (de ? de.clientHeight : 0) || window.innerHeight,
+            scrollWidth: Math.max(de ? de.scrollWidth : 0, body.scrollWidth || 0),
+            clientWidth: (de ? de.clientWidth : 0) || window.innerWidth,
+            canvas: canvases.length,
+            canvasArea: canvases.reduce((n, c) => n + (c.width * c.height), 0),
+            elements: document.querySelectorAll('*').length,
+            bodyBackground: (body && getComputedStyle(body).backgroundColor) || '',
+            htmlBackground: (de && getComputedStyle(de).backgroundColor) || ''
+          };
+        });
+        result.title = String(info.title).slice(0, 160);
+        const text = String(info.text || '');
+        result.textSample = text.replace(/\s+/g, ' ').slice(0, 160);
+        if (text.length < 900 && BAD_PAGE.test(text)) result.errorPage = true;
+        if (text.length < 900 && PLUGIN.test(text)) result.pluginPrompt = true;
+        if (!result.errorPage) {
+          const overY = info.scrollHeight > info.clientHeight + SCROLL_SLOP;
+          const overX = info.scrollWidth > info.clientWidth + SCROLL_SLOP;
+          // a canvas scaled to the window is fine even if the page reports a scroll box
+          result.needsScroll = (overY || overX) && !(info.canvas > 0 && info.canvasArea > 400000);
+        }
+        result.visible = !result.errorPage && !result.pluginPrompt &&
+          (result.coverage >= 0.15 || (info.canvas > 0 && result.coverage >= 0.08));
+        result.canvas = info.canvas;
+        result.elements = info.elements;
+      } catch (e) {
+        result.frameReadError = String(e.message || e).slice(0, 160);
+      }
+    } else {
+      result.reasons.push('the game frame disappeared');
+      escaped = true;
+    }
+  } catch (e) {
+    result.reasons.push('probe error: ' + String(e.message || e).slice(0, 160));
+  }
+
+  const off = (event, fn) => {
+    if (typeof page.off === 'function') page.off(event, fn);
+    else if (typeof page.removeListener === 'function') page.removeListener(event, fn);
+  };
+  off('console', onConsole);
+  off('pageerror', onError);
+  off('popup', onPopup);
+  off('framenavigated', onNav);
+  off('response', onResponse);
+
+  result.consoleErrors = errors;
+  result.frameEscape = escaped || mainNavigated;
+  result.httpStatus = status;
+  result.download = downloads.length > 0;
+  if (frameEl) {
+    try {
+      const stillThere = await page.evaluate(() => !!document.getElementById('game-frame'));
+      if (!stillThere) { result.frameEscape = true; result.reasons.push('the game removed its frame'); }
+    } catch (e) { /* the page is gone: escape already recorded */ }
+  }
+
+  // failures
+  if (result.coverage < COVERAGE_MIN) result.reasons.push('nearly empty: content covers ' + Math.round(result.coverage * 100) + '% of the frame');
+  if (!result.visible) result.reasons.push('no visible game');
+  if (result.errorPage) result.reasons.push('error page');
+  if (result.download) result.reasons.push('download instead of a game');
+  if (result.pluginPrompt) result.reasons.push('asks for a plugin');
+  if (result.needsScroll) result.reasons.push('needs a scroll at 1280x720');
+  if (result.httpStatus && result.httpStatus >= 400) result.reasons.push('HTTP ' + result.httpStatus);
+  result.pass = result.reasons.length === 0;
+
+  const scored = scoreOf(result, game);
+  result.score = scored.score;
+  result.parts = scored.parts;
+
+  if (bufB) {
+    fs.mkdirSync(SHOT_DIR, { recursive: true });
+    const file = path.join(SHOT_DIR, game.id + '.png');
+    fs.writeFileSync(file, bufB);
+    result.screenshot = path.relative(ROOT, file);
+  }
+
+  return result;
+}
+
+/* ---------- proof file ---------- */
+
+function loadProof() {
+  if (!fs.existsSync(PROOF_FILE)) {
+    return {
+      version: 1,
+      viewport: VIEW.width + 'x' + VIEW.height,
+      coverageMin: COVERAGE_MIN,
+      scrollSlop: SCROLL_SLOP,
+      updated: stamp(),
+      batches: [],
+      games: {}
+    };
+  }
+  try {
+    const data = JSON.parse(fs.readFileSync(PROOF_FILE, 'utf8'));
+    if (!data.games) data.games = {};
+    if (!data.batches) data.batches = [];
+    return data;
+  } catch (e) {
+    throw new Error('data/quality-proof.json is not valid JSON: ' + e.message);
+  }
+}
+
+function saveProof(proof) {
+  proof.updated = stamp();
+  const tmp = PROOF_FILE + '.tmp';
+  fs.writeFileSync(tmp, JSON.stringify(proof, null, 2) + '\n');
+  fs.renameSync(tmp, PROOF_FILE);
+}
+
+function commitProof(note) {
+  try {
+    execFileSync('git', ['rev-parse', '--is-inside-work-tree'], { cwd: ROOT, stdio: 'ignore' });
+  } catch (e) {
+    log('not a git checkout; proof not committed');
+    return;
+  }
+  try {
+    const email = execFileSync('git', ['config', 'user.email'], { cwd: ROOT }).toString().trim();
+    if (!email) throw new Error('no email');
+  } catch (e) {
+    execFileSync('git', ['config', 'user.email', 'quality@creagonlabs.dev'], { cwd: ROOT });
+    execFileSync('git', ['config', 'user.name', 'Playloop quality gate'], { cwd: ROOT });
+  }
+  execFileSync('git', ['add', 'data/quality-proof.json'], { cwd: ROOT });
+  execFileSync('git', ['commit', '-q', '-m', note], { cwd: ROOT });
+  log('commit:', note);
+}
+
+/* ---------- main ---------- */
+
+(async () => {
+  const games = JSON.parse(fs.readFileSync(GAMES_FILE, 'utf8'));
+  const embeds = games.filter((g) => g.playable && g.play && g.play.embed && g.play.url);
+  const proof = loadProof();
+
+  let pending = embeds.filter((g) => has('force') || !proof.games[g.id]);
+  const only = arg('only');
+  if (only) pending = embeds.filter((g) => g.id === only);
+  if (arg('limit')) pending = pending.slice(0, Number(arg('limit')));
+  if (arg('sample')) {
+    const want = Number(arg('sample'));
+    const step = Math.max(1, Math.floor(pending.length / want));
+    pending = pending.filter((g, i) => i % step === 0).slice(0, want);
+  }
+  const maxBatches = Number(arg('max-batches') || 0);
+
+  log(embeds.length + ' in-place games; ' + pending.length + ' to check; ' + Object.keys(proof.games).length + ' already proved');
+  if (!pending.length) return;
+
+  const executablePath = process.env.CHROME_PATH || (puppeteer.executablePath ? puppeteer.executablePath() : undefined);
+  let done = 0;
+
+  for (let b = 0; b < pending.length; b += BATCH_SIZE) {
+    if (maxBatches && done >= maxBatches) break;
+    const batch = pending.slice(b, b + BATCH_SIZE);
+    const number = proof.batches.length + 1;
+    const startedAt = stamp();
+    log('batch ' + number + ': ' + batch.length + ' games (' + (b + 1) + '-' + (b + batch.length) + ' of ' + pending.length + ')');
+
+    // one browser and one page for this batch, closed at the end
+    const launch = () => puppeteer.launch({
+      executablePath,
+      headless: true,
+      args: ['--no-sandbox', '--disable-dev-shm-usage', '--disable-gpu', '--hide-scrollbars', '--mute-audio', '--window-size=1280,720']
+    });
+    let browser = await launch();
+    let page = await browser.newPage();
+    await page.setViewport({ width: VIEW.width, height: VIEW.height, deviceScaleFactor: 1 });
+    await page.setDefaultTimeout(15000);
+
+    const passedIds = [], failedIds = [];
+    for (const game of batch) {
+      const t = Date.now();
+      let result;
+      try {
+        result = await withTimeout(probe(page, game), 45000, 'game did not answer');
+      } catch (e) {
+        // a page that stopped answering can poison the whole browser: start a clean one
+        await browser.close().catch(() => {});
+        browser = await launch();
+        page = await browser.newPage();
+        await page.setViewport({ width: VIEW.width, height: VIEW.height, deviceScaleFactor: 1 });
+        await page.setDefaultTimeout(15000);
+        result = {
+          id: game.id, url: game.play.url, checked: stamp(), pass: false,
+          reasons: ['probe crashed: ' + String(e.message || e).slice(0, 160)],
+          coverage: 0, visible: false, consoleErrors: [], frameEscape: false,
+          needsScroll: false, pluginPrompt: false, errorPage: false, download: false,
+          score: 0, parts: {}
+        };
+      }
+      result.checked = stamp();
+      proof.games[game.id] = result;
+      if (result.pass) passedIds.push(game.id); else failedIds.push(game.id);
+      log('  ' + (result.pass ? 'PASS' : 'FAIL') + ' ' + game.id + ' ' + Math.round((result.coverage || 0) * 100) + '% {score=' + result.score + '}' +
+        (result.reasons.length ? ' :: ' + result.reasons.join('; ') : '') + ' (' + Math.round((Date.now() - t) / 100) / 10 + 's)');
+      await withTimeout(page.goto('about:blank'), 5000, 'blank').catch(() => {});
+      await new Promise((r) => setTimeout(r, 150));
+    }
+
+    await page.close().catch(() => {});
+    await browser.close().catch(() => {});
+
+    proof.batches.push({
+      n: number,
+      started: startedAt,
+      finished: stamp(),
+      promise: 'one browser, one page, 25 games',
+      checked: batch.map((g) => g.id),
+      passed: passedIds,
+      failed: failedIds
+    });
+    saveProof(proof);
+    log('batch ' + number + ' saved: ' + passedIds.length + ' pass, ' + failedIds.length + ' fail');
+    if (has('commit')) {
+      commitProof('Quality proof: batch ' + number + ' (' + passedIds.length + ' pass, ' + failedIds.length + ' fail)');
+    }
+    done++;
+  }
+
+  const total = Object.keys(proof.games).length;
+  const passed = Object.values(proof.games).filter((g) => g.pass).length;
+  log('saved proof for ' + total + ' games: ' + passed + ' pass, ' + (total - passed) + ' fail');
+})().catch((err) => {
+  console.error('quality_check failed:', err && err.stack || err);
+  process.exit(1);
+});
