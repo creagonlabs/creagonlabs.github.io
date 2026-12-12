@@ -282,6 +282,10 @@ def build_catalogue(games: list[dict], proof: dict, totals: dict) -> None:
     start = text.index("<main id=\"main\">") + len("<main id=\"main\">")
     end = text.index("</main>", start)
 
+    unchecked_phrase = (
+        f"{totals['failed']} failed the frame check and {totals['unchecked']} are not checked yet."
+        if totals['unchecked'] else f"{totals['failed']} failed the frame check."
+    )
     letters = "".join(
         f'<a href="#letter-{esc(letter)}">{esc(letter)}</a>' for letter, _ in grouped(games)
     )
@@ -290,7 +294,7 @@ def build_catalogue(games: list[dict], proof: dict, totals: dict) -> None:
   <div class="wrap">
     <span class="label">The full list</span>
     <h1 class="display" style="margin-top:18px">All {totals['catalogue']:,} games, A to Z.</h1>
-    <p class="lead">{totals['passed']} in-place games are proven to play in the box. {totals['failed']} failed the frame check and {totals['unchecked']} are not checked yet; they stay in the list, marked, with a link to the author's own site. {totals['offsite']} games open off site by design.</p>
+    <p class="lead">{totals['passed']} in-place games are proven to play in the box. {unchecked_phrase} They stay in the list, marked, with a link to the author's own site. {totals['offsite']} games open off site by design.</p>
     <div class="hero-meta"><div><span class="label">The rule</span><p>A game needs a public repository, a clear licence and a passing frame check to sit on the home page.</p></div><div class="stat"><span class="label">Games</span><b>{totals['catalogue']}</b></div><div class="stat"><span class="label">Proven here</span><b>{totals['passed']}</b></div><div class="stat"><span class="label">May not load</span><b>{totals['not_proven']}</b></div><div class="stat"><span class="label">Off site</span><b>{totals['offsite']}</b></div></div>
   </div>
 </section>
