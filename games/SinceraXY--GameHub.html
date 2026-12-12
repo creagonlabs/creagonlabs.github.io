@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GameHub — play open-source arcade game at source | Playloop</title>
+<meta name="description" content="Play GameHub on github.com in a new tab. An open-source arcade game by SinceraXY. Apache-2.0 licence, 13 stars, source on GitHub.">
+<link rel="canonical" href="https://creagonlabs.github.io/games/SinceraXY--GameHub.html">
+<meta name="theme-color" content="#0B0B0C">
+<meta name="color-scheme" content="dark light">
+<meta property="og:site_name" content="Playloop">
+<meta property="og:type" content="article">
+<meta property="og:title" content="GameHub — play open-source arcade game at source | Playloop">
+<meta property="og:description" content="Play GameHub on github.com in a new tab. An open-source arcade game by SinceraXY. Apache-2.0 licence, 13 stars, source on GitHub.">
+<meta property="og:url" content="https://creagonlabs.github.io/games/SinceraXY--GameHub.html">
+<meta property="og:image" content="https://creagonlabs.github.io/assets/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GameHub — play open-source arcade game at source | Playloop">
+<meta name="twitter:description" content="Play GameHub on github.com in a new tab. An open-source arcade game by SinceraXY. Apache-2.0 licence, 13 stars, source on GitHub.">
+<meta name="twitter:image" content="https://creagonlabs.github.io/assets/og-cover.png">
+<link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/app-icon-1024.png">
+<link rel="preload" href="../assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/site.css">
+<script>try{var t=localStorage.getItem('playloop-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "VideoGame",
+ "name": "GameHub",
+ "url": "https://creagonlabs.github.io/games/SinceraXY--GameHub.html",
+ "author": {
+  "@type": "Person",
+  "name": "SinceraXY",
+  "url": "https://github.com/SinceraXY"
+ },
+ "genre": "Arcade",
+ "gamePlatform": [
+  "Web browser"
+ ],
+ "applicationCategory": "Game",
+ "operatingSystem": "Any",
+ "isAccessibleForFree": true,
+ "license": "https://spdx.org/licenses/Apache-2.0.html",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "GBP"
+ },
+ "codeRepository": "https://github.com/SinceraXY/GameHub"
+}
+</script>
+</head>
+<body data-game="SinceraXY--GameHub" data-root="../">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <mask id="mark-gap"><rect width="56" height="56" fill="#fff"/><rect y="26" width="56" height="4" fill="#000"/></mask>
+    <symbol id="mark" viewBox="0 0 56 56"><circle cx="28" cy="28" r="26" fill="currentColor" mask="url(#mark-gap)"/></symbol>
+  </defs>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="../index.html" aria-label="Playloop home">
+      <svg aria-hidden="true" focusable="false"><use href="#mark"/></svg>Playloop
+    </a>
+    <nav class="top-nav" aria-label="Main">
+      <a href="../index.html" aria-current="page">Play</a>
+      <a href="../best.html">Best</a>
+      <a href="../new.html">New</a>
+      <a href="../all.html">All games</a>
+      <a href="../saved.html">Saved</a>
+    </nav>
+    <div class="top-tools">
+      <form class="search" role="search" action="../index.html" method="get">
+  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+  <input type="search" name="q" placeholder="Search games" aria-label="Search games by name, author or topic" autocomplete="off">
+  <kbd aria-hidden="true">/</kbd>
+</form>
+      <button class="icon-btn" type="button" id="surprise" aria-label="Open a random game">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><circle cx="8.5" cy="8.5" r="1.4" fill="currentColor"/><circle cx="15.5" cy="8.5" r="1.4" fill="currentColor"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/><circle cx="8.5" cy="15.5" r="1.4" fill="currentColor"/><circle cx="15.5" cy="15.5" r="1.4" fill="currentColor"/></svg><span class="tool-text">Surprise</span>
+      </button>
+      <button class="icon-btn" type="button" id="palette-open" aria-label="Search and jump (Command or Control K)" aria-haspopup="dialog">
+        <span class="palette-key" aria-hidden="true">⌘K</span><span class="palette-glyph" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+      </button>
+      <button class="icon-btn" type="button" id="theme-toggle" aria-label="Switch to light theme" aria-pressed="false">
+        <span id="theme-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4"/></svg></span><span id="theme-label">Light</span>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="../index.html">Games</a><span aria-hidden="true">/</span>
+    <a href="../genre/arcade.html">Arcade</a><span aria-hidden="true">/</span>
+    <span>GameHub</span>
+  </nav>
+</div>
+
+<header class="game-head">
+  <div class="wrap">
+    <span class="label">Arcade</span>
+    <h1 class="display" style="font-size:clamp(38px,6vw,60px);margin-top:10px">GameHub</h1>
+    <p class="lead" style="max-width:60ch;margin-top:16px">GameHub is a arcade game from SinceraXY, built in HTML5 and JavaScript.</p>
+    <div class="badges">
+      <span class="badge" title="Licence">Apache-2.0</span>
+      <span class="badge">HTML5</span>
+      <span class="badge off"><span class="dot" aria-hidden="true"></span>Plays off site</span>
+      <span class="badge" title="13 GitHub stars">13 stars</span>
+      <button class="save-line" type="button" data-save="SinceraXY--GameHub" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg><span>Save</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="play-panel" id="player">
+    <div class="offsite-panel">
+      <span class="badge off"><span class="dot" aria-hidden="true"></span>Plays off site</span>
+      <h2 style="font-size:clamp(22px,3vw,28px);letter-spacing:-.03em;margin-top:12px">Play GameHub on github.com</h2>
+      <p class="small muted" style="max-width:52ch">This game does not allow our page to load it in a frame. The button opens the game on
+the author's own site in a new tab. Nothing is downloaded or copied here.</p>
+      <a class="btn btn-primary" href="https://github.com/SinceraXY/GameHub" target="_blank" rel="noopener">Play at source ↗</a>
+    </div>
+    <div class="panel-foot">
+      <span class="badge off"><span class="dot" aria-hidden="true"></span>Plays off site</span>
+      <span class="small">Keyboard. 1 player. About 5 minutes.</span>
+      <span class="spacer"></span>
+      
+    </div>
+  </div>
+  <p class="small" style="margin-top:10px;color:var(--muted)">Play at source is hosted by github.com. The Apache-2.0 licence applies there.</p>
+</div>
+
+<div class="wrap">
+  <div class="game-layout">
+    <div>
+      <h2 class="h3" style="margin:8px 0 4px">Facts</h2>
+      <div style="overflow-x:auto"><table class="tbl">
+  <caption class="sr-only">Facts about GameHub</caption>
+  <thead><tr><th scope="col">Fact</th><th scope="col">Value</th></tr></thead>
+  <tbody>
+    <tr><td>Author</td><td><a href="https://github.com/SinceraXY" rel="noopener">SinceraXY</a></td></tr>
+    <tr><td>Licence</td><td class="mono"><a href="../licences.html">Apache-2.0</a></td></tr>
+    <tr><td>Source</td><td class="mono"><a href="https://github.com/SinceraXY/GameHub" rel="noopener">SinceraXY/GameHub ↗</a></td></tr>
+    <tr><td>Where it plays</td><td>On the author's site (new tab)</td></tr>
+    <tr><td>Last updated</td><td>unknown</td></tr>
+    <tr><td>How long</td><td>5 to 20 minutes</td></tr>
+    <tr><td>Players</td><td>1 player</td></tr>
+    <tr><td>Controls</td><td>Keyboard</td></tr>
+    <tr><td>Genre</td><td>Arcade</td></tr>
+    <tr><td>Platform</td><td>HTML5</td></tr>
+    <tr><td>Main language</td><td class="mono">JavaScript</td></tr>
+    <tr><td>Stars</td><td>13</td></tr>
+    <tr><td>First commit</td><td>unknown</td></tr>
+    <tr><td>Repository size</td><td>0 KB</td></tr>
+  </tbody>
+</table></div>
+
+      <div class="section-head" style="margin-top:40px">
+        <div><span class="label">More like this</span><h2 style="font-size:clamp(24px,3vw,32px)">Arcade</h2></div>
+        <a class="btn btn-ghost btn-sm" href="../genre/arcade.html">See all →</a>
+      </div>
+      <div class="grid related"><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">YD</text></svg>
+    <span class="badge">GPL-3.0</span>
+    <span class="badge off here"><span class="dot"></span>Plays off site</span>
+    <button class="star" type="button" data-save="you-dont-need--You-Dont-Need-JavaScript" aria-pressed="false" aria-label="Save You Dont Need"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/you-dont-need--You-Dont-Need-JavaScript.html">You Dont Need</a></h3>
+    <p class="one-line">You Dont Need is a arcade game from you-dont-need, built in HTML5 and JavaScript.</p>
+    <div class="by">
+      <span>you-dont-need</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">W</text></svg>
+    <span class="badge">MIT</span>
+    <span class="badge off here"><span class="dot"></span>Plays off site</span>
+    <button class="star" type="button" data-save="olistic--warriorjs" aria-pressed="false" aria-label="Save Warriorjs"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/olistic--warriorjs.html">Warriorjs</a></h3>
+    <p class="one-line">Warriorjs is a arcade game from olistic, built in HTML5 and JavaScript.</p>
+    <div class="by">
+      <span>olistic</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">SI</text></svg>
+    <span class="badge">GPL-3.0</span>
+    <span class="badge off here"><span class="dot"></span>Plays off site</span>
+    <button class="star" type="button" data-save="tobspr-games--shapez.io" aria-pressed="false" aria-label="Save Shapez Io"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/tobspr-games--shapez.io.html">Shapez Io</a></h3>
+    <p class="one-line">Shapez Io is a arcade game from tobspr-games, built in HTML5 and JavaScript.</p>
+    <div class="by">
+      <span>tobspr-games</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">G</text></svg>
+    <span class="badge">Apache-2.0</span>
+    <span class="badge off here"><span class="dot"></span>Plays off site</span>
+    <button class="star" type="button" data-save="CharlesPikachu--Games" aria-pressed="false" aria-label="Save Games"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/CharlesPikachu--Games.html">Games</a></h3>
+    <p class="one-line">Games is a arcade game from CharlesPikachu, built in pygame (Python).</p>
+    <div class="by">
+      <span>CharlesPikachu</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article></div>
+
+      
+
+      <div class="prose" style="margin-top:40px">
+        <h2>About GameHub</h2>
+        <p>GameHub is a arcade game from SinceraXY, built in HTML5 and JavaScript. It has 13 stars and 0 forks, and the last commit was in unknown. The project started in unknown. One more go is the whole point. The Apache-2.0 licence is explained further down the page.</p>
+        <p>It is made by <a href="https://github.com/SinceraXY" rel="noopener">SinceraXY</a> and released under the
+        <strong>Apache-2.0</strong> licence. Use, change and share it, including commercially. The repository is the
+        source of truth for how to run it and what it needs.</p>
+        <h2>Honest notes</h2>
+        <p>We have not tested every build on every device. Stars and dates come from the GitHub API on
+        12 December 2026. If something here is wrong, the repository is the best place to check.</p>
+        <p><strong>Credit:</strong> GameHub is the work of SinceraXY and its contributors. This page is a
+        directory entry, not a copy.</p>
+      </div>
+    </div>
+
+    <aside style="display:grid;gap:12px;align-content:start">
+      <div class="panel">
+  <span class="label">Licence</span>
+  <h3 style="margin-top:8px">In plain English</h3>
+  <p><strong style="color:var(--text);font-weight:600">You can:</strong> Use, change and share it, including commercially.</p>
+  <p><strong style="color:var(--text);font-weight:600">You must:</strong> Keep the notice, state what you changed, and do not use the author&#x27;s trademarks.</p>
+  <p><a href="../licences.html">All licences explained →</a></p>
+</div>
+      <div class="panel">
+        <span class="label">Topics</span>
+        <div class="tag-row" style="margin-top:10px"><span class="small muted">No topics listed.</span></div>
+      </div>
+      <div class="panel">
+        <span class="label">Source</span>
+        <p style="margin-top:8px" class="mono small">SinceraXY/GameHub</p>
+        <a class="btn btn-secondary btn-sm" href="https://github.com/SinceraXY/GameHub" rel="noopener">Open on GitHub ↗</a>
+      </div>
+    </aside>
+  </div>
+</div>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="row">
+      <a class="logo" href="../index.html" aria-label="Playloop home">
+        <svg aria-hidden="true" focusable="false"><use href="#mark"/></svg>Playloop
+      </a>
+      <nav aria-label="Footer">
+        <a href="../index.html">Play</a>
+        <a href="../best.html">Best of</a>
+        <a href="../new.html">New this month</a>
+        <a href="../all.html">All games</a>
+        <a href="../saved.html">Saved</a>
+        <a href="../about.html">How we choose</a>
+        <a href="../licences.html">Licences</a>
+      </nav>
+    </div>
+    <p>Playloop lists open-source games with a public repository, a clear licence and an author. Each card says
+    whether the game plays in this page or opens on the author's own site. We write our own descriptions and
+    draw our own covers. No trackers, no ads, no accounts, and no API calls from your browser.</p>
+    <div class="row">
+      <span class="label">Data from the public GitHub API · 12 December 2026</span>
+      <span>Playloop by <a href="https://github.com/creagonlabs" rel="noopener">Creagon Labs</a>.
+      Site text is our own. Games belong to their authors.</span>
+    </div>
+  </div>
+</footer>
+<div class="toast-host" id="toasts" aria-live="polite" aria-atomic="true"></div>
+<div class="modal" id="palette" role="dialog" aria-modal="true" aria-label="Search and jump">
+  <div class="pal">
+    <label class="sr-only" for="palette-input">Search games and sections</label>
+    <input id="palette-input" type="search" placeholder="Search games and sections…" autocomplete="off" spellcheck="false">
+    <ul id="palette-list"></ul>
+  </div>
+</div>
+<script src="../js/app.js" defer></script>
+</body>
+</html>

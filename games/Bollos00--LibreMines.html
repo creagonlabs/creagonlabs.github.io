@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LibreMines — play open-source puzzle game in place | Playloop</title>
-<meta name="description" content="Play LibreMines inside the page. An open-source puzzle game by Bollos00. GPL-3.0 licence, 100 stars, source on GitHub.">
+<title>LibreMines — play open-source puzzle game at source | Playloop</title>
+<meta name="description" content="Play LibreMines on Bollos00.github.io in a new tab. An open-source puzzle game by Bollos00. GPL-3.0 licence, 100 stars, source on GitHub.">
 <link rel="canonical" href="https://creagonlabs.github.io/games/Bollos00--LibreMines.html">
 <meta name="theme-color" content="#0B0B0C">
 <meta name="color-scheme" content="dark light">
 <meta property="og:site_name" content="Playloop">
 <meta property="og:type" content="article">
-<meta property="og:title" content="LibreMines — play open-source puzzle game in place | Playloop">
-<meta property="og:description" content="Play LibreMines inside the page. An open-source puzzle game by Bollos00. GPL-3.0 licence, 100 stars, source on GitHub.">
+<meta property="og:title" content="LibreMines — play open-source puzzle game at source | Playloop">
+<meta property="og:description" content="Play LibreMines on Bollos00.github.io in a new tab. An open-source puzzle game by Bollos00. GPL-3.0 licence, 100 stars, source on GitHub.">
 <meta property="og:url" content="https://creagonlabs.github.io/games/Bollos00--LibreMines.html">
 <meta property="og:image" content="https://creagonlabs.github.io/assets/og-cover.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="LibreMines — play open-source puzzle game in place | Playloop">
-<meta name="twitter:description" content="Play LibreMines inside the page. An open-source puzzle game by Bollos00. GPL-3.0 licence, 100 stars, source on GitHub.">
+<meta name="twitter:title" content="LibreMines — play open-source puzzle game at source | Playloop">
+<meta name="twitter:description" content="Play LibreMines on Bollos00.github.io in a new tab. An open-source puzzle game by Bollos00. GPL-3.0 licence, 100 stars, source on GitHub.">
 <meta name="twitter:image" content="https://creagonlabs.github.io/assets/og-cover.png">
 <link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="../assets/app-icon-1024.png">
@@ -108,7 +108,7 @@
     <div class="badges">
       <span class="badge" title="Licence">GPL-3.0</span>
       <span class="badge">Other</span>
-      <span class="badge ok"><span class="dot" aria-hidden="true"></span>Play here</span>
+      <span class="badge off"><span class="dot" aria-hidden="true"></span>Plays off site</span>
       <span class="badge" title="100 GitHub stars">100 stars</span>
       <button class="save-line" type="button" data-save="Bollos00--LibreMines" aria-pressed="false">
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg><span>Save</span>
@@ -119,20 +119,21 @@
 
 <div class="wrap">
   <div class="play-panel" id="player">
-    <div class="player">
-      <iframe src="https://Bollos00.github.io/LibreMines/" title="Play LibreMines" loading="eager"
-        allow="autoplay; fullscreen; gamepad; accelerometer; gyroscope; clipboard-write"
-        referrerpolicy="no-referrer"
-        sandbox="allow-scripts allow-same-origin allow-popups allow-forms allow-modals allow-pointer-lock allow-orientation-lock"></iframe>
+    <div class="offsite-panel">
+      <span class="badge off"><span class="dot" aria-hidden="true"></span>Plays off site</span>
+      <h2 style="font-size:clamp(22px,3vw,28px);letter-spacing:-.03em;margin-top:12px">Play LibreMines on Bollos00.github.io</h2>
+      <p class="small muted" style="max-width:52ch">This game does not allow our page to load it in a frame. The button opens the game on
+the author's own site in a new tab. Nothing is downloaded or copied here.</p>
+      <a class="btn btn-primary" href="https://Bollos00.github.io/LibreMines/" target="_blank" rel="noopener">Play at source ↗</a>
     </div>
     <div class="panel-foot">
-      <span class="badge ok"><span class="dot" aria-hidden="true"></span>Play here</span>
+      <span class="badge off"><span class="dot" aria-hidden="true"></span>Plays off site</span>
       <span class="small">Keyboard, Mouse. 1 player. About 5 minutes.</span>
       <span class="spacer"></span>
-      <button class="btn btn-secondary btn-sm" type="button" id="fullscreen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg> Fullscreen</button>
+      
     </div>
   </div>
-  <p class="small" style="margin-top:10px;color:var(--muted)">Bollos00.github.io serves this game. If it does not start, <a href="Bollos00--LibreMines.html">reload this page</a>.</p>
+  <p class="small" style="margin-top:10px;color:var(--muted)">Play at source is hosted by Bollos00.github.io. The GPL-3.0 licence applies there.</p>
 </div>
 
 <div class="wrap">
@@ -146,7 +147,7 @@
     <tr><td>Author</td><td><a href="https://github.com/Bollos00" rel="noopener">Bollos00</a></td></tr>
     <tr><td>Licence</td><td class="mono"><a href="../licences.html">GPL-3.0</a></td></tr>
     <tr><td>Source</td><td class="mono"><a href="https://github.com/Bollos00/LibreMines" rel="noopener">Bollos00/LibreMines ↗</a></td></tr>
-    <tr><td>Where it plays</td><td>In this page</td></tr>
+    <tr><td>Where it plays</td><td>On the author's site (new tab)</td></tr>
     <tr><td>Last updated</td><td>November 2026</td></tr>
     <tr><td>How long</td><td>5 to 20 minutes</td></tr>
     <tr><td>Players</td><td>1 player</td></tr>
@@ -184,52 +185,52 @@
   </div>
 </article><article class="card">
   <div class="shot" aria-hidden="true">
-    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">CC</text></svg>
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">F</text></svg>
     <span class="badge">MIT</span>
     <span class="badge ok here"><span class="dot"></span>Play here</span>
-    <button class="star" type="button" data-save="sharkdp--cube-composer" aria-pressed="false" aria-label="Save Cube Composer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+    <button class="star" type="button" data-save="thomaspark--flexboxfroggy" aria-pressed="false" aria-label="Save Flexboxfroggy"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
   </div>
   <div class="body">
-    <h3><a href="../games/sharkdp--cube-composer.html">Cube Composer</a></h3>
-    <p class="one-line">Cube Composer is a puzzle game from sharkdp, built in other languages.</p>
+    <h3><a href="../games/thomaspark--flexboxfroggy.html">Flexboxfroggy</a></h3>
+    <p class="one-line">Flexboxfroggy is a puzzle game from thomaspark, built in HTML5 and JavaScript.</p>
     <div class="by">
-      <span>sharkdp</span>
+      <span>thomaspark</span>
       <span aria-hidden="true">·</span>
-      <span>5 min</span>
+      <span>8 min</span>
       <span aria-hidden="true">·</span>
       <span>1 player</span>
     </div>
   </div>
 </article><article class="card">
   <div class="shot" aria-hidden="true">
-    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">R2</text></svg>
-    <span class="badge">MIT</span>
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">P</text></svg>
+    <span class="badge">AGPL-3.0</span>
     <span class="badge off here"><span class="dot"></span>Plays off site</span>
-    <button class="star" type="button" data-save="devrsi0n--React-2048-game" aria-pressed="false" aria-label="Save React 2048 Game"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+    <button class="star" type="button" data-save="pagefaultgames--pokerogue" aria-pressed="false" aria-label="Save Pokerogue"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
   </div>
   <div class="body">
-    <h3><a href="../games/devrsi0n--React-2048-game.html">React 2048 Game</a></h3>
-    <p class="one-line">React 2048 Game is a puzzle game from devrsi0n, built in HTML5 and JavaScript.</p>
+    <h3><a href="../games/pagefaultgames--pokerogue.html">Pokerogue</a></h3>
+    <p class="one-line">Pokerogue is a puzzle game from pagefaultgames, built in HTML5 and JavaScript.</p>
     <div class="by">
-      <span>devrsi0n</span>
+      <span>pagefaultgames</span>
       <span aria-hidden="true">·</span>
-      <span>5 min</span>
+      <span>8 min</span>
       <span aria-hidden="true">·</span>
       <span>1 player</span>
     </div>
   </div>
 </article><article class="card">
   <div class="shot" aria-hidden="true">
-    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">2</text></svg>
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">VT</text></svg>
     <span class="badge">MIT</span>
     <span class="badge off here"><span class="dot"></span>Plays off site</span>
-    <button class="star" type="button" data-save="tpcstld--2048" aria-pressed="false" aria-label="Save 2048"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+    <button class="star" type="button" data-save="Binaryify--vue-tetris" aria-pressed="false" aria-label="Save Vue Tetris"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
   </div>
   <div class="body">
-    <h3><a href="../games/tpcstld--2048.html">2048</a></h3>
-    <p class="one-line">2048 is a puzzle game from tpcstld, built in other languages.</p>
+    <h3><a href="../games/Binaryify--vue-tetris.html">Vue Tetris</a></h3>
+    <p class="one-line">Vue Tetris is a puzzle game from Binaryify, built in HTML5 and JavaScript.</p>
     <div class="by">
-      <span>tpcstld</span>
+      <span>Binaryify</span>
       <span aria-hidden="true">·</span>
       <span>5 min</span>
       <span aria-hidden="true">·</span>
@@ -238,13 +239,7 @@
   </div>
 </article></div>
 
-      <h2 class="h3" style="margin:40px 0 8px">Embed this game</h2>
-      <p class="small muted" style="margin-bottom:12px">Bollos00.github.io allows framing, so the game can sit inside another page.</p>
-      <div class="code">
-        <div class="bar"><span>embed.html</span><button type="button" data-copy>Copy</button></div>
-        <pre>&lt;iframe src=&quot;https://Bollos00.github.io/LibreMines/&quot; width=&quot;960&quot; height=&quot;540&quot; loading=&quot;lazy&quot; allowfullscreen title=&quot;LibreMines&quot;&gt;&lt;/iframe&gt;</pre>
-      </div>
-      <p class="small muted" style="margin-top:10px">Keep the author's credit. The GPL-3.0 licence still applies.</p>
+      
 
       <div class="prose" style="margin-top:40px">
         <h2>About LibreMines</h2>

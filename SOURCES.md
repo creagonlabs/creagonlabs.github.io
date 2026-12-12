@@ -4,18 +4,24 @@ Built 12 December 2026. This file explains where every fact on Playloop comes fr
 gets in, and why most candidates do not.
 
 **The rule: every game is listed, and every card says where it plays.** At this build there are
-**218 games: 190 play in place on our page, and 28 play off site** on the author's own site in a
+**1,362 games: 476 play in place on our page, and 886 play off site** on the author's own site in a
 new tab. A game is never dropped just because its host blocks framing. A game is only dropped when
-it has no licence, no author or no working page at all.
+it has no licence, no author, no working page, or is not a game at all.
 
-Every one of the 190 in-place games was loaded in a real iframe and seen to render before it
-shipped. The 28 off-site games are marked as such on every card, page and filter.
+Every one of the 476 in-place games was loaded in a real iframe and seen to render before it
+shipped. The 886 off-site games are marked as such on every card, page and filter. Of the 1,362
+games, **1,144 came from the games-hunt catalogue** (287 of them play here) and **218 are from the
+original Playloop search** (189 still play here; LibreMines no longer does, see below).
 
 ## 1. Where the data comes from
 
-Everything starts from the **public GitHub REST API**, endpoint `GET /search/repositories`
-(<https://docs.github.com/en/rest/search/search>). No other game site, store, wiki or directory is
-read, copied or scraped. No screenshots are taken from anywhere.
+The main catalogue starts from the **public GitHub REST API**, endpoint `GET /search/repositories`
+(<https://docs.github.com/en/rest/search/search>). The second source is the **games-hunt
+catalogue** supplied as `data/hunt-candidates.json`: 1,342 games with an author, an SPDX licence, a
+source repository and, for 584 of them, a claimed play URL. Its shape is different from ours, so
+`tools/hunt_merge.py` maps it into this catalogue, and `tools/fetch_games.py` calls the same merge
+on every rebuild. Three of the hunt rows live on GitLab; the rest on GitHub. No other game site,
+store, wiki or directory is read, copied or scraped. No screenshots are taken from anywhere.
 
 42 search queries cover the topics `game`, `html5-game`, `javascript-game`, `phaser`, `pixi`,
 `threejs-game`, `godot-web`, `love2d-web`, `pygame-web`, `canvas-game`, `webgl-game`, `wasm-game`,
@@ -90,6 +96,16 @@ frame is a failure. Results are stored per URL in `data/render-proof.json` with 
 boolean, and the checked date. `tools/verify_playable.py` plans the batches, merges the results and
 reports the count.
 
+A page that frames a repository, a readme, a documentation page, a game portal or a landing page
+is a failure even when it renders text. The hunt claims were re-tested one by one in a real iframe
+with `tools/frame_check.js`, which records the frame's title, text, canvas count and controls in
+`data/hunt-frame.json`. A page passes when it has a canvas, or when it has game controls in its own
+text and no readme, download-list, solver, emulator or storefront markers. 482 hunt claims were
+left after removing entries we already had. **287 passed and play here. 195 failed** and are listed
+as off-site links to their own pages, not as in-place games. A further **51 pages that rendered but
+are not games** (portals, a terminal emulator, solvers, tutorials, franchise remakes) are recorded
+with reasons in `data/hunt-rejected.json` and `data/hunt-blocklist.json`.
+
 A build that fails the render test is not thrown away. It stays in the catalogue as an off-site
 entry: `playable: false`, `play.mode: "offsite"`, the game's own URL, a "Plays off site" badge and
 a **Play at source** button that opens in a new tab. Its page has no iframe. This is how games that
@@ -118,10 +134,15 @@ author's own host. If a host starts blocking framing, the game leaves the catalo
 
 | Measure | Count |
 | --- | --- |
-| Games in the catalogue | 218 |
-| Play in place (iframe, proven) | 190 |
-| Play off site (new tab, marked) | 28 |
-| Games rejected | 3,571 |
+| Games in the catalogue | 1,362 |
+| Play in place (iframe, proven) | 476 |
+| Play off site (new tab, marked) | 886 |
+| Came from the games-hunt catalogue | 1,144 |
+| Of those, play in place | 287 |
+| Hunt playable claims re-tested | 482 |
+| Hunt claims that failed the frame test | 195 |
+| Pages removed as not games | 51 |
+| Games rejected by the original pipeline | 3,571 |
 
 ## 7. Known limits
 
@@ -131,10 +152,13 @@ author's own host. If a host starts blocking framing, the game leaves the catalo
 - **An embed can break** without us changing anything. The catalogue is rebuilt and re-checked to
   catch that; until then a broken frame is possible.
 - **Genre inference is rough.** It is a browsing aid, not a review.
-- **Sources are GitHub only.** Codeberg and GitLab were planned and are not wired in yet.
-- **No human has played all 218 games start to finish.** All 190 in-place games rendered in an
-  iframe and all 28 off-site links return a working page; the fun is the reader's call. That is why
-the author and the repository link are shown.
+- **Sources are GitHub and GitLab.** Three hunt rows are GitLab repositories; Codeberg is not wired
+  in.
+- **No human has played all 1,362 games start to finish.** All 476 in-place games rendered in an
+  iframe and all 886 off-site links return a working page; the fun is the reader's call. That is why
+  the author and the repository link are shown.
+- **The hunt's own "playable" flag was not trusted.** Every claim was re-checked; the 287 in-place
+  hunt games are the ones whose frame showed a game.
 - **Some off-site games block framing by choice.** That is allowed here, and the badge says so.
 - **Not a shop.** No ads, payments, accounts or tracking.
 
@@ -147,6 +171,11 @@ python3 tools/build_site.py                  # writes all pages, sitemap and the
 python3 tools/check_arcade.py                # proof, licences, authors, links, tags, sitemap
 python3 tools/check_arcade.py --outbound     # also fetches every external link
 python3 tools/verify_playable.py --report    # how many games have render proof
+
+python3 tools/hunt_merge.py --http           # probe every hunt playable claim
+python3 tools/hunt_merge.py --plan           # write the frame-check windows
+node tools/frame_check.js list.json out.json # real iframe check (headless Chromium)
+python3 tools/hunt_merge.py --merge          # merge the hunt into data/games.json
 ```
 
 ## 9. Sources
