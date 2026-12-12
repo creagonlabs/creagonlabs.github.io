@@ -563,80 +563,11 @@
     });
   }
 
-  /* ---------------- home: opener and grid ---------------- */
+  /* ---------------- home: grid ---------------- */
 
-  var openerFrame = document.getElementById('opener-frame');
   var grid = document.getElementById('grid');
 
   function durationBucket(m) { return m < 5 ? 'short' : (m <= 20 ? 'medium' : 'long'); }
-
-  function heroPool(games) {
-    var pool = games.filter(function (g) { return g.playable; });
-    return pool.length ? pool : games;
-  }
-
-  function openerShow(game) {
-    if (!openerFrame) return;
-    var frame = document.getElementById('opener-iframe');
-    if (!frame) {
-      frame = document.createElement('iframe');
-      frame.id = 'opener-iframe';
-      frame.setAttribute('allow', 'autoplay; fullscreen; gamepad; accelerometer; gyroscope; clipboard-write');
-      frame.setAttribute('referrerpolicy', 'no-referrer');
-      frame.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-popups allow-forms allow-modals allow-pointer-lock allow-orientation-lock');
-      openerFrame.innerHTML = '';
-      openerFrame.appendChild(frame);
-    }
-    frame.src = game.play.url;
-    frame.title = 'Play ' + game.name;
-    document.getElementById('opener-kicker').textContent = 'Daily pick';
-    var title = document.getElementById('opener-title');
-    var link = document.getElementById('opener-link');
-    title.textContent = game.name;
-    link.href = 'games/' + game.id + '.html';
-    document.getElementById('opener-desc').textContent = oneLine(game);
-    document.getElementById('opener-meta').innerHTML =
-      '<span class="badge">' + esc(game.licence) + '</span>' +
-      '<span class="badge">' + (game.minutes || 10) + ' min</span>' +
-      '<span class="badge">' + (game.players === 2 ? '2 players' : '1 player') + '</span>' +
-      '<span class="badge">' + esc((game.controls || ['keyboard']).join(', ')) + '</span>';
-    var page = document.getElementById('opener-page');
-    if (page) page.href = 'games/' + game.id + '.html';
-    var save = document.getElementById('opener-save');
-    if (save) {
-      save.setAttribute('data-save', game.id);
-      save.textContent = 'Save';
-      syncSaveButtons();
-    }
-  }
-
-  if (openerFrame) {
-    var touched = false;
-    var another = document.getElementById('another');
-    if (another) {
-      another.addEventListener('click', function () {
-        touched = true;
-        loadGames().then(function (games) {
-          var pool = heroPool(games);
-          var pick = pool[Math.floor(Math.random() * pool.length)];
-          openerShow(pick);
-        });
-      });
-    }
-
-    /* the daily pick is seeded from the date: same game for everyone, new each day */
-    loadGames().then(function (games) {
-      if (touched) return;
-      var pool = heroPool(games).slice().sort(function (a, b) { return a.id < b.id ? -1 : 1; });
-      if (!pool.length) return;
-      var seed = 0;
-      var day = new Date().toISOString().slice(0, 10);
-      for (var i = 0; i < day.length; i++) seed = (seed * 31 + day.charCodeAt(i)) % 1000000007;
-      var pick = pool[seed % pool.length];
-      var link = document.getElementById('opener-page');
-      if (pick && link && link.getAttribute('href') !== 'games/' + pick.id + '.html') openerShow(pick);
-    }).catch(function () { /* the server-rendered pick stays */ });
-  }
 
   /* ---------------- home: filters, recent ---------------- */
 

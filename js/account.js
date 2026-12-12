@@ -263,7 +263,8 @@
     Array.prototype.forEach.call(hosts, function (host) {
       var panel = host.getAttribute('data-account') === 'panel';
       if (!session) {
-        host.innerHTML = '<button class="account-open" type="button" data-auth-open>Sign in</button>';
+        host.innerHTML = '<button class="account-open" type="button" data-auth-open data-auth-mode="signin">Sign in</button>' +
+          '<a class="account-signup" href="#auth" data-auth-open data-auth-mode="signup">Sign up</a>';
         return;
       }
       var name = username();
@@ -474,7 +475,7 @@
     var menuBtn = t.closest('#menu-open');
     if (menuBtn) { e.preventDefault(); toggleMobileMenu(); return; }
     var opener = t.closest('[data-auth-open]');
-    if (opener) { e.preventDefault(); closeMobileMenu(); openAuth('signin'); return; }
+    if (opener) { e.preventDefault(); closeMobileMenu(); openAuth(opener.getAttribute('data-auth-mode') || 'signin'); return; }
     var closer = t.closest('[data-auth-close]');
     if (closer) { e.preventDefault(); closeAuth(); return; }
     var tab = t.closest('[data-auth-tab]');

@@ -1883,3 +1883,40 @@ kbd {
 /* the command hint is drawn too, so it never depends on a font */
 .palette-key { display: inline-flex; align-items: center; gap: 4px; }
 .palette-key svg { width: 12px; height: 12px; display: block; }
+
+/* ---------- home: no landing page ---------- */
+
+.home-top { border-bottom: 1px solid var(--line); }
+.home-line {
+  padding: 26px 0 24px;
+  color: var(--muted);
+  font-size: 15px;
+  max-width: 70ch;
+}
+.home-line b { color: var(--text); font-weight: 600; }
+
+.account-signup {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 10px;
+  color: var(--muted);
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  white-space: nowrap;
+}
+.account-signup:hover { color: var(--text); }
+.account-panel .account-signup { justify-content: center; margin-top: 4px; }
+
+@media (max-width: 900px) {
+  /* keep the account entry points in the header on phones */
+  #account { display: flex; }
+  .top-tools .account-open { padding: 0 10px; }
+  .account-signup { padding: 0 4px; }
+}
+@media (max-width: 380px) {
+  .account-signup { display: none; }
+}
+#games > .wrap { padding-top: 26px; }
