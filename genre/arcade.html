@@ -1,0 +1,801 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arcade games, open source — Playloop</title>
+<meta name="description" content="38 free arcade games with open licences and public source. Every one plays in place.">
+<link rel="canonical" href="https://creagonlabs.github.io/genre/arcade.html">
+<meta name="theme-color" content="#0B0B0C">
+<meta name="color-scheme" content="dark light">
+<meta property="og:site_name" content="Playloop">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Arcade games, open source — Playloop">
+<meta property="og:description" content="38 free arcade games with open licences and public source. Every one plays in place.">
+<meta property="og:url" content="https://creagonlabs.github.io/genre/arcade.html">
+<meta property="og:image" content="https://creagonlabs.github.io/assets/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Arcade games, open source — Playloop">
+<meta name="twitter:description" content="38 free arcade games with open licences and public source. Every one plays in place.">
+<meta name="twitter:image" content="https://creagonlabs.github.io/assets/og-cover.png">
+<link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/app-icon-1024.png">
+<link rel="preload" href="../assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/site.css">
+<script>try{var t=localStorage.getItem('playloop-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+
+</head>
+<body data-root="../">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <mask id="mark-gap"><rect width="56" height="56" fill="#fff"/><rect y="26" width="56" height="4" fill="#000"/></mask>
+    <symbol id="mark" viewBox="0 0 56 56"><circle cx="28" cy="28" r="26" fill="currentColor" mask="url(#mark-gap)"/></symbol>
+  </defs>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="../index.html" aria-label="Playloop home">
+      <svg aria-hidden="true" focusable="false"><use href="#mark"/></svg>Playloop
+    </a>
+    <nav class="top-nav" aria-label="Main">
+      <a href="../index.html" aria-current="page">Play</a>
+      <a href="../best.html">Best</a>
+      <a href="../new.html">New</a>
+      <a href="../all.html">All games</a>
+      <a href="../saved.html">Saved</a>
+    </nav>
+    <div class="top-tools">
+      <form class="search" role="search" action="../index.html" method="get">
+  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+  <input type="search" name="q" placeholder="Search games" aria-label="Search games by name, author or topic" autocomplete="off">
+  <kbd aria-hidden="true">/</kbd>
+</form>
+      <button class="icon-btn" type="button" id="surprise" aria-label="Open a random game">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><circle cx="8.5" cy="8.5" r="1.4" fill="currentColor"/><circle cx="15.5" cy="8.5" r="1.4" fill="currentColor"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/><circle cx="8.5" cy="15.5" r="1.4" fill="currentColor"/><circle cx="15.5" cy="15.5" r="1.4" fill="currentColor"/></svg><span class="tool-text">Surprise</span>
+      </button>
+      <button class="icon-btn" type="button" id="palette-open" aria-label="Search and jump (Command or Control K)" aria-haspopup="dialog">
+        <span class="palette-key" aria-hidden="true">⌘K</span><span class="palette-glyph" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+      </button>
+      <button class="icon-btn" type="button" id="theme-toggle" aria-label="Switch to light theme" aria-pressed="false">
+        <span id="theme-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4"/></svg></span><span id="theme-label">Light</span>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap">
+    <span class="label">38 games</span>
+    <h1 class="display" style="margin-top:18px">Arcade games, open source.</h1>
+    <p class="lead">One more go. Arcade games with a score to beat.</p>
+    <div class="hero-meta"><div><span class="label">The rule</span><p>Every game here plays inside this page. No link-outs, no store pages.</p></div><div class="stat"><span class="label">Games</span><b>38</b></div><div class="stat"><span class="label">Play here</span><b>38</b></div><div class="stat"><span class="label">Order</span><b>Most stars</b></div></div>
+  </div>
+</section>
+<section class="wrap" style="padding-top:32px;padding-bottom:24px">
+  <div class="grid"><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">S</text></svg>
+    <span class="badge">MIT</span>
+    <span class="badge ok here"><span class="dot"></span>Play here</span>
+    <button class="star" type="button" data-save="donno2048--snake" aria-pressed="false" aria-label="Save Snake"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/donno2048--snake.html">Snake</a></h3>
+    <p class="one-line">Snake is a arcade game from donno2048, built in other languages.</p>
+    <div class="by">
+      <span>donno2048</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">S</text></svg>
+    <span class="badge">Unlicense</span>
+    <span class="badge ok here"><span class="dot"></span>Play here</span>
+    <button class="star" type="button" data-save="epidemian--snake" aria-pressed="false" aria-label="Save Snake"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/epidemian--snake.html">Snake</a></h3>
+    <p class="one-line">Snake is a arcade game from epidemian, built in HTML5 and JavaScript.</p>
+    <div class="by">
+      <span>epidemian</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">B</text></svg>
+    <span class="badge">AGPL-3.0</span>
+    <span class="badge ok here"><span class="dot"></span>Play here</span>
+    <button class="star" type="button" data-save="bemusic--bemuse" aria-pressed="false" aria-label="Save Bemuse"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/bemusic--bemuse.html">Bemuse</a></h3>
+    <p class="one-line">Bemuse is a arcade game from bemusic, built in HTML5 and JavaScript.</p>
+    <div class="by">
+      <span>bemusic</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">I</text></svg>
+    <span class="badge">MIT</span>
+    <span class="badge ok here"><span class="dot"></span>Play here</span>
+    <button class="star" type="button" data-save="susam--invaders" aria-pressed="false" aria-label="Save Invaders"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/susam--invaders.html">Invaders</a></h3>
+    <p class="one-line">Invaders is a arcade game from susam, built in HTML5 and JavaScript.</p>
+    <div class="by">
+      <span>susam</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">SS</text></svg>
+    <span class="badge">MIT</span>
+    <span class="badge ok here"><span class="dot"></span>Play here</span>
+    <button class="star" type="button" data-save="tsoding--smooth-snake" aria-pressed="false" aria-label="Save Smooth Snake"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/tsoding--smooth-snake.html">Smooth Snake</a></h3>
+    <p class="one-line">Smooth Snake is a arcade game from tsoding, built in HTML5 and JavaScript.</p>
+    <div class="by">
+      <span>tsoding</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">S</text></svg>
+    <span class="badge">MIT</span>
+    <span class="badge ok here"><span class="dot"></span>Play here</span>
+    <button class="star" type="button" data-save="JIEJOE-Visual--snakeball" aria-pressed="false" aria-label="Save Snakeball"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/JIEJOE-Visual--snakeball.html">Snakeball</a></h3>
+    <p class="one-line">Snakeball is a arcade game from JIEJOE-Visual, built in other languages.</p>
+    <div class="by">
+      <span>JIEJOE-Visual</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">K</text></svg>
+    <span class="badge">GPL-3.0</span>
+    <span class="badge ok here"><span class="dot"></span>Play here</span>
+    <button class="star" type="button" data-save="ronynn--karui" aria-pressed="false" aria-label="Save Karui"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/ronynn--karui.html">Karui</a></h3>
+    <p class="one-line">Karui is a arcade game from ronynn, built in other languages.</p>
+    <div class="by">
+      <span>ronynn</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">FB</text></svg>
+    <span class="badge">Apache-2.0</span>
+    <span class="badge ok here"><span class="dot"></span>Play here</span>
+    <button class="star" type="button" data-save="mehmetemineker--flappy-bird" aria-pressed="false" aria-label="Save Flappy Bird"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/mehmetemineker--flappy-bird.html">Flappy Bird</a></h3>
+    <p class="one-line">Flappy Bird is a arcade game from mehmetemineker, built in pygame (Python).</p>
+    <div class="by">
+      <span>mehmetemineker</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">I</text></svg>
+    <span class="badge">MIT</span>
+    <span class="badge ok here"><span class="dot"></span>Play here</span>
+    <button class="star" type="button" data-save="scorzy--IdleSpace" aria-pressed="false" aria-label="Save IdleSpace"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/scorzy--IdleSpace.html">IdleSpace</a></h3>
+    <p class="one-line">IdleSpace is a arcade game from scorzy, built in HTML5 and JavaScript.</p>
+    <div class="by">
+      <span>scorzy</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">WO</text></svg>
+    <span class="badge">MIT</span>
+    <span class="badge ok here"><span class="dot"></span>Play here</span>
+    <button class="star" type="button" data-save="HecticKiwi--Web-Osu-Mania" aria-pressed="false" aria-label="Save Web Osu Mania"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/HecticKiwi--Web-Osu-Mania.html">Web Osu Mania</a></h3>
+    <p class="one-line">Web Osu Mania is a arcade game from HecticKiwi, built in HTML5 and JavaScript.</p>
+    <div class="by">
+      <span>HecticKiwi</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">ST</text></svg>
+    <span class="badge">MIT</span>
+    <span class="badge ok here"><span class="dot"></span>Play here</span>
+    <button class="star" type="button" data-save="baterson--svelte-tower-defence" aria-pressed="false" aria-label="Save Svelte Tower Defence"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/baterson--svelte-tower-defence.html">Svelte Tower Defence</a></h3>
+    <p class="one-line">Svelte Tower Defence is a arcade game from baterson, built in HTML5 and JavaScript.</p>
+    <div class="by">
+      <span>baterson</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">AK</text></svg>
+    <span class="badge">MIT</span>
+    <span class="badge ok here"><span class="dot"></span>Play here</span>
+    <button class="star" type="button" data-save="shalabhsingh--A3C_Keras_FlappyBird" aria-pressed="false" aria-label="Save A3C Keras FlappyBird"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/shalabhsingh--A3C_Keras_FlappyBird.html">A3C Keras FlappyBird</a></h3>
+    <p class="one-line">A3C Keras FlappyBird is a arcade game from shalabhsingh, built in pygame (Python).</p>
+    <div class="by">
+      <span>shalabhsingh</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">S</text></svg>
+    <span class="badge">MIT</span>
+    <span class="badge ok here"><span class="dot"></span>Play here</span>
+    <button class="star" type="button" data-save="mrbid--Snowboarder" aria-pressed="false" aria-label="Save Snowboarder"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/mrbid--Snowboarder.html">Snowboarder</a></h3>
+    <p class="one-line">Snowboarder is a arcade game from mrbid, built in other languages.</p>
+    <div class="by">
+      <span>mrbid</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">SJ</text></svg>
+    <span class="badge">MIT</span>
+    <span class="badge ok here"><span class="dot"></span>Play here</span>
+    <button class="star" type="button" data-save="lucasrmagalhaes--snake-js" aria-pressed="false" aria-label="Save Snake Js"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/lucasrmagalhaes--snake-js.html">Snake Js</a></h3>
+    <p class="one-line">Snake Js is a arcade game from lucasrmagalhaes, built in HTML5 and JavaScript.</p>
+    <div class="by">
+      <span>lucasrmagalhaes</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">S</text></svg>
+    <span class="badge">MIT</span>
+    <span class="badge ok here"><span class="dot"></span>Play here</span>
+    <button class="star" type="button" data-save="mrbid--SpaceMiner" aria-pressed="false" aria-label="Save SpaceMiner"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/mrbid--SpaceMiner.html">SpaceMiner</a></h3>
+    <p class="one-line">SpaceMiner is a arcade game from mrbid, built in other languages.</p>
+    <div class="by">
+      <span>mrbid</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">SV</text></svg>
+    <span class="badge">GPL-3.0</span>
+    <span class="badge ok here"><span class="dot"></span>Play here</span>
+    <button class="star" type="button" data-save="ekinkaradag--snake-vue3" aria-pressed="false" aria-label="Save Snake Vue3"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/ekinkaradag--snake-vue3.html">Snake Vue3</a></h3>
+    <p class="one-line">Snake Vue3 is a arcade game from ekinkaradag, built in HTML5 and JavaScript.</p>
+    <div class="by">
+      <span>ekinkaradag</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">M</text></svg>
+    <span class="badge">MIT</span>
+    <span class="badge ok here"><span class="dot"></span>Play here</span>
+    <button class="star" type="button" data-save="WorldOfBasti--MaClicker" aria-pressed="false" aria-label="Save MaClicker"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/WorldOfBasti--MaClicker.html">MaClicker</a></h3>
+    <p class="one-line">MaClicker is a arcade game from WorldOfBasti, built in other languages.</p>
+    <div class="by">
+      <span>WorldOfBasti</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">SA</text></svg>
+    <span class="badge">MIT</span>
+    <span class="badge ok here"><span class="dot"></span>Play here</span>
+    <button class="star" type="button" data-save="dubzdubz--snake.ai" aria-pressed="false" aria-label="Save Snake.ai"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/dubzdubz--snake.ai.html">Snake.ai</a></h3>
+    <p class="one-line">Snake.ai is a arcade game from dubzdubz, built in pygame (Python).</p>
+    <div class="by">
+      <span>dubzdubz</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">C</text></svg>
+    <span class="badge">MIT</span>
+    <span class="badge ok here"><span class="dot"></span>Play here</span>
+    <button class="star" type="button" data-save="flipbit03--cuqueclicker" aria-pressed="false" aria-label="Save Cuqueclicker"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/flipbit03--cuqueclicker.html">Cuqueclicker</a></h3>
+    <p class="one-line">Cuqueclicker is a arcade game from flipbit03, built in WebAssembly.</p>
+    <div class="by">
+      <span>flipbit03</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">C</text></svg>
+    <span class="badge">AGPL-3.0</span>
+    <span class="badge ok here"><span class="dot"></span>Play here</span>
+    <button class="star" type="button" data-save="Exmeaning--ClickZen" aria-pressed="false" aria-label="Save ClickZen"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/Exmeaning--ClickZen.html">ClickZen</a></h3>
+    <p class="one-line">ClickZen is a arcade game from Exmeaning, built in other languages.</p>
+    <div class="by">
+      <span>Exmeaning</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">CS</text></svg>
+    <span class="badge">MIT</span>
+    <span class="badge ok here"><span class="dot"></span>Play here</span>
+    <button class="star" type="button" data-save="Contagious06--console-snake-game" aria-pressed="false" aria-label="Save Console Snake Game"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/Contagious06--console-snake-game.html">Console Snake Game</a></h3>
+    <p class="one-line">Console Snake Game is a arcade game from Contagious06, built in other languages.</p>
+    <div class="by">
+      <span>Contagious06</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">S</text></svg>
+    <span class="badge">MIT</span>
+    <span class="badge ok here"><span class="dot"></span>Play here</span>
+    <button class="star" type="button" data-save="mrbid--Snowling" aria-pressed="false" aria-label="Save Snowling"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/mrbid--Snowling.html">Snowling</a></h3>
+    <p class="one-line">Snowling is a arcade game from mrbid, built in other languages.</p>
+    <div class="by">
+      <span>mrbid</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">S</text></svg>
+    <span class="badge">MIT</span>
+    <span class="badge ok here"><span class="dot"></span>Play here</span>
+    <button class="star" type="button" data-save="mrbid--SNOWBALL2" aria-pressed="false" aria-label="Save SNOWBALL2"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/mrbid--SNOWBALL2.html">SNOWBALL2</a></h3>
+    <p class="one-line">SNOWBALL2 is a arcade game from mrbid, built in other languages.</p>
+    <div class="by">
+      <span>mrbid</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">SI</text></svg>
+    <span class="badge">MIT</span>
+    <span class="badge ok here"><span class="dot"></span>Play here</span>
+    <button class="star" type="button" data-save="smahesh29--Space-Invader-Game" aria-pressed="false" aria-label="Save Space Invader Game"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/smahesh29--Space-Invader-Game.html">Space Invader Game</a></h3>
+    <p class="one-line">Space Invader Game is a arcade game from smahesh29, built in pygame (Python).</p>
+    <div class="by">
+      <span>smahesh29</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">CD</text></svg>
+    <span class="badge">MIT</span>
+    <span class="badge ok here"><span class="dot"></span>Play here</span>
+    <button class="star" type="button" data-save="lzy1960--code-deity" aria-pressed="false" aria-label="Save Code Deity"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/lzy1960--code-deity.html">Code Deity</a></h3>
+    <p class="one-line">Code Deity is a arcade game from lzy1960, built in other languages.</p>
+    <div class="by">
+      <span>lzy1960</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">BG</text></svg>
+    <span class="badge">MIT</span>
+    <span class="badge ok here"><span class="dot"></span>Play here</span>
+    <button class="star" type="button" data-save="DhanushNehru--breakout-game" aria-pressed="false" aria-label="Save Breakout Game"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/DhanushNehru--breakout-game.html">Breakout Game</a></h3>
+    <p class="one-line">Breakout Game is a arcade game from DhanushNehru, built in HTML5 and JavaScript.</p>
+    <div class="by">
+      <span>DhanushNehru</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">FB</text></svg>
+    <span class="badge">MIT</span>
+    <span class="badge ok here"><span class="dot"></span>Play here</span>
+    <button class="star" type="button" data-save="xflipperkast--Flappy-Bird" aria-pressed="false" aria-label="Save Flappy Bird"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/xflipperkast--Flappy-Bird.html">Flappy Bird</a></h3>
+    <p class="one-line">Flappy Bird is a arcade game from xflipperkast, built in HTML5 and JavaScript.</p>
+    <div class="by">
+      <span>xflipperkast</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">EP</text></svg>
+    <span class="badge">MIT</span>
+    <span class="badge ok here"><span class="dot"></span>Play here</span>
+    <button class="star" type="button" data-save="odedw--elm-plane" aria-pressed="false" aria-label="Save Elm Plane"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/odedw--elm-plane.html">Elm Plane</a></h3>
+    <p class="one-line">Elm Plane is a arcade game from odedw, built in other languages.</p>
+    <div class="by">
+      <span>odedw</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">JB</text></svg>
+    <span class="badge">MIT</span>
+    <span class="badge ok here"><span class="dot"></span>Play here</span>
+    <button class="star" type="button" data-save="melcor76--js-breakout" aria-pressed="false" aria-label="Save Js Breakout"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/melcor76--js-breakout.html">Js Breakout</a></h3>
+    <p class="one-line">Js Breakout is a arcade game from melcor76, built in HTML5 and JavaScript.</p>
+    <div class="by">
+      <span>melcor76</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">PA</text></svg>
+    <span class="badge">GPL-3.0</span>
+    <span class="badge ok here"><span class="dot"></span>Play here</span>
+    <button class="star" type="button" data-save="luxedo--pong-almost-from-scratch" aria-pressed="false" aria-label="Save Pong Almost From Scratch"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/luxedo--pong-almost-from-scratch.html">Pong Almost From Scratch</a></h3>
+    <p class="one-line">Pong Almost From Scratch is a arcade game from luxedo, built in HTML5 and JavaScript.</p>
+    <div class="by">
+      <span>luxedo</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">QF</text></svg>
+    <span class="badge">MIT</span>
+    <span class="badge ok here"><span class="dot"></span>Play here</span>
+    <button class="star" type="button" data-save="RandomGamingDev--qr-flappy-bird" aria-pressed="false" aria-label="Save Qr Flappy Bird"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/RandomGamingDev--qr-flappy-bird.html">Qr Flappy Bird</a></h3>
+    <p class="one-line">Qr Flappy Bird is a arcade game from RandomGamingDev, built in HTML5 and JavaScript.</p>
+    <div class="by">
+      <span>RandomGamingDev</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">BC</text></svg>
+    <span class="badge">MIT</span>
+    <span class="badge ok here"><span class="dot"></span>Play here</span>
+    <button class="star" type="button" data-save="remarkablegames--button-clicker" aria-pressed="false" aria-label="Save Button Clicker"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/remarkablegames--button-clicker.html">Button Clicker</a></h3>
+    <p class="one-line">Button Clicker is a arcade game from remarkablegames, built in HTML5 and JavaScript.</p>
+    <div class="by">
+      <span>remarkablegames</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">FB</text></svg>
+    <span class="badge">MIT</span>
+    <span class="badge ok here"><span class="dot"></span>Play here</span>
+    <button class="star" type="button" data-save="yordan-kanchelov--flappy-bird-pixijs" aria-pressed="false" aria-label="Save Flappy Bird Pixijs"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/yordan-kanchelov--flappy-bird-pixijs.html">Flappy Bird Pixijs</a></h3>
+    <p class="one-line">Flappy Bird Pixijs is a arcade game from yordan-kanchelov, built in HTML5 and JavaScript.</p>
+    <div class="by">
+      <span>yordan-kanchelov</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">GB</text></svg>
+    <span class="badge">MIT</span>
+    <span class="badge ok here"><span class="dot"></span>Play here</span>
+    <button class="star" type="button" data-save="MakdumIbrohim--generate-brick-breaker" aria-pressed="false" aria-label="Save Generate Brick Breaker"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/MakdumIbrohim--generate-brick-breaker.html">Generate Brick Breaker</a></h3>
+    <p class="one-line">Generate Brick Breaker is a arcade game from MakdumIbrohim, built in pygame (Python).</p>
+    <div class="by">
+      <span>MakdumIbrohim</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">T</text></svg>
+    <span class="badge">GPL-2.0</span>
+    <span class="badge off here"><span class="dot"></span>Plays off site</span>
+    <button class="star" type="button" data-save="mrbid--TuxPusher" aria-pressed="false" aria-label="Save TuxPusher"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/mrbid--TuxPusher.html">TuxPusher</a></h3>
+    <p class="one-line">TuxPusher is a arcade game from mrbid, built in other languages.</p>
+    <div class="by">
+      <span>mrbid</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">C</text></svg>
+    <span class="badge">GPL-2.0</span>
+    <span class="badge off here"><span class="dot"></span>Plays off site</span>
+    <button class="star" type="button" data-save="mrbid--CoinPusher" aria-pressed="false" aria-label="Save CoinPusher"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/mrbid--CoinPusher.html">CoinPusher</a></h3>
+    <p class="one-line">CoinPusher is a arcade game from mrbid, built in other languages.</p>
+    <div class="by">
+      <span>mrbid</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">AC</text></svg>
+    <span class="badge">GPL-3.0</span>
+    <span class="badge off here"><span class="dot"></span>Plays off site</span>
+    <button class="star" type="button" data-save="Ayfri--Atom-Clicker" aria-pressed="false" aria-label="Save Atom Clicker"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/Ayfri--Atom-Clicker.html">Atom Clicker</a></h3>
+    <p class="one-line">Atom Clicker is a arcade game from Ayfri, built in HTML5 and JavaScript.</p>
+    <div class="by">
+      <span>Ayfri</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="shot" aria-hidden="true">
+    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">PT</text></svg>
+    <span class="badge">MIT</span>
+    <span class="badge off here"><span class="dot"></span>Plays off site</span>
+    <button class="star" type="button" data-save="daltonmenezes--pepper-the-chicken" aria-pressed="false" aria-label="Save Pepper the Chicken"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
+  </div>
+  <div class="body">
+    <h3><a href="../games/daltonmenezes--pepper-the-chicken.html">Pepper the Chicken</a></h3>
+    <p class="one-line">Pepper the Chicken is a arcade game from daltonmenezes, built in HTML5 and JavaScript.</p>
+    <div class="by">
+      <span>daltonmenezes</span>
+      <span aria-hidden="true">·</span>
+      <span>5 min</span>
+      <span aria-hidden="true">·</span>
+      <span>1 player</span>
+    </div>
+  </div>
+</article></div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="row">
+      <a class="logo" href="../index.html" aria-label="Playloop home">
+        <svg aria-hidden="true" focusable="false"><use href="#mark"/></svg>Playloop
+      </a>
+      <nav aria-label="Footer">
+        <a href="../index.html">Play</a>
+        <a href="../best.html">Best of</a>
+        <a href="../new.html">New this month</a>
+        <a href="../all.html">All games</a>
+        <a href="../saved.html">Saved</a>
+        <a href="../about.html">How we choose</a>
+        <a href="../licences.html">Licences</a>
+      </nav>
+    </div>
+    <p>Playloop lists open-source games with a public repository, a clear licence and an author. Each card says
+    whether the game plays in this page or opens on the author's own site. We write our own descriptions and
+    draw our own covers. No trackers, no ads, no accounts, and no API calls from your browser.</p>
+    <div class="row">
+      <span class="label">Data from the public GitHub API · 12 December 2026</span>
+      <span>Playloop by <a href="https://github.com/creagonlabs" rel="noopener">Creagon Labs</a>.
+      Site text is our own. Games belong to their authors.</span>
+    </div>
+  </div>
+</footer>
+<div class="toast-host" id="toasts" aria-live="polite" aria-atomic="true"></div>
+<div class="modal" id="palette" role="dialog" aria-modal="true" aria-label="Search and jump">
+  <div class="pal">
+    <label class="sr-only" for="palette-input">Search games and sections</label>
+    <input id="palette-input" type="search" placeholder="Search games and sections…" autocomplete="off" spellcheck="false">
+    <ul id="palette-list"></ul>
+  </div>
+</div>
+<script src="../js/app.js" defer></script>
+</body>
+</html>
