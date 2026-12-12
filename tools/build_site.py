@@ -213,9 +213,9 @@ def update_index(rows: dict, proof: dict, games: list[dict], totals: dict) -> No
     )
     text = re.sub(r'(<p class="filter-count" id="result-count" aria-live="polite">).*?(</p>)',
                   rf'\g<1>{passed} games\g<2>', text, count=1, flags=re.S)
-    text = text.replace('placeholder="Search 1362 games"', f'placeholder="Search {passed} proven games"')
-    text = text.replace('<meta name="description" content="Play 474 open-source games inside the page.',
-                        f'<meta name="description" content="Play {passed} open-source games that passed a real frame check inside the page.')
+    text = re.sub(r'placeholder="Search \d+[^"]*games?"',
+                  f'placeholder="Search {passed} proven games"', text)
+
     INDEX.write_text(text, encoding="utf-8")
 
 
@@ -365,10 +365,9 @@ def build_collection(path: Path, label: str, title: str, lead: str, listed: list
 
 def update_static_facts(games: list[dict], totals: dict) -> None:
     index = INDEX.read_text(encoding="utf-8")
-    index = re.sub(r"Play \d+ open-source games inside the page\.",
-                   f"Play {totals['passed']} open-source games that passed a frame check inside the page.", index)
-    index = re.sub(r"Play \d+ open-source games inside the page\.",
-                   f"Play {totals['passed']} open-source games that passed a frame check inside the page.", index)
+    index = re.sub(r'content="Play \d+ open-source games[^"]*"',
+                   f'content="Play {totals["passed"]} open-source games that passed a real frame check inside the page. '
+                   'Real licences, real authors, links to the source. No ads and no tracking."', index, count=1)
     INDEX.write_text(index, encoding="utf-8")
 
     about = ROOT / "about.html"
