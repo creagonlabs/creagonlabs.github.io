@@ -448,21 +448,24 @@
       "rpg"
     ],
     "default_branch": "master",
-    "playable": true,
+    "playable": false,
     "play": {
-      "url": "https://Relintai.github.io/broken_seals/",
-      "embed": true,
-      "mode": "embed",
+      "url": "https://relintai.github.io/broken_seals/",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://Relintai.github.io/broken_seals/",
+        "checked": "2026-12-13",
+        "final_url": "https://relintai.github.io/broken_seals/",
         "canvas": true,
         "render": true,
-        "render_signal": "canvas",
-        "render_checked": "2026-12-12",
-        "iframe": false,
-        "frame": true
+        "recovery": {
+          "coverage": 0.2014,
+          "idle_motion": 0.3484,
+          "input_motion": 0.0382,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "Relintai",
@@ -1078,21 +1081,24 @@
       "kubernetes"
     ],
     "default_branch": "main",
-    "playable": true,
+    "playable": false,
     "play": {
-      "url": "https://DaoCloud.github.io/dao-2048/",
-      "embed": true,
-      "mode": "embed",
+      "url": "https://daocloud.github.io/dao-2048/",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://DaoCloud.github.io/dao-2048/",
-        "canvas": false,
+        "checked": "2026-12-13",
+        "final_url": "https://daocloud.github.io/dao-2048/",
+        "canvas": true,
         "render": true,
-        "render_signal": "dom",
-        "render_checked": "2026-12-12",
-        "iframe": false,
-        "frame": true
+        "recovery": {
+          "coverage": 0.3889,
+          "idle_motion": 0,
+          "input_motion": 0.2827,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "DaoCloud",
@@ -1185,21 +1191,24 @@
       "tailwindcss"
     ],
     "default_branch": "master",
-    "playable": true,
+    "playable": false,
     "play": {
-      "url": "https://pillagefirst.com",
-      "embed": true,
-      "mode": "embed",
+      "url": "https://pillagefirst.com/",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://pillagefirst.com",
-        "canvas": false,
+        "checked": "2026-12-13",
+        "final_url": "https://pillagefirst.com/",
+        "canvas": true,
         "render": true,
-        "render_signal": "dom",
-        "render_checked": "2026-12-12",
-        "iframe": false,
-        "frame": true
+        "recovery": {
+          "coverage": 0.6667,
+          "idle_motion": 0,
+          "input_motion": 0.3136,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "jurerotar",
@@ -1342,21 +1351,24 @@
       "javascript"
     ],
     "default_branch": "main",
-    "playable": true,
+    "playable": false,
     "play": {
-      "url": "https://susam.github.io/invaders/",
-      "embed": true,
-      "mode": "embed",
+      "url": "https://susam.net/invaders.html",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://susam.github.io/invaders/",
-        "canvas": false,
+        "checked": "2026-12-13",
+        "final_url": "https://susam.net/invaders.html",
+        "canvas": true,
         "render": true,
-        "render_signal": "dom",
-        "render_checked": "2026-12-12",
-        "iframe": false,
-        "frame": true
+        "recovery": {
+          "coverage": 0.0347,
+          "idle_motion": 0,
+          "input_motion": 0.0023,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "susam",
@@ -1396,21 +1408,24 @@
       "webassembly"
     ],
     "default_branch": "master",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://tsoding.github.io/smooth-snake/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
+        "checked": "2026-12-13",
         "final_url": "https://tsoding.github.io/smooth-snake/",
         "canvas": true,
         "render": true,
-        "render_signal": "canvas",
-        "render_checked": "2026-12-12",
-        "iframe": false,
-        "frame": true
+        "recovery": {
+          "coverage": 0.0208,
+          "idle_motion": 0.0279,
+          "input_motion": 0.028,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "tsoding",
@@ -2378,21 +2393,24 @@
       "idle-game"
     ],
     "default_branch": "master",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://scorzy.github.io/IdleSpace/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
+        "checked": "2026-12-13",
         "final_url": "https://scorzy.github.io/IdleSpace/",
-        "canvas": false,
+        "canvas": true,
         "render": true,
-        "render_signal": "dom",
-        "render_checked": "2026-12-12",
-        "iframe": false,
-        "frame": true
+        "recovery": {
+          "coverage": 0.1,
+          "idle_motion": 0,
+          "input_motion": 0.0116,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "scorzy",
@@ -2426,21 +2444,24 @@
       "javascript-game"
     ],
     "default_branch": "master",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://4ark.me/2048/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
+        "checked": "2026-12-13",
         "final_url": "https://4ark.me/2048/",
-        "canvas": false,
+        "canvas": true,
         "render": true,
-        "render_signal": "dom",
-        "render_checked": "2026-12-12",
-        "iframe": false,
-        "frame": true
+        "recovery": {
+          "coverage": 0.26,
+          "idle_motion": 0,
+          "input_motion": 0.0542,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "gd4Ark",
@@ -2636,21 +2657,24 @@
       "wordle"
     ],
     "default_branch": "main",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://www.gabtoschi.com/letreco/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
+        "checked": "2026-12-13",
         "final_url": "https://www.gabtoschi.com/letreco/",
-        "canvas": false,
+        "canvas": true,
         "render": true,
-        "render_signal": "dom",
-        "render_checked": "2026-12-12",
-        "iframe": false,
-        "frame": true
+        "recovery": {
+          "coverage": 0.13,
+          "idle_motion": 0,
+          "input_motion": 0.1049,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "gabtoschi",
@@ -3355,21 +3379,24 @@
       "js13kgames"
     ],
     "default_branch": "master",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://chiaogu.github.io/stolen-sword/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
+        "checked": "2026-12-13",
         "final_url": "https://chiaogu.github.io/stolen-sword/",
         "canvas": true,
         "render": true,
-        "render_signal": "canvas",
-        "render_checked": "2026-12-12",
-        "iframe": false,
-        "frame": true
+        "recovery": {
+          "coverage": 0.44,
+          "idle_motion": 0.1286,
+          "input_motion": 0.1426,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "chiaogu",
@@ -3511,21 +3538,24 @@
       "html-css-javascript"
     ],
     "default_branch": "main",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://milsaware.github.io/wordled/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
+        "checked": "2026-12-13",
         "final_url": "https://milsaware.github.io/wordled/",
-        "canvas": false,
+        "canvas": true,
         "render": true,
-        "render_signal": "dom",
-        "render_checked": "2026-12-12",
-        "iframe": false,
-        "frame": true
+        "recovery": {
+          "coverage": 0.17,
+          "idle_motion": 0,
+          "input_motion": 0.0121,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "milsaware",
@@ -3673,21 +3703,24 @@
       "self-assessment"
     ],
     "default_branch": "master",
-    "playable": true,
+    "playable": false,
     "play": {
-      "url": "https://Karneades.github.io/Defensomania/",
-      "embed": true,
-      "mode": "embed",
+      "url": "https://karneades.github.io/Defensomania/play/index.html",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://Karneades.github.io/Defensomania/",
-        "canvas": false,
+        "checked": "2026-12-13",
+        "final_url": "https://karneades.github.io/Defensomania/play/index.html",
+        "canvas": true,
         "render": true,
-        "render_signal": "dom",
-        "render_checked": "2026-12-12",
-        "iframe": false,
-        "frame": true
+        "recovery": {
+          "coverage": 0.52,
+          "idle_motion": 0,
+          "input_motion": 0.2779,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "Karneades",
@@ -3728,21 +3761,24 @@
       "webmonetization"
     ],
     "default_branch": "master",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://Quinten.github.io/black-hole-square/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
+        "checked": "2026-12-13",
         "final_url": "https://Quinten.github.io/black-hole-square/",
-        "canvas": false,
+        "canvas": true,
         "render": true,
-        "render_signal": "canvas",
-        "render_checked": "2026-12-12",
-        "iframe": false,
-        "frame": true
+        "recovery": {
+          "coverage": 0.12,
+          "idle_motion": 0.2289,
+          "input_motion": 0.2425,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "Quinten",
@@ -3777,21 +3813,24 @@
       "vim"
     ],
     "default_branch": "main",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://zsweep.com",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
+        "checked": "2026-12-13",
         "final_url": "https://zsweep.com",
-        "canvas": false,
+        "canvas": true,
         "render": true,
-        "render_signal": "dom",
-        "render_checked": "2026-12-12",
-        "iframe": false,
-        "frame": true
+        "recovery": {
+          "coverage": 0.24,
+          "idle_motion": 0,
+          "input_motion": 0.2812,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "xguot",
@@ -5240,21 +5279,24 @@
       "js"
     ],
     "default_branch": "master",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://www.mnimi.ir/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
+        "checked": "2026-12-13",
         "final_url": "https://www.mnimi.ir/",
-        "canvas": false,
+        "canvas": true,
         "render": true,
-        "render_signal": "canvas",
-        "render_checked": "2026-12-12",
-        "iframe": false,
-        "frame": true
+        "recovery": {
+          "coverage": 0.44,
+          "idle_motion": 0.0124,
+          "input_motion": 0.0264,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "sepandhaghighi",
@@ -5403,21 +5445,24 @@
       "webassembly"
     ],
     "default_branch": "master",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://tetris.olzhasar.com/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
+        "checked": "2026-12-13",
         "final_url": "https://tetris.olzhasar.com/",
         "canvas": true,
         "render": true,
-        "render_signal": "canvas",
-        "render_checked": "2026-12-12",
-        "iframe": false,
-        "frame": true
+        "recovery": {
+          "coverage": 0.02,
+          "idle_motion": 0.0063,
+          "input_motion": 0.0127,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "olzhasar",
@@ -5781,21 +5826,24 @@
       "typescript"
     ],
     "default_branch": "main",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://jntm.zkllab.com/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
+        "checked": "2026-12-13",
         "final_url": "https://jntm.zkllab.com/",
-        "canvas": false,
+        "canvas": true,
         "render": true,
-        "render_signal": "dom",
-        "render_checked": "2026-12-12",
-        "iframe": false,
-        "frame": true
+        "recovery": {
+          "coverage": 0.3,
+          "idle_motion": 0,
+          "input_motion": 0.2598,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "ZKLlab",
@@ -5837,21 +5885,24 @@
       "windowsxp"
     ],
     "default_branch": "main",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://minesweeper.sinqi.tools",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
+        "checked": "2026-12-13",
         "final_url": "https://minesweeper.sinqi.tools",
-        "canvas": false,
+        "canvas": true,
         "render": true,
-        "render_signal": "dom",
-        "render_checked": "2026-12-12",
-        "iframe": false,
-        "frame": true
+        "recovery": {
+          "coverage": 0.28,
+          "idle_motion": 0.0004,
+          "input_motion": 0.0283,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "zerosoul",
@@ -6211,21 +6262,24 @@
       "tui"
     ],
     "default_branch": "main",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://flipbit03.github.io/cuqueclicker/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
+        "checked": "2026-12-13",
         "final_url": "https://flipbit03.github.io/cuqueclicker/",
         "canvas": true,
         "render": true,
-        "render_signal": "canvas",
-        "render_checked": "2026-12-12",
-        "iframe": false,
-        "frame": true
+        "recovery": {
+          "coverage": 0.1,
+          "idle_motion": 0,
+          "input_motion": 0.0384,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "flipbit03",
@@ -6419,21 +6473,24 @@
       "snakegame"
     ],
     "default_branch": "master",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://matthewvlietstra.com/projects/university/games/snake-game/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
+        "checked": "2026-12-13",
         "final_url": "https://matthewvlietstra.com/projects/university/games/snake-game/",
         "canvas": true,
         "render": true,
-        "render_signal": "canvas",
-        "render_checked": "2026-12-12",
-        "iframe": false,
-        "frame": true
+        "recovery": {
+          "coverage": 0.39,
+          "idle_motion": 0,
+          "input_motion": 0.3774,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "Contagious06",
@@ -6469,21 +6526,24 @@
       "racing-game"
     ],
     "default_branch": "main",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://aglitchman.github.io/defold-ld50-game/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
+        "checked": "2026-12-13",
         "final_url": "https://aglitchman.github.io/defold-ld50-game/",
         "canvas": true,
         "render": true,
-        "render_signal": "canvas",
-        "render_checked": "2026-12-12",
-        "iframe": false,
-        "frame": true
+        "recovery": {
+          "coverage": 0.33,
+          "idle_motion": 0.0505,
+          "input_motion": 0.2894,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "aglitchman",
@@ -6524,21 +6584,24 @@
       "cargame"
     ],
     "default_branch": "main",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://mrbid.github.io/porydrive/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
+        "checked": "2026-12-13",
         "final_url": "https://mrbid.github.io/porydrive/",
         "canvas": true,
         "render": true,
-        "render_signal": "canvas",
-        "render_checked": "2026-12-12",
-        "iframe": false,
-        "frame": true
+        "recovery": {
+          "coverage": 0.24,
+          "idle_motion": 0.0521,
+          "input_motion": 0.05,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "mrbid",
@@ -6635,21 +6698,24 @@
       "html5-canvas"
     ],
     "default_branch": "main",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://thumbfeed.com/emoji-minesweeper/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
+        "checked": "2026-12-13",
         "final_url": "https://thumbfeed.com/emoji-minesweeper/",
-        "canvas": false,
+        "canvas": true,
         "render": true,
-        "render_signal": "canvas",
-        "render_checked": "2026-12-12",
-        "iframe": false,
-        "frame": true
+        "recovery": {
+          "coverage": 0.22,
+          "idle_motion": 0,
+          "input_motion": 0.1734,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "michaelkolesidis",
@@ -7227,21 +7293,24 @@
       "open-source"
     ],
     "default_branch": "main",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://mnito.github.io/factors-game/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
+        "checked": "2026-12-13",
         "final_url": "https://mnito.github.io/factors-game/",
         "canvas": true,
         "render": true,
-        "render_signal": "canvas",
-        "render_checked": "2026-12-12",
-        "iframe": false,
-        "frame": true
+        "recovery": {
+          "coverage": 0.15,
+          "idle_motion": 0,
+          "input_motion": 0.0153,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "mnito",
@@ -7280,21 +7349,24 @@
       "memory-game"
     ],
     "default_branch": "main",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://codeaashu.github.io/Memory-Card-Game/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
+        "checked": "2026-12-13",
         "final_url": "https://codeaashu.github.io/Memory-Card-Game/",
-        "canvas": false,
+        "canvas": true,
         "render": true,
-        "render_signal": "nodes",
-        "render_checked": "2026-12-12",
-        "iframe": false,
-        "frame": true
+        "recovery": {
+          "coverage": 0.21,
+          "idle_motion": 0,
+          "input_motion": 0.0015,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "codeaashu",
@@ -7336,21 +7408,24 @@
       "looking-for-contributors"
     ],
     "default_branch": "main",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://pencil-puzzles.org/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
+        "checked": "2026-12-13",
         "final_url": "https://pencil-puzzles.org/",
-        "canvas": false,
+        "canvas": true,
         "render": true,
-        "render_signal": "dom",
-        "render_checked": "2026-12-12",
-        "iframe": false,
-        "frame": true
+        "recovery": {
+          "coverage": 0.31,
+          "idle_motion": 0,
+          "input_motion": 0.14,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "emieks",
@@ -7699,21 +7774,24 @@
       "platformer"
     ],
     "default_branch": "main",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://www.antoniocaggiano.eu/ncJump-artifacts/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
+        "checked": "2026-12-13",
         "final_url": "https://www.antoniocaggiano.eu/ncJump-artifacts/",
         "canvas": true,
         "render": true,
-        "render_signal": "canvas",
-        "render_checked": "2026-12-12",
-        "iframe": false,
-        "frame": true
+        "recovery": {
+          "coverage": 0.71,
+          "idle_motion": 0.0062,
+          "input_motion": 0.031,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "Fahien",
@@ -8223,21 +8301,24 @@
       "typescript"
     ],
     "default_branch": "main",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://AhsanAyaz.github.io/ng-2048/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
+        "checked": "2026-12-13",
         "final_url": "https://AhsanAyaz.github.io/ng-2048/",
-        "canvas": false,
+        "canvas": true,
         "render": true,
-        "render_signal": "canvas",
-        "render_checked": "2026-12-12",
-        "iframe": false,
-        "frame": true
+        "recovery": {
+          "coverage": 0,
+          "idle_motion": 0,
+          "input_motion": 0.0064,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "AhsanAyaz",
@@ -9513,21 +9594,24 @@
       "webgl2"
     ],
     "default_branch": "master",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://Platane.github.io/jurassic-nursery/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
+        "checked": "2026-12-13",
         "final_url": "https://Platane.github.io/jurassic-nursery/",
         "canvas": true,
         "render": true,
-        "render_signal": "canvas",
-        "render_checked": "2026-12-12",
-        "iframe": false,
-        "frame": true
+        "recovery": {
+          "coverage": 0.19,
+          "idle_motion": 0.0052,
+          "input_motion": 0.0095,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "Platane",
@@ -9723,21 +9807,24 @@
       "sdl2"
     ],
     "default_branch": "master",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://Green-Sky.github.io/miniTD/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
+        "checked": "2026-12-13",
         "final_url": "https://Green-Sky.github.io/miniTD/",
         "canvas": true,
         "render": true,
-        "render_signal": "canvas",
-        "render_checked": "2026-12-12",
-        "iframe": false,
-        "frame": true
+        "recovery": {
+          "coverage": 0.18,
+          "idle_motion": 0.1238,
+          "input_motion": 0.0015,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "Green-Sky",
@@ -11924,21 +12011,24 @@
     ],
     "id": "tsherif--space-shooter.c",
     "origin": "hunt",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://tsherif.github.io/space-shooter.c/site/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
+        "checked": "2026-12-13",
         "final_url": "https://tsherif.github.io/space-shooter.c/site/",
         "canvas": true,
         "render": true,
-        "frame": true,
-        "render_signal": "canvas",
-        "render_checked": "2026-12-12",
-        "iframe": true
+        "recovery": {
+          "coverage": 0.08,
+          "idle_motion": 0.0021,
+          "input_motion": 0.0158,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     }
   },
@@ -11968,21 +12058,24 @@
     ],
     "id": "hexianWeb--CubeCity",
     "origin": "hunt",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://cube-city.vercel.app",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
+        "checked": "2026-12-13",
         "final_url": "https://cube-city.vercel.app",
-        "canvas": false,
+        "canvas": true,
         "render": true,
-        "frame": true,
-        "render_signal": "dom",
-        "render_checked": "2026-12-12",
-        "iframe": true
+        "recovery": {
+          "coverage": 0.13,
+          "idle_motion": 0,
+          "input_motion": 0.0501,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     }
   },

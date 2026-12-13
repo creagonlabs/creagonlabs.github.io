@@ -1,0 +1,2769 @@
+{
+ "generated": "2026-12-13T06:51:08.521Z",
+ "viewport": "1280x720",
+ "rule": "see data/recover-queue.json",
+ "recovered": [
+  {
+   "id": "Relintai--broken_seals",
+   "name": "Broken Seals",
+   "repo": "Relintai/broken_seals",
+   "frame_url": "https://Relintai.github.io/broken_seals/",
+   "last_reason": "nearly empty: content covers 0% of the frame",
+   "candidates": [
+    "https://Relintai.github.io/broken_seals/",
+    "https://github.com/Relintai/broken_seals",
+    "https://raw.githack.com/Relintai/broken_seals/master/dist/index.html",
+    "https://raw.githack.com/Relintai/broken_seals/master/build/index.html",
+    "https://raw.githack.com/Relintai/broken_seals/master/docs/index.html",
+    "https://raw.githack.com/Relintai/broken_seals/master/public/index.html",
+    "https://raw.githack.com/Relintai/broken_seals/master/demo/index.html",
+    "https://raw.githack.com/Relintai/broken_seals/master/play/index.html",
+    "https://relintai.github.io/broken_seals/",
+    "https://relintai.github.io/broken_seals/dist/index.html",
+    "https://relintai.github.io/broken_seals/build/index.html",
+    "https://relintai.github.io/broken_seals/docs/index.html",
+    "https://relintai.github.io/broken_seals/public/index.html",
+    "https://relintai.github.io/broken_seals/demo/index.html",
+    "https://relintai.github.io/broken_seals/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://Relintai.github.io/broken_seals/",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0.3484,
+     "input": 0.0382,
+     "coverage": 0.2014,
+     "canvas": 921600,
+     "board": 0,
+     "text": 4882,
+     "title": "Broken Seals (DEBUG)"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://relintai.github.io/broken_seals/",
+   "last_tried": "https://Relintai.github.io/broken_seals/",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0.2014,
+    "idle": 0.3484,
+    "input": 0.0382,
+    "shot": ".quality/recover/Relintai--broken_seals.png",
+    "title": "Broken Seals (DEBUG)",
+    "checked": "2026-12-13T06:10:59.743Z"
+   }
+  },
+  {
+   "id": "DaoCloud--dao-2048",
+   "name": "Dao 2048",
+   "repo": "DaoCloud/dao-2048",
+   "frame_url": "https://DaoCloud.github.io/dao-2048/",
+   "last_reason": "needs a scroll at 1280x720",
+   "candidates": [
+    "https://DaoCloud.github.io/dao-2048/",
+    "https://github.com/DaoCloud/dao-2048",
+    "http://daocloud.github.io/dao-2048/",
+    "https://raw.githack.com/DaoCloud/dao-2048/main/dist/index.html",
+    "https://raw.githack.com/DaoCloud/dao-2048/main/build/index.html",
+    "https://raw.githack.com/DaoCloud/dao-2048/main/docs/index.html",
+    "https://raw.githack.com/DaoCloud/dao-2048/main/public/index.html",
+    "https://raw.githack.com/DaoCloud/dao-2048/main/demo/index.html",
+    "https://raw.githack.com/DaoCloud/dao-2048/main/play/index.html",
+    "https://daocloud.github.io/dao-2048/",
+    "https://daocloud.github.io/dao-2048/dist/index.html",
+    "https://daocloud.github.io/dao-2048/build/index.html",
+    "https://daocloud.github.io/dao-2048/docs/index.html",
+    "https://daocloud.github.io/dao-2048/public/index.html",
+    "https://daocloud.github.io/dao-2048/demo/index.html",
+    "https://daocloud.github.io/dao-2048/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://DaoCloud.github.io/dao-2048/",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0,
+     "input": 0.2827,
+     "coverage": 0.3889,
+     "canvas": 0,
+     "board": 20,
+     "text": 961,
+     "title": "2048"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://daocloud.github.io/dao-2048/",
+   "last_tried": "https://DaoCloud.github.io/dao-2048/",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0.3889,
+    "idle": 0,
+    "input": 0.2827,
+    "shot": ".quality/recover/DaoCloud--dao-2048.png",
+    "title": "2048",
+    "checked": "2026-12-13T06:14:48.780Z"
+   }
+  },
+  {
+   "id": "jurerotar--Pillage-First-Ask-Questions-Later",
+   "name": "Pillage First Ask Questions Later",
+   "repo": "jurerotar/Pillage-First-Ask-Questions-Later",
+   "frame_url": "https://pillagefirst.com",
+   "last_reason": "needs a scroll at 1280x720",
+   "candidates": [
+    "https://pillagefirst.com",
+    "https://github.com/jurerotar/Pillage-First-Ask-Questions-Later",
+    "https://raw.githack.com/jurerotar/Pillage-First-Ask-Questions-Later/master/dist/index.html",
+    "https://raw.githack.com/jurerotar/Pillage-First-Ask-Questions-Later/master/build/index.html",
+    "https://raw.githack.com/jurerotar/Pillage-First-Ask-Questions-Later/master/docs/index.html",
+    "https://raw.githack.com/jurerotar/Pillage-First-Ask-Questions-Later/master/public/index.html",
+    "https://raw.githack.com/jurerotar/Pillage-First-Ask-Questions-Later/master/demo/index.html",
+    "https://raw.githack.com/jurerotar/Pillage-First-Ask-Questions-Later/master/play/index.html",
+    "https://jurerotar.github.io/Pillage-First-Ask-Questions-Later/",
+    "https://jurerotar.github.io/Pillage-First-Ask-Questions-Later/dist/index.html",
+    "https://jurerotar.github.io/Pillage-First-Ask-Questions-Later/build/index.html",
+    "https://jurerotar.github.io/Pillage-First-Ask-Questions-Later/docs/index.html",
+    "https://jurerotar.github.io/Pillage-First-Ask-Questions-Later/public/index.html",
+    "https://jurerotar.github.io/Pillage-First-Ask-Questions-Later/demo/index.html",
+    "https://jurerotar.github.io/Pillage-First-Ask-Questions-Later/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://pillagefirst.com",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0,
+     "input": 0.3136,
+     "coverage": 0.6667,
+     "canvas": 0,
+     "board": 74,
+     "text": 9402,
+     "title": "Pillage First! (Ask Questions Later)"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://pillagefirst.com/",
+   "last_tried": "https://pillagefirst.com",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0.6667,
+    "idle": 0,
+    "input": 0.3136,
+    "shot": ".quality/recover/jurerotar--Pillage-First-Ask-Questions-Later.png",
+    "title": "Pillage First! (Ask Questions Later)",
+    "checked": "2026-12-13T06:15:34.444Z"
+   }
+  },
+  {
+   "id": "susam--invaders",
+   "name": "Invaders",
+   "repo": "susam/invaders",
+   "frame_url": "https://susam.github.io/invaders/",
+   "last_reason": "needs a scroll at 1280x720",
+   "candidates": [
+    "https://susam.github.io/invaders/",
+    "https://github.com/susam/invaders",
+    "https://susam.net/invaders.html",
+    "https://raw.githack.com/susam/invaders/main/dist/index.html",
+    "https://raw.githack.com/susam/invaders/main/build/index.html",
+    "https://raw.githack.com/susam/invaders/main/docs/index.html",
+    "https://raw.githack.com/susam/invaders/main/public/index.html",
+    "https://raw.githack.com/susam/invaders/main/demo/index.html",
+    "https://raw.githack.com/susam/invaders/main/play/index.html",
+    "https://susam.github.io/invaders/dist/index.html",
+    "https://susam.github.io/invaders/build/index.html",
+    "https://susam.github.io/invaders/docs/index.html",
+    "https://susam.github.io/invaders/public/index.html",
+    "https://susam.github.io/invaders/demo/index.html",
+    "https://susam.github.io/invaders/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://susam.github.io/invaders/",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "no game",
+     "note": "text page, not a game",
+     "idle": 0,
+     "input": 0,
+     "coverage": 0,
+     "canvas": 0,
+     "board": 0,
+     "text": 11052,
+     "title": "Andromeda Invaders | invaders"
+    },
+    {
+     "url": "https://github.com/susam/invaders",
+     "status": 200,
+     "framing": "refused",
+     "verdict": "not a game page",
+     "note": "repository page, not a game page"
+    },
+    {
+     "url": "https://susam.net/invaders.html",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0,
+     "input": 0.0023,
+     "coverage": 0.0347,
+     "canvas": 563327,
+     "board": 0,
+     "text": 21,
+     "title": "Andromeda Invaders"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://susam.net/invaders.html",
+   "last_tried": "https://susam.net/invaders.html",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0.0347,
+    "idle": 0,
+    "input": 0.0023,
+    "shot": ".quality/recover/susam--invaders.png",
+    "title": "Andromeda Invaders",
+    "checked": "2026-12-13T06:16:27.841Z"
+   }
+  },
+  {
+   "id": "tsoding--smooth-snake",
+   "name": "Smooth Snake",
+   "repo": "tsoding/smooth-snake",
+   "frame_url": "https://tsoding.github.io/smooth-snake/",
+   "last_reason": "nearly empty: content covers 3% of the frame",
+   "candidates": [
+    "https://tsoding.github.io/smooth-snake/",
+    "https://github.com/tsoding/smooth-snake",
+    "http://tsoding.github.io/smooth-snake",
+    "https://raw.githack.com/tsoding/smooth-snake/master/dist/index.html",
+    "https://raw.githack.com/tsoding/smooth-snake/master/build/index.html",
+    "https://raw.githack.com/tsoding/smooth-snake/master/docs/index.html",
+    "https://raw.githack.com/tsoding/smooth-snake/master/public/index.html",
+    "https://raw.githack.com/tsoding/smooth-snake/master/demo/index.html",
+    "https://raw.githack.com/tsoding/smooth-snake/master/play/index.html",
+    "https://tsoding.github.io/smooth-snake/dist/index.html",
+    "https://tsoding.github.io/smooth-snake/build/index.html",
+    "https://tsoding.github.io/smooth-snake/docs/index.html",
+    "https://tsoding.github.io/smooth-snake/public/index.html",
+    "https://tsoding.github.io/smooth-snake/demo/index.html",
+    "https://tsoding.github.io/smooth-snake/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://tsoding.github.io/smooth-snake/",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0.0279,
+     "input": 0.028,
+     "coverage": 0.0208,
+     "canvas": 921600,
+     "board": 0,
+     "text": 0,
+     "title": "Smooth Snake"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://tsoding.github.io/smooth-snake/",
+   "last_tried": "https://tsoding.github.io/smooth-snake/",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0.0208,
+    "idle": 0.0279,
+    "input": 0.028,
+    "shot": ".quality/recover/tsoding--smooth-snake.png",
+    "title": "Smooth Snake",
+    "checked": "2026-12-13T06:16:32.486Z"
+   }
+  },
+  {
+   "id": "scorzy--IdleSpace",
+   "name": "IdleSpace",
+   "repo": "scorzy/IdleSpace",
+   "frame_url": "https://scorzy.github.io/IdleSpace/",
+   "last_reason": "nearly empty: content covers 0% of the frame",
+   "candidates": [
+    "https://scorzy.github.io/IdleSpace/",
+    "https://github.com/scorzy/IdleSpace",
+    "https://raw.githack.com/scorzy/IdleSpace/master/dist/index.html",
+    "https://raw.githack.com/scorzy/IdleSpace/master/build/index.html",
+    "https://raw.githack.com/scorzy/IdleSpace/master/docs/index.html",
+    "https://raw.githack.com/scorzy/IdleSpace/master/public/index.html",
+    "https://raw.githack.com/scorzy/IdleSpace/master/demo/index.html",
+    "https://raw.githack.com/scorzy/IdleSpace/master/play/index.html",
+    "https://scorzy.github.io/IdleSpace/dist/index.html",
+    "https://scorzy.github.io/IdleSpace/build/index.html",
+    "https://scorzy.github.io/IdleSpace/docs/index.html",
+    "https://scorzy.github.io/IdleSpace/public/index.html",
+    "https://scorzy.github.io/IdleSpace/demo/index.html",
+    "https://scorzy.github.io/IdleSpace/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://scorzy.github.io/IdleSpace/",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0,
+     "input": 0.0116,
+     "coverage": 0.0972,
+     "canvas": 0,
+     "board": 50,
+     "text": 1370,
+     "title": "IdleSpace"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://scorzy.github.io/IdleSpace/",
+   "last_tried": "https://scorzy.github.io/IdleSpace/",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0.1,
+    "idle": 0,
+    "input": 0.0116,
+    "shot": ".quality/recover/scorzy--IdleSpace.png",
+    "checked": "2026-12-13T00:00:00.000Z"
+   }
+  },
+  {
+   "id": "gd4Ark--2048",
+   "name": "2048",
+   "repo": "gd4Ark/2048",
+   "frame_url": "https://4ark.me/2048/",
+   "last_reason": "nearly empty: content covers 0% of the frame",
+   "candidates": [
+    "https://4ark.me/2048/",
+    "https://github.com/gd4Ark/2048",
+    "https://raw.githack.com/gd4Ark/2048/master/dist/index.html",
+    "https://raw.githack.com/gd4Ark/2048/master/build/index.html",
+    "https://raw.githack.com/gd4Ark/2048/master/docs/index.html",
+    "https://raw.githack.com/gd4Ark/2048/master/public/index.html",
+    "https://raw.githack.com/gd4Ark/2048/master/demo/index.html",
+    "https://raw.githack.com/gd4Ark/2048/master/play/index.html",
+    "https://gd4ark.github.io/2048/",
+    "https://gd4ark.github.io/2048/dist/index.html",
+    "https://gd4ark.github.io/2048/build/index.html",
+    "https://gd4ark.github.io/2048/docs/index.html",
+    "https://gd4ark.github.io/2048/public/index.html",
+    "https://gd4ark.github.io/2048/demo/index.html",
+    "https://gd4ark.github.io/2048/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://4ark.me/2048/",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0,
+     "input": 0.0542,
+     "coverage": 0.2569,
+     "canvas": 0,
+     "board": 18,
+     "text": 1238,
+     "title": "2048"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://4ark.me/2048/",
+   "last_tried": "https://4ark.me/2048/",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0.26,
+    "idle": 0,
+    "input": 0.0542,
+    "shot": ".quality/recover/gd4Ark--2048.png",
+    "checked": "2026-12-13T00:00:00.000Z"
+   }
+  },
+  {
+   "id": "Quillraven--Quilly-s-Adventure",
+   "name": "Quilly S Adventure",
+   "repo": "Quillraven/Quilly-s-Adventure",
+   "frame_url": "https://Quillraven.github.io/Quilly-s-Adventure/",
+   "last_reason": "nearly empty: content covers 6% of the frame",
+   "candidates": [
+    "https://Quillraven.github.io/Quilly-s-Adventure/",
+    "https://github.com/Quillraven/Quilly-s-Adventure",
+    "https://quillraven.github.io/Quilly-s-Adventure/",
+    "https://raw.githack.com/Quillraven/Quilly-s-Adventure/master/dist/index.html",
+    "https://raw.githack.com/Quillraven/Quilly-s-Adventure/master/build/index.html",
+    "https://raw.githack.com/Quillraven/Quilly-s-Adventure/master/docs/index.html",
+    "https://raw.githack.com/Quillraven/Quilly-s-Adventure/master/public/index.html",
+    "https://raw.githack.com/Quillraven/Quilly-s-Adventure/master/demo/index.html",
+    "https://raw.githack.com/Quillraven/Quilly-s-Adventure/master/play/index.html",
+    "https://quillraven.github.io/Quilly-s-Adventure/dist/index.html",
+    "https://quillraven.github.io/Quilly-s-Adventure/build/index.html",
+    "https://quillraven.github.io/Quilly-s-Adventure/docs/index.html",
+    "https://quillraven.github.io/Quilly-s-Adventure/public/index.html",
+    "https://quillraven.github.io/Quilly-s-Adventure/demo/index.html",
+    "https://quillraven.github.io/Quilly-s-Adventure/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://Quillraven.github.io/Quilly-s-Adventure/",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0,
+     "input": 0.0485,
+     "coverage": 0,
+     "canvas": 921600,
+     "board": 0,
+     "text": 227188,
+     "title": "Quilly's Adventure"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://quillraven.github.io/Quilly-s-Adventure/",
+   "last_tried": "https://Quillraven.github.io/Quilly-s-Adventure/",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0,
+    "idle": 0,
+    "input": 0.0485,
+    "shot": ".quality/recover/Quillraven--Quilly-s-Adventure.png",
+    "title": "Quilly's Adventure",
+    "checked": "2026-12-13T06:50:15.843Z"
+   }
+  },
+  {
+   "id": "gabtoschi--letreco",
+   "name": "Letreco",
+   "repo": "gabtoschi/letreco",
+   "frame_url": "https://www.gabtoschi.com/letreco/",
+   "last_reason": "nearly empty: content covers 0% of the frame",
+   "candidates": [
+    "https://www.gabtoschi.com/letreco/",
+    "https://github.com/gabtoschi/letreco",
+    "https://gabtoschi.com/letreco",
+    "https://raw.githack.com/gabtoschi/letreco/main/dist/index.html",
+    "https://raw.githack.com/gabtoschi/letreco/main/build/index.html",
+    "https://raw.githack.com/gabtoschi/letreco/main/docs/index.html",
+    "https://raw.githack.com/gabtoschi/letreco/main/public/index.html",
+    "https://raw.githack.com/gabtoschi/letreco/main/demo/index.html",
+    "https://raw.githack.com/gabtoschi/letreco/main/play/index.html",
+    "https://gabtoschi.github.io/letreco/",
+    "https://gabtoschi.github.io/letreco/dist/index.html",
+    "https://gabtoschi.github.io/letreco/build/index.html",
+    "https://gabtoschi.github.io/letreco/docs/index.html",
+    "https://gabtoschi.github.io/letreco/public/index.html",
+    "https://gabtoschi.github.io/letreco/demo/index.html",
+    "https://gabtoschi.github.io/letreco/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://www.gabtoschi.com/letreco/",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0,
+     "input": 0.1049,
+     "coverage": 0.125,
+     "canvas": 0,
+     "board": 60,
+     "text": 85,
+     "title": "Letreco"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://www.gabtoschi.com/letreco/",
+   "last_tried": "https://www.gabtoschi.com/letreco/",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0.13,
+    "idle": 0,
+    "input": 0.1049,
+    "shot": ".quality/recover/gabtoschi--letreco.png",
+    "checked": "2026-12-13T00:00:00.000Z"
+   }
+  },
+  {
+   "id": "chiaogu--stolen-sword",
+   "name": "Stolen Sword",
+   "repo": "chiaogu/stolen-sword",
+   "frame_url": "https://chiaogu.github.io/stolen-sword/",
+   "last_reason": "nearly empty: content covers 0% of the frame",
+   "candidates": [
+    "https://chiaogu.github.io/stolen-sword/",
+    "https://github.com/chiaogu/stolen-sword",
+    "https://raw.githack.com/chiaogu/stolen-sword/master/dist/index.html",
+    "https://raw.githack.com/chiaogu/stolen-sword/master/build/index.html",
+    "https://raw.githack.com/chiaogu/stolen-sword/master/docs/index.html",
+    "https://raw.githack.com/chiaogu/stolen-sword/master/public/index.html",
+    "https://raw.githack.com/chiaogu/stolen-sword/master/demo/index.html",
+    "https://raw.githack.com/chiaogu/stolen-sword/master/play/index.html",
+    "https://chiaogu.github.io/stolen-sword/dist/index.html",
+    "https://chiaogu.github.io/stolen-sword/build/index.html",
+    "https://chiaogu.github.io/stolen-sword/docs/index.html",
+    "https://chiaogu.github.io/stolen-sword/public/index.html",
+    "https://chiaogu.github.io/stolen-sword/demo/index.html",
+    "https://chiaogu.github.io/stolen-sword/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://chiaogu.github.io/stolen-sword/",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0.1286,
+     "input": 0.1426,
+     "coverage": 0.4375,
+     "canvas": 356400,
+     "board": 0,
+     "text": 33532,
+     "title": "Stolen Sword"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://chiaogu.github.io/stolen-sword/",
+   "last_tried": "https://chiaogu.github.io/stolen-sword/",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0.44,
+    "idle": 0.1286,
+    "input": 0.1426,
+    "shot": ".quality/recover/chiaogu--stolen-sword.png",
+    "checked": "2026-12-13T00:00:00.000Z"
+   }
+  },
+  {
+   "id": "milsaware--wordled",
+   "name": "Wordled",
+   "repo": "milsaware/wordled",
+   "frame_url": "https://milsaware.github.io/wordled/",
+   "last_reason": "nearly empty: content covers 0% of the frame",
+   "candidates": [
+    "https://milsaware.github.io/wordled/",
+    "https://github.com/milsaware/wordled",
+    "https://raw.githack.com/milsaware/wordled/main/dist/index.html",
+    "https://raw.githack.com/milsaware/wordled/main/build/index.html",
+    "https://raw.githack.com/milsaware/wordled/main/docs/index.html",
+    "https://raw.githack.com/milsaware/wordled/main/public/index.html",
+    "https://raw.githack.com/milsaware/wordled/main/demo/index.html",
+    "https://raw.githack.com/milsaware/wordled/main/play/index.html",
+    "https://milsaware.github.io/wordled/dist/index.html",
+    "https://milsaware.github.io/wordled/build/index.html",
+    "https://milsaware.github.io/wordled/docs/index.html",
+    "https://milsaware.github.io/wordled/public/index.html",
+    "https://milsaware.github.io/wordled/demo/index.html",
+    "https://milsaware.github.io/wordled/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://milsaware.github.io/wordled/",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0,
+     "input": 0.0121,
+     "coverage": 0.1667,
+     "canvas": 0,
+     "board": 0,
+     "text": 53,
+     "title": "Wordled - A Wordle based game"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://milsaware.github.io/wordled/",
+   "last_tried": "https://milsaware.github.io/wordled/",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0.17,
+    "idle": 0,
+    "input": 0.0121,
+    "shot": ".quality/recover/milsaware--wordled.png",
+    "checked": "2026-12-13T00:00:00.000Z"
+   }
+  },
+  {
+   "id": "Karneades--Defensomania",
+   "name": "Defensomania",
+   "repo": "Karneades/Defensomania",
+   "frame_url": "https://Karneades.github.io/Defensomania/",
+   "last_reason": "needs a scroll at 1280x720",
+   "candidates": [
+    "https://Karneades.github.io/Defensomania/",
+    "https://github.com/Karneades/Defensomania",
+    "https://karneades.github.io/Defensomania/",
+    "https://raw.githack.com/Karneades/Defensomania/master/dist/index.html",
+    "https://raw.githack.com/Karneades/Defensomania/master/build/index.html",
+    "https://raw.githack.com/Karneades/Defensomania/master/docs/index.html",
+    "https://raw.githack.com/Karneades/Defensomania/master/public/index.html",
+    "https://raw.githack.com/Karneades/Defensomania/master/demo/index.html",
+    "https://raw.githack.com/Karneades/Defensomania/master/play/index.html",
+    "https://karneades.github.io/Defensomania/dist/index.html",
+    "https://karneades.github.io/Defensomania/build/index.html",
+    "https://karneades.github.io/Defensomania/docs/index.html",
+    "https://karneades.github.io/Defensomania/public/index.html",
+    "https://karneades.github.io/Defensomania/demo/index.html",
+    "https://karneades.github.io/Defensomania/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://Karneades.github.io/Defensomania/",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "no game",
+     "note": "text page, not a game",
+     "idle": 0,
+     "input": 0,
+     "coverage": 0,
+     "canvas": 0,
+     "board": 13,
+     "text": 7287,
+     "title": "Defensomania"
+    },
+    {
+     "url": "https://github.com/Karneades/Defensomania",
+     "status": 200,
+     "framing": "refused",
+     "verdict": "not a game page",
+     "note": "repository page, not a game page"
+    },
+    {
+     "url": "https://karneades.github.io/Defensomania/",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "same page as an earlier candidate",
+     "note": ""
+    },
+    {
+     "url": "https://raw.githack.com/Karneades/Defensomania/master/dist/index.html",
+     "status": 404,
+     "framing": "allowed",
+     "verdict": "no page",
+     "note": "HTTP 404"
+    },
+    {
+     "url": "https://raw.githack.com/Karneades/Defensomania/master/build/index.html",
+     "status": 404,
+     "framing": "allowed",
+     "verdict": "no page",
+     "note": "HTTP 404"
+    },
+    {
+     "url": "https://raw.githack.com/Karneades/Defensomania/master/docs/index.html",
+     "status": 404,
+     "framing": "allowed",
+     "verdict": "no page",
+     "note": "HTTP 404"
+    },
+    {
+     "url": "https://raw.githack.com/Karneades/Defensomania/master/public/index.html",
+     "status": 404,
+     "framing": "allowed",
+     "verdict": "no page",
+     "note": "HTTP 404"
+    },
+    {
+     "url": "https://raw.githack.com/Karneades/Defensomania/master/demo/index.html",
+     "status": 404,
+     "framing": "allowed",
+     "verdict": "no page",
+     "note": "HTTP 404"
+    },
+    {
+     "url": "https://raw.githack.com/Karneades/Defensomania/master/play/index.html",
+     "status": 404,
+     "framing": "allowed",
+     "verdict": "no page",
+     "note": "HTTP 404"
+    },
+    {
+     "url": "https://karneades.github.io/Defensomania/dist/index.html",
+     "status": 404,
+     "framing": "allowed",
+     "verdict": "no page",
+     "note": "HTTP 404"
+    },
+    {
+     "url": "https://karneades.github.io/Defensomania/build/index.html",
+     "status": 404,
+     "framing": "allowed",
+     "verdict": "no page",
+     "note": "HTTP 404"
+    },
+    {
+     "url": "https://karneades.github.io/Defensomania/docs/index.html",
+     "status": 404,
+     "framing": "allowed",
+     "verdict": "no page",
+     "note": "HTTP 404"
+    },
+    {
+     "url": "https://karneades.github.io/Defensomania/public/index.html",
+     "status": 404,
+     "framing": "allowed",
+     "verdict": "no page",
+     "note": "HTTP 404"
+    },
+    {
+     "url": "https://karneades.github.io/Defensomania/demo/index.html",
+     "status": 404,
+     "framing": "allowed",
+     "verdict": "no page",
+     "note": "HTTP 404"
+    },
+    {
+     "url": "https://karneades.github.io/Defensomania/play/index.html",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0,
+     "input": 0.2779,
+     "coverage": 0.5208,
+     "canvas": 0,
+     "board": 52,
+     "text": 2660,
+     "title": "Defensomania - Online card dealer"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://karneades.github.io/Defensomania/play/index.html",
+   "last_tried": "https://karneades.github.io/Defensomania/play/index.html",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0.52,
+    "idle": 0,
+    "input": 0.2779,
+    "shot": ".quality/recover/Karneades--Defensomania.png",
+    "checked": "2026-12-13T00:00:00.000Z"
+   }
+  },
+  {
+   "id": "Quinten--black-hole-square",
+   "name": "Black Hole Square",
+   "repo": "Quinten/black-hole-square",
+   "frame_url": "https://Quinten.github.io/black-hole-square/",
+   "last_reason": "nearly empty: content covers 0% of the frame",
+   "candidates": [
+    "https://Quinten.github.io/black-hole-square/",
+    "https://github.com/Quinten/black-hole-square",
+    "https://quinten.github.io/black-hole-square/",
+    "https://raw.githack.com/Quinten/black-hole-square/master/dist/index.html",
+    "https://raw.githack.com/Quinten/black-hole-square/master/build/index.html",
+    "https://raw.githack.com/Quinten/black-hole-square/master/docs/index.html",
+    "https://raw.githack.com/Quinten/black-hole-square/master/public/index.html",
+    "https://raw.githack.com/Quinten/black-hole-square/master/demo/index.html",
+    "https://raw.githack.com/Quinten/black-hole-square/master/play/index.html",
+    "https://quinten.github.io/black-hole-square/dist/index.html",
+    "https://quinten.github.io/black-hole-square/build/index.html",
+    "https://quinten.github.io/black-hole-square/docs/index.html",
+    "https://quinten.github.io/black-hole-square/public/index.html",
+    "https://quinten.github.io/black-hole-square/demo/index.html",
+    "https://quinten.github.io/black-hole-square/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://Quinten.github.io/black-hole-square/",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0.2289,
+     "input": 0.2425,
+     "coverage": 0.1181,
+     "canvas": 921600,
+     "board": 0,
+     "text": 39603,
+     "title": "Black Hole Square"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://Quinten.github.io/black-hole-square/",
+   "last_tried": "https://Quinten.github.io/black-hole-square/",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0.12,
+    "idle": 0.2289,
+    "input": 0.2425,
+    "shot": ".quality/recover/Quinten--black-hole-square.png",
+    "checked": "2026-12-13T00:00:00.000Z"
+   }
+  },
+  {
+   "id": "xguot--zsweep",
+   "name": "Zsweep",
+   "repo": "xguot/zsweep",
+   "frame_url": "https://zsweep.com",
+   "last_reason": "nearly empty: content covers 1% of the frame",
+   "candidates": [
+    "https://zsweep.com",
+    "https://github.com/xguot/zsweep",
+    "https://raw.githack.com/xguot/zsweep/main/dist/index.html",
+    "https://raw.githack.com/xguot/zsweep/main/build/index.html",
+    "https://raw.githack.com/xguot/zsweep/main/docs/index.html",
+    "https://raw.githack.com/xguot/zsweep/main/public/index.html",
+    "https://raw.githack.com/xguot/zsweep/main/demo/index.html",
+    "https://raw.githack.com/xguot/zsweep/main/play/index.html",
+    "https://xguot.github.io/zsweep/",
+    "https://xguot.github.io/zsweep/dist/index.html",
+    "https://xguot.github.io/zsweep/build/index.html",
+    "https://xguot.github.io/zsweep/docs/index.html",
+    "https://xguot.github.io/zsweep/public/index.html",
+    "https://xguot.github.io/zsweep/demo/index.html",
+    "https://xguot.github.io/zsweep/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://zsweep.com",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0,
+     "input": 0.2812,
+     "coverage": 0.2361,
+     "canvas": 0,
+     "board": 509,
+     "text": 1886,
+     "title": "Zsweep"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://zsweep.com",
+   "last_tried": "https://zsweep.com",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0.24,
+    "idle": 0,
+    "input": 0.2812,
+    "shot": ".quality/recover/xguot--zsweep.png",
+    "checked": "2026-12-13T00:00:00.000Z"
+   }
+  },
+  {
+   "id": "gbrln--the-last-pawn",
+   "name": "The Last Pawn",
+   "repo": "gbrln/the-last-pawn",
+   "frame_url": "https://gbrln.github.io/the-last-pawn/",
+   "last_reason": "nearly empty: content covers 0% of the frame",
+   "candidates": [
+    "https://gbrln.github.io/the-last-pawn/",
+    "https://github.com/gbrln/the-last-pawn",
+    "https://gabrieledradan.github.io/the-last-pawn/",
+    "https://raw.githack.com/gbrln/the-last-pawn/main/dist/index.html",
+    "https://raw.githack.com/gbrln/the-last-pawn/main/build/index.html",
+    "https://raw.githack.com/gbrln/the-last-pawn/main/docs/index.html",
+    "https://raw.githack.com/gbrln/the-last-pawn/main/public/index.html",
+    "https://raw.githack.com/gbrln/the-last-pawn/main/demo/index.html",
+    "https://raw.githack.com/gbrln/the-last-pawn/main/play/index.html",
+    "https://gbrln.github.io/the-last-pawn/dist/index.html",
+    "https://gbrln.github.io/the-last-pawn/build/index.html",
+    "https://gbrln.github.io/the-last-pawn/docs/index.html",
+    "https://gbrln.github.io/the-last-pawn/public/index.html",
+    "https://gbrln.github.io/the-last-pawn/demo/index.html",
+    "https://gbrln.github.io/the-last-pawn/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://gbrln.github.io/the-last-pawn/",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0.0167,
+     "input": 0.0165,
+     "coverage": 0.6111,
+     "canvas": 0,
+     "board": 0,
+     "text": 22,
+     "title": "The Last Pawn"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://gbrln.github.io/the-last-pawn/",
+   "last_tried": "https://gbrln.github.io/the-last-pawn/",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0.6111,
+    "idle": 0.0167,
+    "input": 0.0165,
+    "shot": ".quality/recover/gbrln--the-last-pawn.png",
+    "title": "The Last Pawn",
+    "checked": "2026-12-13T06:50:20.945Z"
+   }
+  },
+  {
+   "id": "tan-z-tan--GitHubGuessr",
+   "name": "GitHubGuessr",
+   "repo": "tan-z-tan/GitHubGuessr",
+   "frame_url": "https://github-guessr.vercel.app",
+   "last_reason": "nearly empty: content covers 0% of the frame",
+   "candidates": [
+    "https://github-guessr.vercel.app",
+    "https://github.com/tan-z-tan/GitHubGuessr",
+    "https://raw.githack.com/tan-z-tan/GitHubGuessr/main/dist/index.html",
+    "https://raw.githack.com/tan-z-tan/GitHubGuessr/main/build/index.html",
+    "https://raw.githack.com/tan-z-tan/GitHubGuessr/main/docs/index.html",
+    "https://raw.githack.com/tan-z-tan/GitHubGuessr/main/public/index.html",
+    "https://raw.githack.com/tan-z-tan/GitHubGuessr/main/demo/index.html",
+    "https://raw.githack.com/tan-z-tan/GitHubGuessr/main/play/index.html",
+    "https://tan-z-tan.github.io/GitHubGuessr/",
+    "https://tan-z-tan.github.io/GitHubGuessr/dist/index.html",
+    "https://tan-z-tan.github.io/GitHubGuessr/build/index.html",
+    "https://tan-z-tan.github.io/GitHubGuessr/docs/index.html",
+    "https://tan-z-tan.github.io/GitHubGuessr/public/index.html",
+    "https://tan-z-tan.github.io/GitHubGuessr/demo/index.html",
+    "https://tan-z-tan.github.io/GitHubGuessr/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://github-guessr.vercel.app",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0,
+     "input": 0.0081,
+     "coverage": 0,
+     "canvas": 0,
+     "board": 0,
+     "text": 450,
+     "title": "GitHub-Guessr"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://github-guessr.vercel.app/",
+   "last_tried": "https://github-guessr.vercel.app",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0,
+    "idle": 0,
+    "input": 0.0081,
+    "shot": ".quality/recover/tan-z-tan--GitHubGuessr.png",
+    "title": "GitHub-Guessr",
+    "checked": "2026-12-13T06:50:25.255Z"
+   }
+  },
+  {
+   "id": "GaspardCulis--slint-tetris",
+   "name": "Slint Tetris",
+   "repo": "GaspardCulis/slint-tetris",
+   "frame_url": "https://www.gasdev.fr/slint-tetris/",
+   "last_reason": "needs a scroll at 1280x720",
+   "candidates": [
+    "https://www.gasdev.fr/slint-tetris/",
+    "https://github.com/GaspardCulis/slint-tetris",
+    "https://gaspardculis.github.io/slint-tetris/",
+    "https://raw.githack.com/GaspardCulis/slint-tetris/main/dist/index.html",
+    "https://raw.githack.com/GaspardCulis/slint-tetris/main/build/index.html",
+    "https://raw.githack.com/GaspardCulis/slint-tetris/main/docs/index.html",
+    "https://raw.githack.com/GaspardCulis/slint-tetris/main/public/index.html",
+    "https://raw.githack.com/GaspardCulis/slint-tetris/main/demo/index.html",
+    "https://raw.githack.com/GaspardCulis/slint-tetris/main/play/index.html",
+    "https://gaspardculis.github.io/slint-tetris/dist/index.html",
+    "https://gaspardculis.github.io/slint-tetris/build/index.html",
+    "https://gaspardculis.github.io/slint-tetris/docs/index.html",
+    "https://gaspardculis.github.io/slint-tetris/public/index.html",
+    "https://gaspardculis.github.io/slint-tetris/demo/index.html",
+    "https://gaspardculis.github.io/slint-tetris/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://www.gasdev.fr/slint-tetris/",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0,
+     "input": 0.0053,
+     "coverage": 0.3611,
+     "canvas": 250800,
+     "board": 0,
+     "text": 1028,
+     "title": "JAAJ"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://www.gasdev.fr/slint-tetris/",
+   "last_tried": "https://www.gasdev.fr/slint-tetris/",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0.3611,
+    "idle": 0,
+    "input": 0.0053,
+    "shot": ".quality/recover/GaspardCulis--slint-tetris.png",
+    "title": "JAAJ",
+    "checked": "2026-12-13T06:50:30.433Z"
+   }
+  },
+  {
+   "id": "sepandhaghighi--mnimi",
+   "name": "Mnimi",
+   "repo": "sepandhaghighi/mnimi",
+   "frame_url": "https://www.mnimi.ir/",
+   "last_reason": "nearly empty: content covers 6% of the frame",
+   "candidates": [
+    "https://www.mnimi.ir/",
+    "https://github.com/sepandhaghighi/mnimi",
+    "https://raw.githack.com/sepandhaghighi/mnimi/master/dist/index.html",
+    "https://raw.githack.com/sepandhaghighi/mnimi/master/build/index.html",
+    "https://raw.githack.com/sepandhaghighi/mnimi/master/docs/index.html",
+    "https://raw.githack.com/sepandhaghighi/mnimi/master/public/index.html",
+    "https://raw.githack.com/sepandhaghighi/mnimi/master/demo/index.html",
+    "https://raw.githack.com/sepandhaghighi/mnimi/master/play/index.html",
+    "https://sepandhaghighi.github.io/mnimi/",
+    "https://sepandhaghighi.github.io/mnimi/dist/index.html",
+    "https://sepandhaghighi.github.io/mnimi/build/index.html",
+    "https://sepandhaghighi.github.io/mnimi/docs/index.html",
+    "https://sepandhaghighi.github.io/mnimi/public/index.html",
+    "https://sepandhaghighi.github.io/mnimi/demo/index.html",
+    "https://sepandhaghighi.github.io/mnimi/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://www.mnimi.ir/",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0.0124,
+     "input": 0.0264,
+     "coverage": 0.4444,
+     "canvas": 921600,
+     "board": 0,
+     "text": 1460,
+     "title": "Mnimi"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://www.mnimi.ir/",
+   "last_tried": "https://www.mnimi.ir/",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0.44,
+    "idle": 0.0124,
+    "input": 0.0264,
+    "shot": ".quality/recover/sepandhaghighi--mnimi.png",
+    "checked": "2026-12-13T00:00:00.000Z"
+   }
+  },
+  {
+   "id": "olzhasar--sdl-tetris",
+   "name": "Sdl Tetris",
+   "repo": "olzhasar/sdl-tetris",
+   "frame_url": "https://tetris.olzhasar.com/",
+   "last_reason": "download instead of a game",
+   "candidates": [
+    "https://tetris.olzhasar.com/",
+    "https://github.com/olzhasar/sdl-tetris",
+    "https://olzhasar.github.io/sdl-tetris/",
+    "https://raw.githack.com/olzhasar/sdl-tetris/master/dist/index.html",
+    "https://raw.githack.com/olzhasar/sdl-tetris/master/build/index.html",
+    "https://raw.githack.com/olzhasar/sdl-tetris/master/docs/index.html",
+    "https://raw.githack.com/olzhasar/sdl-tetris/master/public/index.html",
+    "https://raw.githack.com/olzhasar/sdl-tetris/master/demo/index.html",
+    "https://raw.githack.com/olzhasar/sdl-tetris/master/play/index.html",
+    "https://olzhasar.github.io/sdl-tetris/dist/index.html",
+    "https://olzhasar.github.io/sdl-tetris/build/index.html",
+    "https://olzhasar.github.io/sdl-tetris/docs/index.html",
+    "https://olzhasar.github.io/sdl-tetris/public/index.html",
+    "https://olzhasar.github.io/sdl-tetris/demo/index.html",
+    "https://olzhasar.github.io/sdl-tetris/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://tetris.olzhasar.com/",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0.0063,
+     "input": 0.0127,
+     "coverage": 0.0208,
+     "canvas": 528000,
+     "board": 0,
+     "text": 3825,
+     "title": "Tetris"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://tetris.olzhasar.com/",
+   "last_tried": "https://tetris.olzhasar.com/",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0.02,
+    "idle": 0.0063,
+    "input": 0.0127,
+    "shot": ".quality/recover/olzhasar--sdl-tetris.png",
+    "checked": "2026-12-13T00:00:00.000Z"
+   }
+  },
+  {
+   "id": "ZKLlab--cxk-2048-react",
+   "name": "Cxk 2048 React",
+   "repo": "ZKLlab/cxk-2048-react",
+   "frame_url": "https://jntm.zkllab.com/",
+   "last_reason": "nearly empty: content covers 0% of the frame",
+   "candidates": [
+    "https://jntm.zkllab.com/",
+    "https://github.com/ZKLlab/cxk-2048-react",
+    "https://raw.githack.com/ZKLlab/cxk-2048-react/main/dist/index.html",
+    "https://raw.githack.com/ZKLlab/cxk-2048-react/main/build/index.html",
+    "https://raw.githack.com/ZKLlab/cxk-2048-react/main/docs/index.html",
+    "https://raw.githack.com/ZKLlab/cxk-2048-react/main/public/index.html",
+    "https://raw.githack.com/ZKLlab/cxk-2048-react/main/demo/index.html",
+    "https://raw.githack.com/ZKLlab/cxk-2048-react/main/play/index.html",
+    "https://zkllab.github.io/cxk-2048-react/",
+    "https://zkllab.github.io/cxk-2048-react/dist/index.html",
+    "https://zkllab.github.io/cxk-2048-react/build/index.html",
+    "https://zkllab.github.io/cxk-2048-react/docs/index.html",
+    "https://zkllab.github.io/cxk-2048-react/public/index.html",
+    "https://zkllab.github.io/cxk-2048-react/demo/index.html",
+    "https://zkllab.github.io/cxk-2048-react/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://jntm.zkllab.com/",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0,
+     "input": 0.2598,
+     "coverage": 0.2986,
+     "canvas": 0,
+     "board": 19,
+     "text": 1914,
+     "title": "J N T M"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://jntm.zkllab.com/",
+   "last_tried": "https://jntm.zkllab.com/",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0.3,
+    "idle": 0,
+    "input": 0.2598,
+    "shot": ".quality/recover/ZKLlab--cxk-2048-react.png",
+    "checked": "2026-12-13T00:00:00.000Z"
+   }
+  },
+  {
+   "id": "zerosoul--ohminesweeper.online",
+   "name": "Ohminesweeper.online",
+   "repo": "zerosoul/ohminesweeper.online",
+   "frame_url": "https://minesweeper.sinqi.tools",
+   "last_reason": "download instead of a game",
+   "candidates": [
+    "https://minesweeper.sinqi.tools",
+    "https://github.com/zerosoul/ohminesweeper.online",
+    "https://raw.githack.com/zerosoul/ohminesweeper.online/main/dist/index.html",
+    "https://raw.githack.com/zerosoul/ohminesweeper.online/main/build/index.html",
+    "https://raw.githack.com/zerosoul/ohminesweeper.online/main/docs/index.html",
+    "https://raw.githack.com/zerosoul/ohminesweeper.online/main/public/index.html",
+    "https://raw.githack.com/zerosoul/ohminesweeper.online/main/demo/index.html",
+    "https://raw.githack.com/zerosoul/ohminesweeper.online/main/play/index.html",
+    "https://zerosoul.github.io/ohminesweeper.online/",
+    "https://zerosoul.github.io/ohminesweeper.online/dist/index.html",
+    "https://zerosoul.github.io/ohminesweeper.online/build/index.html",
+    "https://zerosoul.github.io/ohminesweeper.online/docs/index.html",
+    "https://zerosoul.github.io/ohminesweeper.online/public/index.html",
+    "https://zerosoul.github.io/ohminesweeper.online/demo/index.html",
+    "https://zerosoul.github.io/ohminesweeper.online/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://minesweeper.sinqi.tools",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0.0004,
+     "input": 0.0283,
+     "coverage": 0.2778,
+     "canvas": 0,
+     "board": 816,
+     "text": 10947,
+     "title": "MineSweeper Game Online"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://minesweeper.sinqi.tools",
+   "last_tried": "https://minesweeper.sinqi.tools",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0.28,
+    "idle": 0.0004,
+    "input": 0.0283,
+    "shot": ".quality/recover/zerosoul--ohminesweeper.online.png",
+    "checked": "2026-12-13T00:00:00.000Z"
+   }
+  },
+  {
+   "id": "flipbit03--cuqueclicker",
+   "name": "Cuqueclicker",
+   "repo": "flipbit03/cuqueclicker",
+   "frame_url": "https://flipbit03.github.io/cuqueclicker/",
+   "last_reason": "nearly empty: content covers 8% of the frame",
+   "candidates": [
+    "https://flipbit03.github.io/cuqueclicker/",
+    "https://github.com/flipbit03/cuqueclicker",
+    "https://raw.githack.com/flipbit03/cuqueclicker/main/dist/index.html",
+    "https://raw.githack.com/flipbit03/cuqueclicker/main/build/index.html",
+    "https://raw.githack.com/flipbit03/cuqueclicker/main/docs/index.html",
+    "https://raw.githack.com/flipbit03/cuqueclicker/main/public/index.html",
+    "https://raw.githack.com/flipbit03/cuqueclicker/main/demo/index.html",
+    "https://raw.githack.com/flipbit03/cuqueclicker/main/play/index.html",
+    "https://flipbit03.github.io/cuqueclicker/dist/index.html",
+    "https://flipbit03.github.io/cuqueclicker/build/index.html",
+    "https://flipbit03.github.io/cuqueclicker/docs/index.html",
+    "https://flipbit03.github.io/cuqueclicker/public/index.html",
+    "https://flipbit03.github.io/cuqueclicker/demo/index.html",
+    "https://flipbit03.github.io/cuqueclicker/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://flipbit03.github.io/cuqueclicker/",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0,
+     "input": 0.0384,
+     "coverage": 0.0972,
+     "canvas": 827904,
+     "board": 0,
+     "text": 25,
+     "title": "CuqueClicker (web)"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://flipbit03.github.io/cuqueclicker/",
+   "last_tried": "https://flipbit03.github.io/cuqueclicker/",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0.1,
+    "idle": 0,
+    "input": 0.0384,
+    "shot": ".quality/recover/flipbit03--cuqueclicker.png",
+    "checked": "2026-12-13T00:00:00.000Z"
+   }
+  },
+  {
+   "id": "Contagious06--console-snake-game",
+   "name": "Console Snake Game",
+   "repo": "Contagious06/console-snake-game",
+   "frame_url": "https://matthewvlietstra.com/projects/university/games/snake-game/",
+   "last_reason": "needs a scroll at 1280x720",
+   "candidates": [
+    "https://matthewvlietstra.com/projects/university/games/snake-game/",
+    "https://github.com/Contagious06/console-snake-game",
+    "http://matthewvlietstra.com/projects/games/snakegame/",
+    "https://raw.githack.com/Contagious06/console-snake-game/master/dist/index.html",
+    "https://raw.githack.com/Contagious06/console-snake-game/master/build/index.html",
+    "https://raw.githack.com/Contagious06/console-snake-game/master/docs/index.html",
+    "https://raw.githack.com/Contagious06/console-snake-game/master/public/index.html",
+    "https://raw.githack.com/Contagious06/console-snake-game/master/demo/index.html",
+    "https://raw.githack.com/Contagious06/console-snake-game/master/play/index.html",
+    "https://contagious06.github.io/console-snake-game/",
+    "https://contagious06.github.io/console-snake-game/dist/index.html",
+    "https://contagious06.github.io/console-snake-game/build/index.html",
+    "https://contagious06.github.io/console-snake-game/docs/index.html",
+    "https://contagious06.github.io/console-snake-game/public/index.html",
+    "https://contagious06.github.io/console-snake-game/demo/index.html",
+    "https://contagious06.github.io/console-snake-game/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://matthewvlietstra.com/projects/university/games/snake-game/",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0,
+     "input": 0.3774,
+     "coverage": 0.3889,
+     "canvas": 127800,
+     "board": 0,
+     "text": 29386,
+     "title": "Snake Game | Matthew Vlietstra"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://matthewvlietstra.com/projects/university/games/snake-game/",
+   "last_tried": "https://matthewvlietstra.com/projects/university/games/snake-game/",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0.39,
+    "idle": 0,
+    "input": 0.3774,
+    "shot": ".quality/recover/Contagious06--console-snake-game.png",
+    "checked": "2026-12-13T00:00:00.000Z"
+   }
+  },
+  {
+   "id": "aglitchman--defold-ld50-game",
+   "name": "Defold Ld50 Game",
+   "repo": "aglitchman/defold-ld50-game",
+   "frame_url": "https://aglitchman.github.io/defold-ld50-game/",
+   "last_reason": "download instead of a game",
+   "candidates": [
+    "https://aglitchman.github.io/defold-ld50-game/",
+    "https://github.com/aglitchman/defold-ld50-game",
+    "https://raw.githack.com/aglitchman/defold-ld50-game/main/dist/index.html",
+    "https://raw.githack.com/aglitchman/defold-ld50-game/main/build/index.html",
+    "https://raw.githack.com/aglitchman/defold-ld50-game/main/docs/index.html",
+    "https://raw.githack.com/aglitchman/defold-ld50-game/main/public/index.html",
+    "https://raw.githack.com/aglitchman/defold-ld50-game/main/demo/index.html",
+    "https://raw.githack.com/aglitchman/defold-ld50-game/main/play/index.html",
+    "https://aglitchman.github.io/defold-ld50-game/dist/index.html",
+    "https://aglitchman.github.io/defold-ld50-game/build/index.html",
+    "https://aglitchman.github.io/defold-ld50-game/docs/index.html",
+    "https://aglitchman.github.io/defold-ld50-game/public/index.html",
+    "https://aglitchman.github.io/defold-ld50-game/demo/index.html",
+    "https://aglitchman.github.io/defold-ld50-game/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://aglitchman.github.io/defold-ld50-game/",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0.0505,
+     "input": 0.2894,
+     "coverage": 0.3333,
+     "canvas": 867840,
+     "board": 0,
+     "text": 5783,
+     "title": "ld50_game 1.0.0"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://aglitchman.github.io/defold-ld50-game/",
+   "last_tried": "https://aglitchman.github.io/defold-ld50-game/",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0.33,
+    "idle": 0.0505,
+    "input": 0.2894,
+    "shot": ".quality/recover/aglitchman--defold-ld50-game.png",
+    "checked": "2026-12-13T00:00:00.000Z"
+   }
+  },
+  {
+   "id": "mrbid--PoryDrive-2.0",
+   "name": "PoryDrive 2.0",
+   "repo": "mrbid/PoryDrive-2.0",
+   "frame_url": "https://mrbid.github.io/porydrive/",
+   "last_reason": "nearly empty: content covers 22% of the frame",
+   "candidates": [
+    "https://mrbid.github.io/porydrive/",
+    "https://github.com/mrbid/PoryDrive-2.0",
+    "https://mrbid.github.io/porydrive",
+    "https://raw.githack.com/mrbid/PoryDrive-2.0/main/dist/index.html",
+    "https://raw.githack.com/mrbid/PoryDrive-2.0/main/build/index.html",
+    "https://raw.githack.com/mrbid/PoryDrive-2.0/main/docs/index.html",
+    "https://raw.githack.com/mrbid/PoryDrive-2.0/main/public/index.html",
+    "https://raw.githack.com/mrbid/PoryDrive-2.0/main/demo/index.html",
+    "https://raw.githack.com/mrbid/PoryDrive-2.0/main/play/index.html",
+    "https://mrbid.github.io/PoryDrive-2.0/",
+    "https://mrbid.github.io/PoryDrive-2.0/dist/index.html",
+    "https://mrbid.github.io/PoryDrive-2.0/build/index.html",
+    "https://mrbid.github.io/PoryDrive-2.0/docs/index.html",
+    "https://mrbid.github.io/PoryDrive-2.0/public/index.html",
+    "https://mrbid.github.io/PoryDrive-2.0/demo/index.html",
+    "https://mrbid.github.io/PoryDrive-2.0/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://mrbid.github.io/porydrive/",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0.0521,
+     "input": 0.05,
+     "coverage": 0.2431,
+     "canvas": 921600,
+     "board": 0,
+     "text": 53,
+     "title": "PoryDrive"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://mrbid.github.io/porydrive/",
+   "last_tried": "https://mrbid.github.io/porydrive/",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0.24,
+    "idle": 0.0521,
+    "input": 0.05,
+    "shot": ".quality/recover/mrbid--PoryDrive-2.0.png",
+    "checked": "2026-12-13T00:00:00.000Z"
+   }
+  },
+  {
+   "id": "michaelkolesidis--emoji-minesweeper",
+   "name": "Emoji Minesweeper",
+   "repo": "michaelkolesidis/emoji-minesweeper",
+   "frame_url": "https://thumbfeed.com/emoji-minesweeper/",
+   "last_reason": "nearly empty: content covers 2% of the frame",
+   "candidates": [
+    "https://thumbfeed.com/emoji-minesweeper/",
+    "https://github.com/michaelkolesidis/emoji-minesweeper",
+    "https://raw.githack.com/michaelkolesidis/emoji-minesweeper/main/dist/index.html",
+    "https://raw.githack.com/michaelkolesidis/emoji-minesweeper/main/build/index.html",
+    "https://raw.githack.com/michaelkolesidis/emoji-minesweeper/main/docs/index.html",
+    "https://raw.githack.com/michaelkolesidis/emoji-minesweeper/main/public/index.html",
+    "https://raw.githack.com/michaelkolesidis/emoji-minesweeper/main/demo/index.html",
+    "https://raw.githack.com/michaelkolesidis/emoji-minesweeper/main/play/index.html",
+    "https://michaelkolesidis.github.io/emoji-minesweeper/",
+    "https://michaelkolesidis.github.io/emoji-minesweeper/dist/index.html",
+    "https://michaelkolesidis.github.io/emoji-minesweeper/build/index.html",
+    "https://michaelkolesidis.github.io/emoji-minesweeper/docs/index.html",
+    "https://michaelkolesidis.github.io/emoji-minesweeper/public/index.html",
+    "https://michaelkolesidis.github.io/emoji-minesweeper/demo/index.html",
+    "https://michaelkolesidis.github.io/emoji-minesweeper/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://thumbfeed.com/emoji-minesweeper/",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0,
+     "input": 0.1734,
+     "coverage": 0.2153,
+     "canvas": 97639,
+     "board": 20,
+     "text": 271,
+     "title": "Emoji Minesweeper: Minesweeper made with Emoji!"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://thumbfeed.com/emoji-minesweeper/",
+   "last_tried": "https://thumbfeed.com/emoji-minesweeper/",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0.22,
+    "idle": 0,
+    "input": 0.1734,
+    "shot": ".quality/recover/michaelkolesidis--emoji-minesweeper.png",
+    "checked": "2026-12-13T00:00:00.000Z"
+   }
+  },
+  {
+   "id": "mnito--factors-game",
+   "name": "Factors Game",
+   "repo": "mnito/factors-game",
+   "frame_url": "https://mnito.github.io/factors-game/",
+   "last_reason": "nearly empty: content covers 0% of the frame",
+   "candidates": [
+    "https://mnito.github.io/factors-game/",
+    "https://github.com/mnito/factors-game",
+    "https://raw.githack.com/mnito/factors-game/main/dist/index.html",
+    "https://raw.githack.com/mnito/factors-game/main/build/index.html",
+    "https://raw.githack.com/mnito/factors-game/main/docs/index.html",
+    "https://raw.githack.com/mnito/factors-game/main/public/index.html",
+    "https://raw.githack.com/mnito/factors-game/main/demo/index.html",
+    "https://raw.githack.com/mnito/factors-game/main/play/index.html",
+    "https://mnito.github.io/factors-game/dist/index.html",
+    "https://mnito.github.io/factors-game/build/index.html",
+    "https://mnito.github.io/factors-game/docs/index.html",
+    "https://mnito.github.io/factors-game/public/index.html",
+    "https://mnito.github.io/factors-game/demo/index.html",
+    "https://mnito.github.io/factors-game/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://mnito.github.io/factors-game/",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0,
+     "input": 0.0153,
+     "coverage": 0.1528,
+     "canvas": 532678,
+     "board": 0,
+     "text": 2041,
+     "title": "Factors Game - The 🐐 of Fun Math Games"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://mnito.github.io/factors-game/",
+   "last_tried": "https://mnito.github.io/factors-game/",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0.15,
+    "idle": 0,
+    "input": 0.0153,
+    "shot": ".quality/recover/mnito--factors-game.png",
+    "checked": "2026-12-13T00:00:00.000Z"
+   }
+  },
+  {
+   "id": "codeaashu--Memory-Card-Game",
+   "name": "Memory Card Game",
+   "repo": "codeaashu/Memory-Card-Game",
+   "frame_url": "https://codeaashu.github.io/Memory-Card-Game/",
+   "last_reason": "nearly empty: content covers 21% of the frame",
+   "candidates": [
+    "https://codeaashu.github.io/Memory-Card-Game/",
+    "https://github.com/codeaashu/Memory-Card-Game",
+    "https://raw.githack.com/codeaashu/Memory-Card-Game/main/dist/index.html",
+    "https://raw.githack.com/codeaashu/Memory-Card-Game/main/build/index.html",
+    "https://raw.githack.com/codeaashu/Memory-Card-Game/main/docs/index.html",
+    "https://raw.githack.com/codeaashu/Memory-Card-Game/main/public/index.html",
+    "https://raw.githack.com/codeaashu/Memory-Card-Game/main/demo/index.html",
+    "https://raw.githack.com/codeaashu/Memory-Card-Game/main/play/index.html",
+    "https://codeaashu.github.io/Memory-Card-Game/dist/index.html",
+    "https://codeaashu.github.io/Memory-Card-Game/build/index.html",
+    "https://codeaashu.github.io/Memory-Card-Game/docs/index.html",
+    "https://codeaashu.github.io/Memory-Card-Game/public/index.html",
+    "https://codeaashu.github.io/Memory-Card-Game/demo/index.html",
+    "https://codeaashu.github.io/Memory-Card-Game/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://codeaashu.github.io/Memory-Card-Game/",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0,
+     "input": 0.0015,
+     "coverage": 0.2083,
+     "canvas": 0,
+     "board": 36,
+     "text": 81,
+     "title": "Memory Card Game"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://codeaashu.github.io/Memory-Card-Game/",
+   "last_tried": "https://codeaashu.github.io/Memory-Card-Game/",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0.21,
+    "idle": 0,
+    "input": 0.0015,
+    "shot": ".quality/recover/codeaashu--Memory-Card-Game.png",
+    "checked": "2026-12-13T00:00:00.000Z"
+   }
+  },
+  {
+   "id": "emieks--pencil-puzzles",
+   "name": "Pencil Puzzles",
+   "repo": "emieks/pencil-puzzles",
+   "frame_url": "https://pencil-puzzles.org/",
+   "last_reason": "needs a scroll at 1280x720",
+   "candidates": [
+    "https://pencil-puzzles.org/",
+    "https://github.com/emieks/pencil-puzzles",
+    "https://pencil-puzzles.org",
+    "https://raw.githack.com/emieks/pencil-puzzles/main/dist/index.html",
+    "https://raw.githack.com/emieks/pencil-puzzles/main/build/index.html",
+    "https://raw.githack.com/emieks/pencil-puzzles/main/docs/index.html",
+    "https://raw.githack.com/emieks/pencil-puzzles/main/public/index.html",
+    "https://raw.githack.com/emieks/pencil-puzzles/main/demo/index.html",
+    "https://raw.githack.com/emieks/pencil-puzzles/main/play/index.html",
+    "https://emieks.github.io/pencil-puzzles/",
+    "https://emieks.github.io/pencil-puzzles/dist/index.html",
+    "https://emieks.github.io/pencil-puzzles/build/index.html",
+    "https://emieks.github.io/pencil-puzzles/docs/index.html",
+    "https://emieks.github.io/pencil-puzzles/public/index.html",
+    "https://emieks.github.io/pencil-puzzles/demo/index.html",
+    "https://emieks.github.io/pencil-puzzles/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://pencil-puzzles.org/",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0,
+     "input": 0.14,
+     "coverage": 0.3125,
+     "canvas": 0,
+     "board": 1731,
+     "text": 1395,
+     "title": "pencil-puzzles: play and solve pencil puzzles online"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://pencil-puzzles.org/",
+   "last_tried": "https://pencil-puzzles.org/",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0.31,
+    "idle": 0,
+    "input": 0.14,
+    "shot": ".quality/recover/emieks--pencil-puzzles.png",
+    "checked": "2026-12-13T00:00:00.000Z"
+   }
+  },
+  {
+   "id": "lzy1960--code-deity",
+   "name": "Code Deity",
+   "repo": "lzy1960/code-deity",
+   "frame_url": "https://code-deity.stormlee.work/",
+   "last_reason": "nearly empty: content covers 4% of the frame",
+   "candidates": [
+    "https://code-deity.stormlee.work/",
+    "https://github.com/lzy1960/code-deity",
+    "https://raw.githack.com/lzy1960/code-deity/main/dist/index.html",
+    "https://raw.githack.com/lzy1960/code-deity/main/build/index.html",
+    "https://raw.githack.com/lzy1960/code-deity/main/docs/index.html",
+    "https://raw.githack.com/lzy1960/code-deity/main/public/index.html",
+    "https://raw.githack.com/lzy1960/code-deity/main/demo/index.html",
+    "https://raw.githack.com/lzy1960/code-deity/main/play/index.html",
+    "https://lzy1960.github.io/code-deity/",
+    "https://lzy1960.github.io/code-deity/dist/index.html",
+    "https://lzy1960.github.io/code-deity/build/index.html",
+    "https://lzy1960.github.io/code-deity/docs/index.html",
+    "https://lzy1960.github.io/code-deity/public/index.html",
+    "https://lzy1960.github.io/code-deity/demo/index.html",
+    "https://lzy1960.github.io/code-deity/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://code-deity.stormlee.work/",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0.0018,
+     "input": 0.0018,
+     "coverage": 0,
+     "canvas": 921600,
+     "board": 10,
+     "text": 4322,
+     "title": ""
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://code-deity.stormlee.work/",
+   "last_tried": "https://code-deity.stormlee.work/",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0,
+    "idle": 0.0018,
+    "input": 0.0018,
+    "shot": ".quality/recover/lzy1960--code-deity.png",
+    "title": "",
+    "checked": "2026-12-13T06:50:51.218Z"
+   }
+  },
+  {
+   "id": "Fahien--ncJump",
+   "name": "NcJump",
+   "repo": "Fahien/ncJump",
+   "frame_url": "https://www.antoniocaggiano.eu/ncJump-artifacts/",
+   "last_reason": "download instead of a game",
+   "candidates": [
+    "https://www.antoniocaggiano.eu/ncJump-artifacts/",
+    "https://github.com/Fahien/ncJump",
+    "https://antoniocaggiano.eu/ncJump-artifacts",
+    "https://raw.githack.com/Fahien/ncJump/main/dist/index.html",
+    "https://raw.githack.com/Fahien/ncJump/main/build/index.html",
+    "https://raw.githack.com/Fahien/ncJump/main/docs/index.html",
+    "https://raw.githack.com/Fahien/ncJump/main/public/index.html",
+    "https://raw.githack.com/Fahien/ncJump/main/demo/index.html",
+    "https://raw.githack.com/Fahien/ncJump/main/play/index.html",
+    "https://fahien.github.io/ncJump/",
+    "https://fahien.github.io/ncJump/dist/index.html",
+    "https://fahien.github.io/ncJump/build/index.html",
+    "https://fahien.github.io/ncJump/docs/index.html",
+    "https://fahien.github.io/ncJump/public/index.html",
+    "https://fahien.github.io/ncJump/demo/index.html",
+    "https://fahien.github.io/ncJump/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://www.antoniocaggiano.eu/ncJump-artifacts/",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0.0062,
+     "input": 0.031,
+     "coverage": 0.7083,
+     "canvas": 921600,
+     "board": 0,
+     "text": 983,
+     "title": "ncJump"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://www.antoniocaggiano.eu/ncJump-artifacts/",
+   "last_tried": "https://www.antoniocaggiano.eu/ncJump-artifacts/",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0.71,
+    "idle": 0.0062,
+    "input": 0.031,
+    "shot": ".quality/recover/Fahien--ncJump.png",
+    "checked": "2026-12-13T00:00:00.000Z"
+   }
+  },
+  {
+   "id": "guysuvijak--nextjs-minesweeper-game",
+   "name": "Nextjs Minesweeper Game",
+   "repo": "guysuvijak/nextjs-minesweeper-game",
+   "frame_url": "https://nextjs-minesweeper-game.vercel.app",
+   "last_reason": "nearly empty: content covers 10% of the frame",
+   "candidates": [
+    "https://nextjs-minesweeper-game.vercel.app",
+    "https://github.com/guysuvijak/nextjs-minesweeper-game",
+    "https://raw.githack.com/guysuvijak/nextjs-minesweeper-game/main/dist/index.html",
+    "https://raw.githack.com/guysuvijak/nextjs-minesweeper-game/main/build/index.html",
+    "https://raw.githack.com/guysuvijak/nextjs-minesweeper-game/main/docs/index.html",
+    "https://raw.githack.com/guysuvijak/nextjs-minesweeper-game/main/public/index.html",
+    "https://raw.githack.com/guysuvijak/nextjs-minesweeper-game/main/demo/index.html",
+    "https://raw.githack.com/guysuvijak/nextjs-minesweeper-game/main/play/index.html",
+    "https://guysuvijak.github.io/nextjs-minesweeper-game/",
+    "https://guysuvijak.github.io/nextjs-minesweeper-game/dist/index.html",
+    "https://guysuvijak.github.io/nextjs-minesweeper-game/build/index.html",
+    "https://guysuvijak.github.io/nextjs-minesweeper-game/docs/index.html",
+    "https://guysuvijak.github.io/nextjs-minesweeper-game/public/index.html",
+    "https://guysuvijak.github.io/nextjs-minesweeper-game/demo/index.html",
+    "https://guysuvijak.github.io/nextjs-minesweeper-game/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://nextjs-minesweeper-game.vercel.app",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0.0032,
+     "input": 0.0057,
+     "coverage": 0.1042,
+     "canvas": 921600,
+     "board": 17,
+     "text": 9046,
+     "title": "Minesweeper"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://nextjs-minesweeper-game.vercel.app/",
+   "last_tried": "https://nextjs-minesweeper-game.vercel.app",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0.1042,
+    "idle": 0.0032,
+    "input": 0.0057,
+    "shot": ".quality/recover/guysuvijak--nextjs-minesweeper-game.png",
+    "title": "Minesweeper",
+    "checked": "2026-12-13T06:50:55.828Z"
+   }
+  },
+  {
+   "id": "pengfeiw--vue-hextris",
+   "name": "Vue Hextris",
+   "repo": "pengfeiw/vue-hextris",
+   "frame_url": "https://pengfeiw.github.io/minicode/hextris",
+   "last_reason": "probe crashed: game did not answer after 30s",
+   "candidates": [
+    "https://pengfeiw.github.io/minicode/hextris",
+    "https://github.com/pengfeiw/vue-hextris",
+    "https://raw.githack.com/pengfeiw/vue-hextris/main/dist/index.html",
+    "https://raw.githack.com/pengfeiw/vue-hextris/main/build/index.html",
+    "https://raw.githack.com/pengfeiw/vue-hextris/main/docs/index.html",
+    "https://raw.githack.com/pengfeiw/vue-hextris/main/public/index.html",
+    "https://raw.githack.com/pengfeiw/vue-hextris/main/demo/index.html",
+    "https://raw.githack.com/pengfeiw/vue-hextris/main/play/index.html",
+    "https://pengfeiw.github.io/vue-hextris/",
+    "https://pengfeiw.github.io/vue-hextris/dist/index.html",
+    "https://pengfeiw.github.io/vue-hextris/build/index.html",
+    "https://pengfeiw.github.io/vue-hextris/docs/index.html",
+    "https://pengfeiw.github.io/vue-hextris/public/index.html",
+    "https://pengfeiw.github.io/vue-hextris/demo/index.html",
+    "https://pengfeiw.github.io/vue-hextris/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://pengfeiw.github.io/minicode/hextris",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0,
+     "input": 0.069,
+     "coverage": 0.3681,
+     "canvas": 0,
+     "board": 9,
+     "text": 1360,
+     "title": "hextris | MINICODE"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://pengfeiw.github.io/minicode/hextris",
+   "last_tried": "https://pengfeiw.github.io/minicode/hextris",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0.3681,
+    "idle": 0,
+    "input": 0.069,
+    "shot": ".quality/recover/pengfeiw--vue-hextris.png",
+    "title": "hextris | MINICODE",
+    "checked": "2026-12-13T06:51:01.865Z"
+   }
+  },
+  {
+   "id": "AhsanAyaz--ng-2048",
+   "name": "Ng 2048",
+   "repo": "AhsanAyaz/ng-2048",
+   "frame_url": "https://AhsanAyaz.github.io/ng-2048/",
+   "last_reason": "nearly empty: content covers 0% of the frame",
+   "candidates": [
+    "https://AhsanAyaz.github.io/ng-2048/",
+    "https://github.com/AhsanAyaz/ng-2048",
+    "https://code-with-ahsan.github.io/ng-2048",
+    "https://raw.githack.com/AhsanAyaz/ng-2048/main/dist/index.html",
+    "https://raw.githack.com/AhsanAyaz/ng-2048/main/build/index.html",
+    "https://raw.githack.com/AhsanAyaz/ng-2048/main/docs/index.html",
+    "https://raw.githack.com/AhsanAyaz/ng-2048/main/public/index.html",
+    "https://raw.githack.com/AhsanAyaz/ng-2048/main/demo/index.html",
+    "https://raw.githack.com/AhsanAyaz/ng-2048/main/play/index.html",
+    "https://ahsanayaz.github.io/ng-2048/",
+    "https://ahsanayaz.github.io/ng-2048/dist/index.html",
+    "https://ahsanayaz.github.io/ng-2048/build/index.html",
+    "https://ahsanayaz.github.io/ng-2048/docs/index.html",
+    "https://ahsanayaz.github.io/ng-2048/public/index.html",
+    "https://ahsanayaz.github.io/ng-2048/demo/index.html",
+    "https://ahsanayaz.github.io/ng-2048/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://AhsanAyaz.github.io/ng-2048/",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0,
+     "input": 0.0064,
+     "coverage": 0,
+     "canvas": 921600,
+     "board": 18,
+     "text": 318,
+     "title": "ng-2048 | Code with Ahsan"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://AhsanAyaz.github.io/ng-2048/",
+   "last_tried": "https://AhsanAyaz.github.io/ng-2048/",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0,
+    "idle": 0,
+    "input": 0.0064,
+    "shot": ".quality/recover/AhsanAyaz--ng-2048.png",
+    "checked": "2026-12-13T00:00:00.000Z"
+   }
+  },
+  {
+   "id": "Platane--jurassic-nursery",
+   "name": "Jurassic Nursery",
+   "repo": "Platane/jurassic-nursery",
+   "frame_url": "https://Platane.github.io/jurassic-nursery/",
+   "last_reason": "nearly empty: content covers 1% of the frame",
+   "candidates": [
+    "https://Platane.github.io/jurassic-nursery/",
+    "https://github.com/Platane/jurassic-nursery",
+    "https://platane.github.io/jurassic-nursery/",
+    "https://raw.githack.com/Platane/jurassic-nursery/master/dist/index.html",
+    "https://raw.githack.com/Platane/jurassic-nursery/master/build/index.html",
+    "https://raw.githack.com/Platane/jurassic-nursery/master/docs/index.html",
+    "https://raw.githack.com/Platane/jurassic-nursery/master/public/index.html",
+    "https://raw.githack.com/Platane/jurassic-nursery/master/demo/index.html",
+    "https://raw.githack.com/Platane/jurassic-nursery/master/play/index.html",
+    "https://platane.github.io/jurassic-nursery/dist/index.html",
+    "https://platane.github.io/jurassic-nursery/build/index.html",
+    "https://platane.github.io/jurassic-nursery/docs/index.html",
+    "https://platane.github.io/jurassic-nursery/public/index.html",
+    "https://platane.github.io/jurassic-nursery/demo/index.html",
+    "https://platane.github.io/jurassic-nursery/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://Platane.github.io/jurassic-nursery/",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0.0052,
+     "input": 0.0095,
+     "coverage": 0.1875,
+     "canvas": 921600,
+     "board": 0,
+     "text": 40984,
+     "title": "🥬🦎 Jurassic Nursery"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://Platane.github.io/jurassic-nursery/",
+   "last_tried": "https://Platane.github.io/jurassic-nursery/",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0.19,
+    "idle": 0.0052,
+    "input": 0.0095,
+    "shot": ".quality/recover/Platane--jurassic-nursery.png",
+    "checked": "2026-12-13T00:00:00.000Z"
+   }
+  },
+  {
+   "id": "Green-Sky--miniTD",
+   "name": "MiniTD",
+   "repo": "Green-Sky/miniTD",
+   "frame_url": "https://Green-Sky.github.io/miniTD/",
+   "last_reason": "nearly empty: content covers 1% of the frame",
+   "candidates": [
+    "https://Green-Sky.github.io/miniTD/",
+    "https://github.com/Green-Sky/miniTD",
+    "https://green-sky.github.io/miniTD/",
+    "https://raw.githack.com/Green-Sky/miniTD/master/dist/index.html",
+    "https://raw.githack.com/Green-Sky/miniTD/master/build/index.html",
+    "https://raw.githack.com/Green-Sky/miniTD/master/docs/index.html",
+    "https://raw.githack.com/Green-Sky/miniTD/master/public/index.html",
+    "https://raw.githack.com/Green-Sky/miniTD/master/demo/index.html",
+    "https://raw.githack.com/Green-Sky/miniTD/master/play/index.html",
+    "https://green-sky.github.io/miniTD/dist/index.html",
+    "https://green-sky.github.io/miniTD/build/index.html",
+    "https://green-sky.github.io/miniTD/docs/index.html",
+    "https://green-sky.github.io/miniTD/public/index.html",
+    "https://green-sky.github.io/miniTD/demo/index.html",
+    "https://green-sky.github.io/miniTD/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://Green-Sky.github.io/miniTD/",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0.1238,
+     "input": 0.0015,
+     "coverage": 0.1806,
+     "canvas": 921600,
+     "board": 0,
+     "text": 3745,
+     "title": "./this.program"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://Green-Sky.github.io/miniTD/",
+   "last_tried": "https://Green-Sky.github.io/miniTD/",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0.18,
+    "idle": 0.1238,
+    "input": 0.0015,
+    "shot": ".quality/recover/Green-Sky--miniTD.png",
+    "checked": "2026-12-13T00:00:00.000Z"
+   }
+  },
+  {
+   "id": "plbrault--youre-the-os",
+   "name": "You're the OS!",
+   "repo": "plbrault/youre-the-os",
+   "frame_url": "https://plbrault.github.io/youre-the-os/",
+   "last_reason": "nearly empty: content covers 8% of the frame",
+   "candidates": [
+    "https://plbrault.github.io/youre-the-os/",
+    "https://github.com/plbrault/youre-the-os",
+    "https://raw.githack.com/plbrault/youre-the-os/main/dist/index.html",
+    "https://raw.githack.com/plbrault/youre-the-os/main/build/index.html",
+    "https://raw.githack.com/plbrault/youre-the-os/main/docs/index.html",
+    "https://raw.githack.com/plbrault/youre-the-os/main/public/index.html",
+    "https://raw.githack.com/plbrault/youre-the-os/main/demo/index.html",
+    "https://raw.githack.com/plbrault/youre-the-os/main/play/index.html",
+    "https://plbrault.github.io/youre-the-os/dist/index.html",
+    "https://plbrault.github.io/youre-the-os/build/index.html",
+    "https://plbrault.github.io/youre-the-os/docs/index.html",
+    "https://plbrault.github.io/youre-the-os/public/index.html",
+    "https://plbrault.github.io/youre-the-os/demo/index.html",
+    "https://plbrault.github.io/youre-the-os/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://plbrault.github.io/youre-the-os/",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0,
+     "input": 0.0043,
+     "coverage": 0,
+     "canvas": 230400,
+     "board": 0,
+     "text": 56665,
+     "title": "You're the OS!"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://plbrault.github.io/youre-the-os/",
+   "last_tried": "https://plbrault.github.io/youre-the-os/",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0,
+    "idle": 0,
+    "input": 0.0043,
+    "shot": ".quality/recover/plbrault--youre-the-os.png",
+    "title": "You're the OS!",
+    "checked": "2026-12-13T06:51:08.394Z"
+   }
+  },
+  {
+   "id": "tsherif--space-shooter.c",
+   "name": "space-shooter.c",
+   "repo": "tsherif/space-shooter.c",
+   "frame_url": "https://tsherif.github.io/space-shooter.c/site/",
+   "last_reason": "download instead of a game",
+   "candidates": [
+    "https://tsherif.github.io/space-shooter.c/site/",
+    "https://github.com/tsherif/space-shooter.c",
+    "https://raw.githack.com/tsherif/space-shooter.c/main/dist/index.html",
+    "https://raw.githack.com/tsherif/space-shooter.c/main/build/index.html",
+    "https://raw.githack.com/tsherif/space-shooter.c/main/docs/index.html",
+    "https://raw.githack.com/tsherif/space-shooter.c/main/public/index.html",
+    "https://raw.githack.com/tsherif/space-shooter.c/main/demo/index.html",
+    "https://raw.githack.com/tsherif/space-shooter.c/main/play/index.html",
+    "https://tsherif.github.io/space-shooter.c/",
+    "https://tsherif.github.io/space-shooter.c/dist/index.html",
+    "https://tsherif.github.io/space-shooter.c/build/index.html",
+    "https://tsherif.github.io/space-shooter.c/docs/index.html",
+    "https://tsherif.github.io/space-shooter.c/public/index.html",
+    "https://tsherif.github.io/space-shooter.c/demo/index.html",
+    "https://tsherif.github.io/space-shooter.c/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://tsherif.github.io/space-shooter.c/site/",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0.0021,
+     "input": 0.0158,
+     "coverage": 0.0833,
+     "canvas": 921600,
+     "board": 0,
+     "text": 0,
+     "title": "space-shooter.c"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://tsherif.github.io/space-shooter.c/site/",
+   "last_tried": "https://tsherif.github.io/space-shooter.c/site/",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0.08,
+    "idle": 0.0021,
+    "input": 0.0158,
+    "shot": ".quality/recover/tsherif--space-shooter.c.png",
+    "checked": "2026-12-13T00:00:00.000Z"
+   }
+  },
+  {
+   "id": "hexianWeb--CubeCity",
+   "name": "工业城市模拟器 - 控制面板",
+   "repo": "hexianWeb/CubeCity",
+   "frame_url": "https://cube-city.vercel.app",
+   "last_reason": "nearly empty: content covers 10% of the frame",
+   "candidates": [
+    "https://cube-city.vercel.app",
+    "https://github.com/hexianWeb/CubeCity",
+    "https://raw.githack.com/hexianWeb/CubeCity/main/dist/index.html",
+    "https://raw.githack.com/hexianWeb/CubeCity/main/build/index.html",
+    "https://raw.githack.com/hexianWeb/CubeCity/main/docs/index.html",
+    "https://raw.githack.com/hexianWeb/CubeCity/main/public/index.html",
+    "https://raw.githack.com/hexianWeb/CubeCity/main/demo/index.html",
+    "https://raw.githack.com/hexianWeb/CubeCity/main/play/index.html",
+    "https://hexianweb.github.io/CubeCity/",
+    "https://hexianweb.github.io/CubeCity/dist/index.html",
+    "https://hexianweb.github.io/CubeCity/build/index.html",
+    "https://hexianweb.github.io/CubeCity/docs/index.html",
+    "https://hexianweb.github.io/CubeCity/public/index.html",
+    "https://hexianweb.github.io/CubeCity/demo/index.html",
+    "https://hexianweb.github.io/CubeCity/play/index.html"
+   ],
+   "done": true,
+   "tried": [
+    {
+     "url": "https://cube-city.vercel.app",
+     "status": 200,
+     "framing": "allowed",
+     "verdict": "game played",
+     "note": "plays at the page itself",
+     "idle": 0,
+     "input": 0.0501,
+     "coverage": 0.125,
+     "canvas": 440818,
+     "board": 6,
+     "text": 4893,
+     "title": "工业城市模拟器 - 控制面板"
+    }
+   ],
+   "result": "offsite",
+   "play_url": "https://cube-city.vercel.app",
+   "last_tried": "https://cube-city.vercel.app",
+   "fail_reason": "",
+   "framing": "allowed",
+   "evidence": {
+    "coverage": 0.13,
+    "idle": 0,
+    "input": 0.0501,
+    "shot": ".quality/recover/hexianWeb--CubeCity.png",
+    "checked": "2026-12-13T00:00:00.000Z"
+   }
+  }
+ ],
+ "still": [
+  {
+   "id": "sharkdp--cube-composer",
+   "last_tried": "https://sharkdp.github.io/cube-composer/play/index.html",
+   "fail_reason": "HTTP 404"
+  },
+  {
+   "id": "donno2048--snake",
+   "last_tried": "https://donno2048.github.io/snake/play/index.html",
+   "fail_reason": "HTTP 404"
+  },
+  {
+   "id": "epidemian--snake",
+   "last_tried": "https://epidemian.github.io/snake/play/index.html",
+   "fail_reason": "HTTP 404"
+  },
+  {
+   "id": "bemusic--bemuse",
+   "last_tried": "https://bemusic.github.io/bemuse/play/index.html",
+   "fail_reason": "HTTP 404"
+  },
+  {
+   "id": "ganlvtech--phaser-catch-the-cat",
+   "last_tried": "https://ganlvtech.github.io/phaser-catch-the-cat/play/index.html",
+   "fail_reason": "HTTP 404"
+  },
+  {
+   "id": "SpeedBreakerProject--speedbreaker",
+   "last_tried": "https://speedbreakerproject.github.io/speedbreaker/play/index.html",
+   "fail_reason": "HTTP 404"
+  },
+  {
+   "id": "GeoGuess--GeoGuess",
+   "last_tried": "https://geoguess.github.io/GeoGuess/play/index.html",
+   "fail_reason": "HTTP 404"
+  },
+  {
+   "id": "d-zone-org--d-zone",
+   "last_tried": "https://d-zone-org.github.io/d-zone/play/index.html",
+   "fail_reason": "HTTP 404"
+  },
+  {
+   "id": "pychess--pychess-variants",
+   "last_tried": "https://pychess.github.io/pychess-variants/play/index.html",
+   "fail_reason": "HTTP 404"
+  },
+  {
+   "id": "Nashet--Prosperity-Wars",
+   "last_tried": "https://nashet.github.io/Prosperity-Wars/play/index.html",
+   "fail_reason": "HTTP 404"
+  },
+  {
+   "id": "choganhq--chogan",
+   "last_tried": "https://choganhq.github.io/chogan/play/index.html",
+   "fail_reason": "HTTP 404"
+  },
+  {
+   "id": "tailuge--billiards",
+   "last_tried": "https://tailuge.github.io/billiards/dist/index.html",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "kenrick95--c4",
+   "last_tried": "https://kenrick95.github.io/c4/play/index.html",
+   "fail_reason": "HTTP 404"
+  },
+  {
+   "id": "WintrCat--wintrchess",
+   "last_tried": "https://wintrcat.github.io/wintrchess/play/index.html",
+   "fail_reason": "HTTP 404"
+  },
+  {
+   "id": "oatear--cider",
+   "last_tried": "https://oatear.github.io/cider/play/index.html",
+   "fail_reason": "HTTP 404"
+  },
+  {
+   "id": "pwmarcz--kaboom",
+   "last_tried": "https://pwmarcz.github.io/kaboom/play/index.html",
+   "fail_reason": "HTTP 404"
+  },
+  {
+   "id": "Hanabi-Live--hanabi-live",
+   "last_tried": "https://hanabi-live.github.io/hanabi-live/play/index.html",
+   "fail_reason": "HTTP 404"
+  },
+  {
+   "id": "gcedo--react-solitaire",
+   "last_tried": "https://gcedo.github.io/react-solitaire/play/index.html",
+   "fail_reason": "HTTP 404"
+  },
+  {
+   "id": "MahdiF--taptaptap",
+   "last_tried": "https://mahdif.github.io/taptaptap/play/index.html",
+   "fail_reason": "start screen only: a click and the keys did not start the game"
+  },
+  {
+   "id": "kyoyama-kazusa--Sudoku",
+   "last_tried": "https://sudoku.kazusa.tech",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "JIEJOE-Visual--snakeball",
+   "last_tried": "https://raw.githack.com/JIEJOE-Visual/snakeball/main/public/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "ronynn--karui",
+   "last_tried": "https://f-droid.org/en/packages/io.github.ronynn.karui/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "codergautam--swordbattle.io-v1",
+   "last_tried": "https://codergautam.github.io/swordbattle.io-v1/play/index.html",
+   "fail_reason": "HTTP 403"
+  },
+  {
+   "id": "joaomanaia--newquiz",
+   "last_tried": "http://bit.ly/newquizgame",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "jeremyckahn--farmhand",
+   "last_tried": "https://www.farmhand.life",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "silent-lad--VueSolitaire",
+   "last_tried": "https://raw.githack.com/silent-lad/VueSolitaire/master/public/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "mmatyas--openblok",
+   "last_tried": "https://mmatyas.github.io/openblok/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "miktaew--yet-another-idle-rpg",
+   "last_tried": "https://miktaew.github.io/yet-another-idle-rpg/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "mvximenko--jojo-cards",
+   "last_tried": "https://raw.githack.com/mvximenko/jojo-cards/main/public/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "andypotato--rock-paper-scissors",
+   "last_tried": "https://andypotato.github.io/rock-paper-scissors/demo/index.html",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "tiffany352--godot-starlight",
+   "last_tried": "https://godotengine.org/asset-library/asset/2221",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "cosmoart--quiz-game",
+   "last_tried": "https://quizi.vercel.app",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "WeiChiaChang--js-pop-quiz",
+   "last_tried": "https://raw.githack.com/WeiChiaChang/js-pop-quiz/master/public/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "PhiZone--player",
+   "last_tried": "https://phizone.github.io/player/play/index.html",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "ContentsViewer--shtris",
+   "last_tried": "https://contentsviewer.work/Master/ShellScript/Apps/Tetris/Tetris",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "yandeu--phaser3-typescript-platformer-example",
+   "last_tried": "https://yandeu.github.io/phaser3-typescript-platformer-example/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "gvtulder--tessel",
+   "last_tried": "https://play.tessel.at",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "SpeedBreakerProject--speedbreaker-carbon",
+   "last_tried": "https://projectugarte.com/speedbreaker/carbon/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "HecticKiwi--Web-Osu-Mania",
+   "last_tried": "https://HecticKiwi.github.io/Web-Osu-Mania/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "scorzy--IdleAnt",
+   "last_tried": "https://scorzy.github.io/IdleAnt/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "Ojaswy--Blastar",
+   "last_tried": "https://Ojaswy.github.io/Blastar/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "liyupi--binding-of-isaac-webgame",
+   "last_tried": "https://yisa.codefather.cn",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "AlexAegis--minesweeper",
+   "last_tried": "https://AlexAegis.github.io/minesweeper/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "leognon--tritris",
+   "last_tried": "https://leognon.com/tritris/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "blueUserRed--forty-five",
+   "last_tried": "https://www.forty-five.at",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "bahaaEldeen1999--uno-multiplayer",
+   "last_tried": "https://uno-multiplayer.onrender.com/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "Dodging-Turtis--Dodging-Turtis",
+   "last_tried": "https://dodging-turtis-three.vercel.app/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "SalvatorePreviti--js13k-2020",
+   "last_tried": "https://raw.githack.com/SalvatorePreviti/js13k-2020/biscuit/dist/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "sigh--Interactive-Sudoku-Solver",
+   "last_tried": "https://sigh.github.io/Interactive-Sudoku-Solver/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "jackrugile--elematter-js13k",
+   "last_tried": "https://raw.githack.com/jackrugile/elematter-js13k/master/build/index.html",
+   "fail_reason": "did not load: Navigation timeout of 12000 ms exceeded"
+  },
+  {
+   "id": "vegeta897--word-peaks",
+   "last_tried": "https://vegeta897.github.io/word-peaks/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "AndrioCelos--TableturfBattleApp",
+   "last_tried": "https://tableturf.andriocelos.net/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "Ojself--cyberwarfare4k",
+   "last_tried": "https://cyberwarfare4k.vercel.app",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "dongnguyenvie--the-unfinished-hand-online",
+   "last_tried": "https://unfinishedhand.birchapps.com/?lang=en",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "shalabhsingh--A3C_Keras_FlappyBird",
+   "last_tried": "https://shalabhsingh.github.io/Deep-RL-Flappy-Bird/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "huangsam--rustoku",
+   "last_tried": "https://raw.githack.com/huangsam/rustoku/main/demo/index.html",
+   "fail_reason": "did not load: Navigation timeout of 12000 ms exceeded"
+  },
+  {
+   "id": "flyerq--minesweeper",
+   "last_tried": "https://app.flyerq.com/minesweeper/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "Mocas-12--no-survivor-game",
+   "last_tried": "https://mocas-12.github.io/no-survivor-game/play/index.html",
+   "fail_reason": "HTTP 404"
+  },
+  {
+   "id": "lucasrmagalhaes--snake-js",
+   "last_tried": "https://lucasrmagalhaes.github.io/snake-js/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "walsh9--dragon-taxes",
+   "last_tried": "http://walsh9.github.io/dragon-taxes/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "deepnight--ld47-fortLoop",
+   "last_tried": "https://deepnight.github.io/ld47-fortLoop/play/index.html",
+   "fail_reason": "HTTP 404"
+  },
+  {
+   "id": "Werkstattl--quick-dungeon-crawler-rpg-od",
+   "last_tried": "https://dungeon.werkstattl.com/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "1902325620-del--fanorona-tactician",
+   "last_tried": "https://1902325620-del.github.io/fanorona-tactician/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "MankyDanky--web-racing",
+   "last_tried": "https://www.racez.io/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "virejdasani--CuboidalDrift",
+   "last_tried": "https://raw.githack.com/virejdasani/CuboidalDrift/master/docs/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "lklynet--spider-solitaire",
+   "last_tried": "https://lklynet.github.io/spider-solitaire/play/index.html",
+   "fail_reason": "HTTP 404"
+  },
+  {
+   "id": "blackvoidx--Rock-paper-scissor",
+   "last_tried": "https://rock-paper-scissor-next.netlify.app/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "WorldOfBasti--MaClicker",
+   "last_tried": "https://bastian-aunkofer.com/#projects",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "dubzdubz--snake.ai",
+   "last_tried": "https://sds-dubois.github.io/2017/01/03/Multiplayer-Snake-AI.html",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "piecioshka--7balls",
+   "last_tried": "https://piecioshka.github.io/7balls/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "Kevinlaptop--A_combat_game",
+   "last_tried": "https://aesthetic-tapioca-d25232.netlify.app/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "AKAspanion--platformer-game",
+   "last_tried": "https://dino.spanion.in",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "Exmeaning--ClickZen",
+   "last_tried": "https://Exmeaning.github.io/ClickZen/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "prabdhal--Tower-Defence-3D",
+   "last_tried": "https://simmer.io/@prabdhal/tower-defence-3d-enemy-wave",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "smahesh29--Space-Invader-Game",
+   "last_tried": "https://smahesh29.github.io/Space-Invader-Game/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "TheLogicMaster--Tower-Defense-Galaxy",
+   "last_tried": "https://TheLogicMaster.github.io/Tower-Defense-Galaxy/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "mahmudnibir--2048",
+   "last_tried": "https://mahmudnibir.github.io/2048/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "hoangsonww--2048-Game",
+   "last_tried": "https://the-2048.netlify.app",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "LuanEdCosta--react-memory-game",
+   "last_tried": "https://raw.githack.com/LuanEdCosta/react-memory-game/master/public/index.html",
+   "fail_reason": "did not load: Navigation timeout of 12000 ms exceeded"
+  },
+  {
+   "id": "ms-fadaei--demine",
+   "last_tried": "https://demine.netlify.app",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "casid--mazebert-simulation",
+   "last_tried": "https://mazebert.com",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "guilhermescr--memory-game",
+   "last_tried": "https://mmgame.vercel.app/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "DhanushNehru--breakout-game",
+   "last_tried": "https://breakout-game-dhanushnehru.netlify.app/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "AwaisKing--Linked-Words",
+   "last_tried": "https://play.google.com/store/apps/details?id=awais.backworddictionary",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "nilsstreedain--quartiles-solver",
+   "last_tried": "https://nilsstreedain.github.io/quartiles-solver/play/index.html",
+   "fail_reason": "HTTP 404"
+  },
+  {
+   "id": "VoidCloud04--Coop-Co",
+   "last_tried": "https://VoidCloud04.github.io/Coop-Co/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "odedw--elm-plane",
+   "last_tried": "https://odedw.github.io/elm-plane/play/index.html",
+   "fail_reason": "HTTP 403"
+  },
+  {
+   "id": "Quinten--euphrosine-wants-ten-dots",
+   "last_tried": "https://Quinten.github.io/euphrosine-wants-ten-dots/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "remarkablegames--inversion",
+   "last_tried": "https://wavedash.com/games/inversion",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "C0618C--jGE-MusicBox",
+   "last_tried": "https://C0618C.github.io/jGE-MusicBox/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "melcor76--js-breakout",
+   "last_tried": "https://levelup.gitconnected.com/game-development-breakout-in-javascript-5e5d142d3203?sk=2",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "RandomGamingDev--qr-flappy-bird",
+   "last_tried": "https://randomgamingdev.github.io/qr-flappy-bird/build/a.html",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "remarkablegames--button-clicker",
+   "last_tried": "https://remarkablegames.github.io/button-clicker/play/index.html",
+   "fail_reason": "HTTP 403"
+  },
+  {
+   "id": "Game3DEE--darkstone",
+   "last_tried": "https://Game3DEE.github.io/darkstone/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "Alvalens--generative-trivia",
+   "last_tried": "https://generative-trivia.vercel.app",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "IonMateus--poliguard",
+   "last_tried": "https://ionmateus.github.io/poliguard/docs/index.html",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "nikolas--react-moonphase",
+   "last_tried": "https://raw.githack.com/nikolas/react-moonphase/master/docs/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "hoangsonww--Space-Invader-Game-JavaFX",
+   "last_tried": "https://hoangsonww.github.io/Space-Invader-Game-JavaFX/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "yordan-kanchelov--flappy-bird-pixijs",
+   "last_tried": "https://yordan-kanchelov.github.io/flappy-bird-pixijs/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "MakdumIbrohim--generate-brick-breaker",
+   "last_tried": "https://brickbreaker-live.netlify.app",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "portnov--qcheckers",
+   "last_tried": "https://portnov.github.io/qcheckers/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "NetSquad--BottomGear",
+   "last_tried": "https://NetSquad.github.io/BottomGear/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "DefenseMania--defense-mania",
+   "last_tried": "https://defensemania.github.io/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "quarkdev--battletanks",
+   "last_tried": "https://quarkdev.github.io/battletanks/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "s2031215--PixiJS-Solitaire",
+   "last_tried": "https://s2031215.github.io/PixiJS-Solitaire/index.html",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "zzymyn--SolitaireLib",
+   "last_tried": "https://zzymyn.github.io/SolitaireLib/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "thomaspark--flexboxfroggy",
+   "last_tried": "https://thomaspark.github.io/flexboxfroggy/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "MaxBittker--sandspiel",
+   "last_tried": "https://maxbittker.github.io/sandspiel/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "pmndrs--racing-game",
+   "last_tried": "https://racing.pmnd.rs/",
+   "fail_reason": "did not load: net::ERR_ABORTED at https://racing.pmnd.rs/"
+  },
+  {
+   "id": "rohitg00--k8sgames",
+   "last_tried": "https://rohitg00.github.io/k8sgames/play/index.html",
+   "fail_reason": "HTTP 404"
+  },
+  {
+   "id": "ozkriff--zemeroth",
+   "last_tried": "https://raw.githack.com/ozkriff/zemeroth/master/utils/wasm/index.html",
+   "fail_reason": "text page, not a game"
+  }
+ ]
+}
