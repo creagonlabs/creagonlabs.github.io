@@ -546,9 +546,8 @@ def build_game_pages(games: list[dict], proof: dict, totals: dict) -> None:
     made = 0
     for game in games:
         page = ROOT / "games" / f"{game['id']}.html"
-        # Pages shipped before the hunt batch are hand-built; only rebuild the batch pages.
-        if page.exists() and "hunt_genre" not in game:
-            continue
+        # Rebuild every page so titles, descriptions, stars and badges follow the
+        # merged catalogue and the current proof, not the state at first publish.
         page.write_text(game_page(game, proof), encoding="utf-8")
         made += 1
     sitemap = ROOT / "sitemap.xml"

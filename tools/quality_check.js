@@ -169,7 +169,57 @@ async function shotOf(el) {
 /* ---------- game test ----------
  * A painted page is not a game. Require a game surface (canvas, WebGL or a
  * grid board), real movement (idle or after input), and reject text pages.
+ *
+ * Board and card games often draw with the DOM and react only to clicks. When
+ * there is no canvas, or only a small canvas inside a board, a click that
+ * changes the pixels passes if the page also shows a game surface: a score, a
+ * turn or player label, a new-game/start control, or a board that changed.
  */
+// Runs inside the game frame. Reads the labels and the board state a person
+// would see, and picks board cells to click instead of the empty middle of the
+// table (a solitaire game keeps its cards around the edges).
+function surfaceProbe() {
+  const shown = (el) => {
+    const r = el.getBoundingClientRect();
+    const s = getComputedStyle(el);
+    return r.width > 0 && r.height > 0 && s.visibility !== 'hidden' && s.display !== 'none';
+  };
+  const textOf = (el) => String(el.innerText || el.textContent || el.value || el.getAttribute('aria-label') || '').trim();
+  const labelled = [...document.querySelectorAll('span,div,p,label,strong,b,output,td,th,li,h1,h2,h3')]
+    .filter((el) => shown(el) && el.children.length === 0 && textOf(el).length > 0 && textOf(el).length <= 32)
+    .some((el) => /^(score|points|turn|player|players|moves|level|total|current player|new game|restart|deals?|hands?)\b/i.test(textOf(el)));
+  const controls = [...document.querySelectorAll('button,a,[role="button"],input[type="button"],input[type="submit"]')]
+    .filter(shown)
+    .some((el) => /^(new game|start|start game|restart|reset|play again|deal|shuffle|new hand|draw)$/i.test(textOf(el)));
+  const boardish = /(card|cell|tile|square|piece|pawn|slot|pile|deck|board|stone|token|chip)/i;
+  const cells = [...document.querySelectorAll('*')].filter((el) => {
+    if (!shown(el)) return false;
+    const r = el.getBoundingClientRect();
+    const area = r.width * r.height;
+    if (area < 300 || area > 80000) return false;
+    const named = boardish.test(String(el.className || '') + ' ' + String(el.id || ''));
+    if (!named) {
+      if (el.children.length > 1) return false;
+      const ratio = r.width / r.height;
+      if (r.width < 10 || r.width > 140 || r.height < 10 || r.height > 140 || ratio < 0.4 || ratio > 2.5) return false;
+    }
+    return true;
+  });
+  const state = cells.slice(0, 400).map((el) =>
+    String(el.className || '') + '|' + String(el.getAttribute('aria-pressed') || '') + '|' +
+    textOf(el).slice(0, 12)).join(';');
+  const named = cells.filter((el) => boardish.test(String(el.className || '') + ' ' + String(el.id || '')));
+  const pool = named.length ? named : cells;
+  const targets = [];
+  for (const at of [0, Math.floor(pool.length / 2), pool.length - 1]) {
+    const el = pool[at];
+    if (!el) continue;
+    const r = el.getBoundingClientRect();
+    targets.push({ x: Math.round(r.x + r.width / 2), y: Math.round(r.y + r.height / 2) });
+  }
+  return { labelled, controls, cells: cells.length, state, targets };
+}
+
 async function gameTest(page, frameEl, frame, coverage) {
   const out = { canvas: 0, canvasArea: 0, webgl: false, board: 0, boardArea: 0, text: 0, idle: 0, input: 0, ok: false, reason: '' };
   // a wrapper page can hold the real game in a nested frame: use the frame with the largest canvas
@@ -213,7 +263,8 @@ async function gameTest(page, frameEl, frame, coverage) {
         board = squares.filter((s) => s >= median * 0.6 && s <= median * 1.6).length;
         boardArea = board * median;
       }
-      const text = ((document.body && document.body.innerText) || '').length;
+      // textContent, not innerText: innerText is empty in some headless cross-origin frames
+      const text = ((document.body && document.body.textContent) || '').trim().length;
       return { canvas: canvases.length, canvasArea: area, webgl, board, boardArea, text };
     });
     Object.assign(out, sig);
@@ -232,12 +283,39 @@ async function gameTest(page, frameEl, frame, coverage) {
     await new Promise((r) => setTimeout(r, 1000));
     const s2 = await shot();
     out.idle = pixelDiff(PNG.sync.read(s1), PNG.sync.read(s2));
-    if (box) await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2);
+    let before = null;
+    try { before = await gameFrame.evaluate(surfaceProbe); } catch (e) { /* the frame may not answer */ }
+    if (box) {
+      const points = ((before && before.targets) || []).concat([
+        { x: Math.round(box.width / 2), y: Math.round(box.height / 2) }
+      ]);
+      let seen = 0;
+      for (const pt of points.slice(0, 4)) {
+        await page.mouse.click(box.x + pt.x, box.y + pt.y);
+        await new Promise((r) => setTimeout(r, 350));
+        const now = await shot();
+        seen = Math.max(seen, pixelDiff(PNG.sync.read(s2), PNG.sync.read(now)));
+        out.input = seen;
+        if (seen >= 0.005) break; // a click already moved the game
+      }
+    }
     await page.keyboard.press('ArrowRight');
     await page.keyboard.press('Space');
-    await new Promise((r) => setTimeout(r, 900));
+    await page.keyboard.press('d'); // deal or down in many card games
+    await page.keyboard.press('Enter');
+    await new Promise((r) => setTimeout(r, 600));
     const s3 = await shot();
-    out.input = pixelDiff(PNG.sync.read(s2), PNG.sync.read(s3));
+    out.input = Math.max(out.input || 0, pixelDiff(PNG.sync.read(s2), PNG.sync.read(s3)));
+    let after = null;
+    try { after = await gameFrame.evaluate(surfaceProbe); } catch (e) { /* the frame may not answer */ }
+    if (before) {
+      out.labelled = !!(before.labelled || (after && after.labelled));
+      out.controls = !!(before.controls || (after && after.controls));
+      out.cells = Math.max(before.cells, (after && after.cells) || 0);
+      out.boardChanged = !!(after && after.state !== before.state);
+      // a game can deal its board on the first input, so count cells after it too
+      out.gameSurface = out.labelled || out.controls || (out.boardChanged && out.cells >= 9);
+    }
   } catch (e) {
     out.error = (out.error ? out.error + '; ' : '') + String(e.message || e).slice(0, 120);
   }
@@ -270,11 +348,18 @@ async function gameTest(page, frameEl, frame, coverage) {
             const ratio = r.width / r.height;
             if (ratio >= 0.4 && ratio <= 2.5) cells++;
           }
-          return { area, cells, text: ((document.body && document.body.innerText) || '').length };
+          return { area, cells, text: ((document.body && document.body.textContent) || '').trim().length };
         });
         out.canvasArea = Math.max(out.canvasArea, sig.area);
         if (sig.cells >= 10) out.boardArea = Math.max(out.boardArea, sig.cells * 2500);
         out.text = sig.text;
+        try {
+          const probe = await gameFrame.evaluate(surfaceProbe);
+          out.labelled = out.labelled || !!probe.labelled;
+          out.controls = out.controls || !!probe.controls;
+          out.cells = Math.max(out.cells || 0, probe.cells);
+          out.gameSurface = !!(out.labelled || out.controls || (out.cells >= 9 && out.boardChanged));
+        } catch (e) { /* the rescue click is optional */ }
       }
     } catch (e) { /* the rescue click is optional */ }
   }
@@ -282,10 +367,14 @@ async function gameTest(page, frameEl, frame, coverage) {
   const surface = out.canvasArea >= 15000 || out.webgl || (out.board >= 9 && out.boardArea >= 6000);
   const moved = out.idle >= GAME_MOTION_MIN || out.input >= GAME_MOTION_MIN;
   const localInput = out.input >= 0.005 && out.input <= 0.45; // a menu or overlay changes most of the frame
+  // A click game without a proper canvas needs both a pixel change and a game surface.
+  const clickSurface = localInput && !!out.gameSurface && (out.canvas === 0 || out.canvasArea < 15000);
+  out.rule = clickSurface ? 'click changed the pixels and the page shows a game surface' : out.rule;
   // A canvas or board is a game surface even at a title screen; motion is recorded but not required.
-  out.ok = surface || localInput;
+  out.ok = surface || clickSurface;
   if (!out.ok) {
     if (!surface && out.input > 0.45) out.reason = 'clicking opened a menu, not a game';
+    else if (!surface && localInput && !out.gameSurface) out.reason = 'click changed pixels but the page has no game surface';
     else if (!surface && out.error) out.reason = 'game test read failed: ' + out.error;
     else if (!surface) out.reason = 'no game surface: no canvas, WebGL or board';
     else if (!moved) out.reason = 'nothing moved and input changed nothing';
@@ -656,6 +745,10 @@ function recompute(proof, byId) {
     pending = embeds.filter((g) => (proof.games[g.id]?.reasons || []).some((r) => retry.test(r)));
   }
   if (has('batch2')) pending = pending.filter((g) => g.hunt_genre);
+  if (arg('ids-file')) {
+    const wanted = new Set(fs.readFileSync(path.resolve(arg('ids-file')), 'utf8').split(/\s+/).filter(Boolean));
+    pending = embeds.filter((g) => wanted.has(g.id));
+  }
   const shard = arg('shard');
   if (shard) {
     const [i, n] = shard.split('/').map(Number);
