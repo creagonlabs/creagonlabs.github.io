@@ -170,8 +170,23 @@ async function shotOf(el) {
  * A painted page is not a game. Require a game surface (canvas, WebGL or a
  * grid board), real movement (idle or after input), and reject text pages.
  */
-async function gameTest(page, frameEl, gameFrame, coverage) {
+async function gameTest(page, frameEl, frame, coverage) {
   const out = { canvas: 0, canvasArea: 0, webgl: false, board: 0, boardArea: 0, text: 0, idle: 0, input: 0, ok: false, reason: '' };
+  // a wrapper page can hold the real game in a nested frame: use the frame with the largest canvas
+  let gameFrame = frame;
+  let bestArea = 0;
+  try {
+    for (const fr of page.frames()) {
+      if (fr === page.mainFrame()) continue;
+      try {
+        const area = await fr.evaluate(() => Array.from(document.querySelectorAll('canvas')).reduce((n, c) => {
+          const r = c.getBoundingClientRect();
+          return Math.max(n, Math.round(r.width * r.height));
+        }, 0));
+        if (area > bestArea) { bestArea = area; gameFrame = fr; }
+      } catch (e) { /* a frame that cannot be read */ }
+    }
+  } catch (e) { /* keep the top frame */ }
   try {
     const sig = await gameFrame.evaluate(() => {
       const canvases = Array.from(document.querySelectorAll('canvas'));
@@ -226,12 +241,49 @@ async function gameTest(page, frameEl, gameFrame, coverage) {
   } catch (e) {
     out.error = (out.error ? out.error + '; ' : '') + String(e.message || e).slice(0, 120);
   }
-  const surface = out.canvasArea >= 15000 || out.webgl || out.boardArea >= 6000;
+  // no surface yet: press a visible Play/Start button and look again
+  if (!(out.canvasArea >= 15000 || out.boardArea >= 6000)) {
+    try {
+      const started = await gameFrame.evaluate(() => {
+        const els = [...document.querySelectorAll('button,a,[role="button"],input[type="button"]')];
+        const el = els.find((e) => {
+          const t = (e.innerText || e.value || '').trim();
+          const r = e.getBoundingClientRect();
+          return r.width > 0 && r.height > 0 && /^(play|start|start game|new game|begin|continue|skip|tap to start)$/i.test(t);
+        });
+        if (!el) return '';
+        el.click();
+        return (el.innerText || el.value || '').trim();
+      });
+      if (started) {
+        out.rescue = started;
+        await new Promise((r) => setTimeout(r, 1500));
+        const sig = await gameFrame.evaluate(() => {
+          const canvases = Array.from(document.querySelectorAll('canvas'));
+          let area = 0;
+          for (const c of canvases) { const r = c.getBoundingClientRect(); area = Math.max(area, Math.round(r.width * r.height)); }
+          let cells = 0;
+          for (const el of document.querySelectorAll('*')) {
+            if (el.children.length > 3) continue;
+            const r = el.getBoundingClientRect();
+            if (r.width < 12 || r.width > 130 || r.height < 12 || r.height > 130) continue;
+            const ratio = r.width / r.height;
+            if (ratio >= 0.4 && ratio <= 2.5) cells++;
+          }
+          return { area, cells, text: ((document.body && document.body.innerText) || '').length };
+        });
+        out.canvasArea = Math.max(out.canvasArea, sig.area);
+        if (sig.cells >= 10) out.boardArea = Math.max(out.boardArea, sig.cells * 2500);
+        out.text = sig.text;
+      }
+    } catch (e) { /* the rescue click is optional */ }
+  }
+
+  const surface = out.canvasArea >= 15000 || out.webgl || (out.board >= 9 && out.boardArea >= 6000);
   const moved = out.idle >= GAME_MOTION_MIN || out.input >= GAME_MOTION_MIN;
   const localInput = out.input >= 0.005 && out.input <= 0.45; // a menu or overlay changes most of the frame
-  const appLike = coverage >= 0.65 && out.text < 400 && out.input <= 0.45;
   // A canvas or board is a game surface even at a title screen; motion is recorded but not required.
-  out.ok = surface || localInput || appLike;
+  out.ok = surface || localInput;
   if (!out.ok) {
     if (!surface && out.input > 0.45) out.reason = 'clicking opened a menu, not a game';
     else if (!surface && out.error) out.reason = 'game test read failed: ' + out.error;
@@ -598,6 +650,7 @@ function recompute(proof, byId) {
   if (has('proven')) pending = embeds.filter((g) => proof.games[g.id] && proof.games[g.id].pass);
   if (has('failed')) pending = embeds.filter((g) => proof.games[g.id] && !proof.games[g.id].pass);
   if (has('game-failed')) pending = embeds.filter((g) => (proof.games[g.id]?.reasons || []).some((r) => r.startsWith('game test')));
+  if (has('untested')) pending = embeds.filter((g) => proof.games[g.id]?.pass && !proof.games[g.id]?.gameTest);
   if (has('suspect')) {
     const retry = /^(game test|probe crashed|probe error|did not finish loading|the game frame disappeared)/;
     pending = embeds.filter((g) => (proof.games[g.id]?.reasons || []).some((r) => retry.test(r)));
