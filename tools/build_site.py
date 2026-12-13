@@ -246,7 +246,9 @@ def catalogue_items(games: list[dict], proof: dict) -> str:
             state = state_of(game, proof)
             if state == "offsite":
                 tail_state = '<span class="off">plays off site</span>'
-                warn = ""
+                src = game.get("play", {}).get("url") or game.get("url")
+                warn = (f'<a class="cat-source" href="{esc(src)}" target="_blank" rel="noopener">'
+                        'Play at source</a>') if src else ""
             elif state == "pass":
                 tail_state = '<span class="here-note">proven to play here</span>'
                 warn = ""
@@ -417,21 +419,54 @@ def game_page(game: dict, proof: dict) -> str:
     host = re.sub(r"^https?://", "", play_url).split("/")[0]
     author = game.get("author") or str(game.get("repo") or "/").split("/")[0]
     entry = proof.get(gid) or {}
-    passed = bool(entry.get("pass"))
-    badge = ('<span class="badge ok"><span class="dot" aria-hidden="true"></span>Play here</span>'
-             if passed else '<span class="badge warn"><span class="dot" aria-hidden="true"></span>May not load</span>')
-    note = "" if passed else (
-        '<p class="small" style="margin:0 0 14px;color:var(--warning)">'
-        'This game did not pass the 1280×720 frame check, so it may not load in the box. '
-        f'<a href="{esc(play_url)}" rel="noopener">Play at source</a>.</p>'
-    )
-    title = f"{name} — play open-source {genre.lower()} game in place | Playloop"
+    play = game.get("play") or {}
+    embed = bool(game.get("playable") and play.get("embed") and play_url)
+    passed = bool(entry.get("pass")) and embed
+    if passed:
+        badge = '<span class="badge ok"><span class="dot" aria-hidden="true"></span>Play here</span>'
+    elif embed:
+        badge = '<span class="badge warn"><span class="dot" aria-hidden="true"></span>May not load</span>'
+    else:
+        badge = '<span class="badge off"><span class="dot" aria-hidden="true"></span>Plays off site</span>'
+    if passed:
+        note = ""
+    elif embed:
+        note = ('<p class="small" style="margin:0 0 14px;color:var(--warning)">'
+                'This game did not pass the 1280×720 frame check, so it may not load in the box. '
+                f'<a href="{esc(play_url)}" rel="noopener">Play at source</a>.</p>')
+    else:
+        note = ('<p class="small" style="margin:0 0 14px">This game opens on the author\'s own site. '
+                f'<a href="{esc(play_url)}" rel="noopener">Play at source</a>.</p>')
+    player = ('''<div class="play-panel" id="player">
+    <div class="player">
+      <iframe src="%s" title="Play %s" loading="eager" scrolling="no"
+        allow="autoplay; fullscreen; gamepad; accelerometer; gyroscope; clipboard-write"
+        referrerpolicy="no-referrer"
+        sandbox="allow-scripts allow-same-origin allow-popups allow-forms allow-modals allow-pointer-lock allow-orientation-lock"></iframe>
+    </div>
+    <div class="panel-foot">
+      %s
+      <span class="small">Keyboard, Mouse. 1 player. About 10 minutes.</span>
+      <span class="spacer"></span>
+      <button class="btn btn-secondary btn-sm" type="button" id="fullscreen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg> Fullscreen</button>
+    </div>
+  </div>''' % (esc(play_url), esc(name), badge)) if embed else (
+        '<div class="play-panel" id="player"><div class="player" style="display:flex;align-items:center;justify-content:center;min-height:280px">'
+        f'<a class="btn btn-primary" href="{esc(play_url)}" target="_blank" rel="noopener">Play at source</a></div>'
+        f'<div class="panel-foot">{badge}<span class="small">This game opens on its own site.</span></div></div>')
+    host_line = (f'<p class="small" style="margin-top:10px;color:var(--muted)">{esc(host)} serves this game. '
+                 f'If it does not start, <a href="{esc(gid)}.html">reload this page</a> or '
+                 f'<a href="{esc(source)}" rel="noopener">open the source</a>.</p>') if embed else ""
+    title = (f"{name} — play open-source {genre.lower()} game in place | Playloop" if embed
+             else f"{name} — open-source {genre.lower()} game | Playloop")
     stars = game.get('stars')
     star_badge = (f'<span class="badge" title="{stars} GitHub stars">{stars_label(stars)} stars</span>'
                   if stars else '')
     star_fact = f'<tr><td>Stars</td><td>{int(stars):,}</td></tr>' if stars else ''
-    desc = (f"Play {name} inside the page. An open-source {genre.lower()} game by {author}. "
-            f"{licence} licence" + (f", {stars} stars" if stars else '') + ", source on GitHub.")
+    year_fact = f'<tr><td>Year</td><td>{esc(game.get("year"))}</td></tr>' if game.get("year") else ''
+    desc = ((f"Play {name} inside the page." if embed else f"{name} opens on the author's own site.") +
+            f" An open-source {genre.lower()} game by {author}. {licence} licence" +
+            (f", {stars} stars" if stars else '') + ", source on GitHub.")
     main = f"""<main id="main">
 <div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb">
@@ -460,21 +495,8 @@ def game_page(game: dict, proof: dict) -> str:
 
 <div class="wrap">
   {note}
-  <div class="play-panel" id="player">
-    <div class="player">
-      <iframe src="{esc(play_url)}" title="Play {esc(name)}" loading="eager" scrolling="no"
-        allow="autoplay; fullscreen; gamepad; accelerometer; gyroscope; clipboard-write"
-        referrerpolicy="no-referrer"
-        sandbox="allow-scripts allow-same-origin allow-popups allow-forms allow-modals allow-pointer-lock allow-orientation-lock"></iframe>
-    </div>
-    <div class="panel-foot">
-      {badge}
-      <span class="small">Keyboard, Mouse. 1 player. About 10 minutes.</span>
-      <span class="spacer"></span>
-      <button class="btn btn-secondary btn-sm" type="button" id="fullscreen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg> Fullscreen</button>
-    </div>
-  </div>
-  <p class="small" style="margin-top:10px;color:var(--muted)">{esc(host)} serves this game. If it does not start, <a href="{esc(gid)}.html">reload this page</a> or <a href="{esc(source)}" rel="noopener">open the source</a>.</p>
+  {player}
+  {host_line}
   <div class="rate-bar" id="rating" data-game="{esc(gid)}">
     <div class="rate-stars" role="group" aria-label="Rate this game from 1 to 5">
       <button type="button" data-rate="1" aria-pressed="false" aria-label="Rate 1 star"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button><button type="button" data-rate="2" aria-pressed="false" aria-label="Rate 2 stars"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button><button type="button" data-rate="3" aria-pressed="false" aria-label="Rate 3 stars"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button><button type="button" data-rate="4" aria-pressed="false" aria-label="Rate 4 stars"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button><button type="button" data-rate="5" aria-pressed="false" aria-label="Rate 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
@@ -494,7 +516,8 @@ def game_page(game: dict, proof: dict) -> str:
           <tr><td>Author</td><td>{esc(author)}</td></tr>
           <tr><td>Licence</td><td class="mono"><a href="../licences.html">{esc(licence)}</a></td></tr>
           <tr><td>Source</td><td class="mono"><a href="{esc(source)}" rel="noopener">{esc(game.get('repo') or source)}</a></td></tr>
-          <tr><td>Where it plays</td><td>{'In this page' if passed else 'May not load in the box. Use the source link.'}</td></tr>
+          <tr><td>Where it plays</td><td>{'In this page' if passed else ('May not load in the box. Use the source link.' if embed else 'On the author' + chr(39) + 's own site.')}</td></tr>
+          {year_fact}
           <tr><td>How long</td><td>About 10 minutes</td></tr>
           <tr><td>Players</td><td>1 player</td></tr>
           <tr><td>Controls</td><td>Keyboard, Mouse</td></tr>
@@ -579,6 +602,24 @@ def main() -> None:
         "offsite": offsite,
     }
     rows = build_rows(passed, proof)
+
+    # Slim index for the browser: the cards and the search need a tenth of the
+    # fields in games.json, so the grid stays quick on a 10,000-game catalogue.
+    slim = []
+    for game in games:
+        play = game.get("play") or {}
+        slim.append({
+            "id": game["id"], "name": game["name"], "repo": game.get("repo" ) or "",
+            "author": game.get("author") or "", "licence": game.get("licence") or "",
+            "genre": game.get("genre") or "other", "platform": game.get("platform") or "other",
+            "language": game.get("language") or "", "stars": game.get("stars") or 0,
+            "updated": game.get("updated") or "", "minutes": game.get("minutes") or 10,
+            "players": game.get("players") or 1, "controls": game.get("controls") or [],
+            "topics": game.get("topics") or [], "playable": bool(game.get("playable")),
+            "play": {"url": play.get("url") or "", "embed": bool(play.get("embed"))},
+        })
+    (ROOT / "data/index.json").write_text(
+        json.dumps(slim, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
 
     HOME_JSON.write_text(json.dumps({
         "generated": datetime.now(timezone.utc).isoformat(timespec="seconds"),

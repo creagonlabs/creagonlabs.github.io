@@ -207,7 +207,8 @@ def main() -> int:
     stats = {
         "hunt": len(hunt), "unique": len(records), "proven": 0, "rejected": 0,
         "updated": 0, "added": 0, "removed": 0, "removed_existing": 0,
-        "removed_new": 0, "proof_added": 0, "offsite": 0,
+        "removed_new": 0, "proof_added": 0, "offsite": 0, "offsite_added": 0,
+        "kept_pass": 0,
     }
     removed: list[dict] = []
     touched_ids: set[str] = set()
@@ -227,35 +228,47 @@ def main() -> int:
             continue
 
         url = record.get("frame_url") or record.get("url") or ""
-        source = record.get("source_url") or ""
-        if source and "github.com" not in host_of(source):
-            source = record.get("url") or source
+        source = record.get("source_url") or record.get("url") or ""
         key = next((by_url[norm(u)] for u in (record.get("frame_url"), record.get("url"),
                                               record.get("source_url")) if norm(u) in by_url), None)
-        proven = record.get("status") == "proven"
+        status = record.get("status")
+        proven = status == "proven"
+        offsite_only = status == "offsite"
         framing = str((record.get("proof") or {}).get("framing") or "")
-        embed = proven or framing == "allowed"
-        stats["proven" if proven else "rejected"] += 1
-        if not embed:
-            stats["offsite"] += 1
+        embed = proven or (not offsite_only and framing == "allowed")
+        if offsite_only:
+            stats["offsite_added"] += 1
+        else:
+            stats["proven" if proven else "rejected"] += 1
+            if not embed:
+                stats["offsite"] += 1
 
         if key:
             game = by_id[key]
             stats["updated"] += 1
         else:
             owner, repo = repo_parts(source)
-            if not owner:
-                owner = slug((record.get("author") or "unknown").lower())
-            if not repo:
-                repo = slug(str(record.get("title") or "game"))
-            base = f"{owner}--{repo}"
+            js13k = "js13kgames.com" in host_of(source) or "js13kgames.com" in host_of(url)
+            if js13k:
+                year = str(record.get("year") or "")
+                base = "js13k-" + slug(str(record.get("title") or "game").lower())
+                if year:
+                    base += "-" + year
+                owner, repo = "js13kgames", base[5:]
+            else:
+                if not owner:
+                    owner = slug((record.get("author") or "unknown").lower())
+                if not repo:
+                    repo = slug(str(record.get("title") or "game"))
+                base = f"{owner}--{repo}"
             gid = base
             n = 2
             while gid in by_id:
                 gid = f"{base}-{n}"
                 n += 1
             game = {
-                "repo": f"{owner}/{repo}", "name": str(record.get("title") or repo),
+                "repo": f"{owner}/{repo}" if not js13k else f"js13kgames.com/{record.get('year') or ''}",
+                "name": str(record.get("title") or repo),
                 "url": source or url, "homepage": url,
                 "repo_description": str(record.get("description") or ""),
                 "genre": GENRE.get(str(record.get("genre") or "").lower(), "other"),
@@ -264,13 +277,17 @@ def main() -> int:
                 "topics": [], "default_branch": "main",
                 "author": record.get("author") or owner,
                 "minutes": 10, "players": 1, "controls": ["keyboard", "mouse"],
-                "id": gid, "source": source or url, "origin": "hunt4",
+                "id": gid, "source": source or url, "origin": "hunt5",
             }
+            if record.get("year"):
+                game["year"] = str(record["year"])
             games.append(game)
             by_id[gid] = game
             stats["added"] += 1
             key = gid
         touched_ids.add(game["id"])
+        old_entry = proof.get(game["id"])
+        old_url = norm((game.get("play") or {}).get("url") or "")
 
         if record.get("title"):
             game["name"] = str(record["title"]).strip()
@@ -284,12 +301,15 @@ def main() -> int:
             game["licence"] = record["licence"]
         if record.get("author"):
             game["author"] = record["author"]
+        if record.get("year"):
+            game["year"] = str(record["year"])
         genre = GENRE.get(str(record.get("genre") or "").lower())
         if genre:
             game["genre"] = genre
         if source:
             game["source"] = source
-            game["repo"] = "/".join(x for x in repo_parts(source) if x) or game.get("repo")
+            if "js13kgames.com" not in host_of(source) and "js13kgames.com" not in host_of(url):
+                game["repo"] = "/".join(x for x in repo_parts(source) if x) or game.get("repo")
         game["url"] = source or game.get("url")
         if url:
             game["homepage"] = url
@@ -304,13 +324,22 @@ def main() -> int:
         }
         game["playable"] = bool(embed and url)
 
-        entry = proof_entry(record, checked_default)
-        entry["id"] = game["id"]
-        if game["id"] in proof:
-            entry["previous"] = {"pass": proof[game["id"]].get("pass"),
-                                 "reasons": proof[game["id"]].get("reasons")}
-        proof[game["id"]] = entry
-        stats["proof_added"] += 1
+        if offsite_only:
+            # off-site games have no frame proof and can never count as proven
+            proof.pop(game["id"], None)
+        elif (not proven and old_entry and old_entry.get("pass")
+              and old_url == norm(url)):
+            # our own gate already proved this game at the same URL; a hunt
+            # rejection must not throw away a passing proof
+            stats["kept_pass"] += 1
+        else:
+            entry = proof_entry(record, checked_default)
+            entry["id"] = game["id"]
+            if game["id"] in proof:
+                entry["previous"] = {"pass": proof[game["id"]].get("pass"),
+                                     "reasons": proof[game["id"]].get("reasons")}
+            proof[game["id"]] = entry
+            stats["proof_added"] += 1
 
     # drop removed games, their proof and their pages
     stale_pages = []
@@ -338,7 +367,8 @@ def main() -> int:
 
     print(json.dumps({k: stats[k] for k in ("hunt", "unique", "proven", "rejected", "updated",
                                            "added", "removed", "removed_existing",
-                                           "removed_new", "offsite")}, indent=2))
+                                           "removed_new", "offsite", "offsite_added",
+                                           "kept_pass")}, indent=2))
     print("catalogue:", len(games), "| proof:", len(proof),
           "| proven:", sum(1 for e in proof.values() if e.get("pass")))
     print("removed examples:")

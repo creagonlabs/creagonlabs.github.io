@@ -298,8 +298,14 @@
   var gamesCache = null;
   function loadGames() {
     if (!gamesPromise) {
-      gamesPromise = fetch(BASE + 'data/games.json')
+      // data/index.json holds only the fields the cards and the search read.
+      // It keeps the grid quick when the catalogue has 10,000 games.
+      gamesPromise = fetch(BASE + 'data/index.json')
         .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+        .catch(function () {
+          return fetch(BASE + 'data/games.json')
+            .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); });
+        })
         .then(function (data) { gamesCache = data; return data; });
     }
     return gamesPromise;
