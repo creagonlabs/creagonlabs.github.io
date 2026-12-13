@@ -246,7 +246,8 @@ def catalogue_items(games: list[dict], proof: dict) -> str:
             state = state_of(game, proof)
             if state == "offsite":
                 tail_state = '<span class="off">plays off site</span>'
-                src = game.get("play", {}).get("url") or game.get("url")
+                # only a real play page earns a play link; a repo page never does
+                src = game.get("play", {}).get("url") or ""
                 warn = (f'<a class="cat-source" href="{esc(src)}" target="_blank" rel="noopener">'
                         'Play at source</a>') if src else ""
             elif state == "pass":
@@ -434,10 +435,20 @@ def game_page(game: dict, proof: dict) -> str:
         note = ('<p class="small" style="margin:0 0 14px;color:var(--warning)">'
                 'This game did not pass the 1280×720 frame check, so it may not load in the box. '
                 f'<a href="{esc(play_url)}" rel="noopener">Play at source</a>.</p>')
-    else:
+    elif play_url:
         note = ('<p class="small" style="margin:0 0 14px">This game opens on the author\'s own site. '
                 f'<a href="{esc(play_url)}" rel="noopener">Play at source</a>.</p>')
-    player = ('''<div class="play-panel" id="player">
+    else:
+        note = ('<p class="small" style="margin:0 0 14px">No hosted build of this game was found. '
+                f'<a href="{esc(source)}" rel="noopener">The source is on GitHub</a>.</p>')
+    if not embed and not play_url:
+        player = ('<div class="play-panel" id="player"><div class="player" '
+                  'style="display:flex;align-items:center;justify-content:center;min-height:280px">'
+                  '<p class="small" style="margin:0;color:var(--muted)">No hosted build. '
+                  'The code is on the source page.</p></div>'
+                  f'<div class="panel-foot">{badge}<span class="small">Source only.</span></div></div>')
+    else:
+        player = ('''<div class="play-panel" id="player">
     <div class="player">
       <iframe src="%s" title="Play %s" loading="eager" scrolling="no"
         allow="autoplay; fullscreen; gamepad; accelerometer; gyroscope; clipboard-write"
@@ -516,7 +527,7 @@ def game_page(game: dict, proof: dict) -> str:
           <tr><td>Author</td><td>{esc(author)}</td></tr>
           <tr><td>Licence</td><td class="mono"><a href="../licences.html">{esc(licence)}</a></td></tr>
           <tr><td>Source</td><td class="mono"><a href="{esc(source)}" rel="noopener">{esc(game.get('repo') or source)}</a></td></tr>
-          <tr><td>Where it plays</td><td>{'In this page' if passed else ('May not load in the box. Use the source link.' if embed else 'On the author' + chr(39) + 's own site.')}</td></tr>
+          <tr><td>Where it plays</td><td>{'In this page' if passed else ('May not load in the box. Use the source link.' if embed else ('On the author' + chr(39) + 's own site.' if play_url else 'Nowhere: no hosted build was found. The code is on the source page.'))}</td></tr>
           {year_fact}
           <tr><td>How long</td><td>About 10 minutes</td></tr>
           <tr><td>Players</td><td>1 player</td></tr>

@@ -20,8 +20,12 @@ Usage: python3 tools/apply_recover.py [--dry-run]
 from __future__ import annotations
 
 import json
+import re
 from datetime import date
 from pathlib import Path
+
+# A repository page is documentation, never a game: it must never be a play address.
+REPO_PAGE = re.compile(r"^https?://(www\.)?(github|gitlab)\.com/[^/]+/[^/?#]+/?$", re.I)
 
 ROOT = Path(__file__).resolve().parent.parent
 GAMES = ROOT / "data/games.json"
@@ -47,6 +51,10 @@ def main() -> int:
             continue
         game = by_id.get(entry["id"])
         if not game:
+            missing += 1
+            continue
+        if REPO_PAGE.match(str(entry["play_url"])):
+            # refuse the one address that is never a game page
             missing += 1
             continue
         play = game.setdefault("play", {})
