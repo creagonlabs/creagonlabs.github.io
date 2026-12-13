@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Evolve — play open-source simulation game at source | Playloop</title>
-<meta name="description" content="Play Evolve on github.com in a new tab. An open-source simulation game by pmotschmann. MPL-2.0 licence, 1293 stars, source on GitHub.">
+<title>Evolve — play open-source simulation game in place | Playloop</title>
+<meta name="description" content="Play Evolve inside the page. An open-source simulation game by pmotschmann. MPL-2.0 licence, 1293 stars, source on GitHub.">
 <link rel="canonical" href="https://creagonlabs.github.io/games/pmotschmann--Evolve.html">
 <meta name="theme-color" content="#0B0B0C">
 <meta name="color-scheme" content="dark light">
 <meta property="og:site_name" content="Playloop">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Evolve — play open-source simulation game at source | Playloop">
-<meta property="og:description" content="Play Evolve on github.com in a new tab. An open-source simulation game by pmotschmann. MPL-2.0 licence, 1293 stars, source on GitHub.">
+<meta property="og:title" content="Evolve — play open-source simulation game in place | Playloop">
+<meta property="og:description" content="Play Evolve inside the page. An open-source simulation game by pmotschmann. MPL-2.0 licence, 1293 stars, source on GitHub.">
 <meta property="og:url" content="https://creagonlabs.github.io/games/pmotschmann--Evolve.html">
 <meta property="og:image" content="https://creagonlabs.github.io/assets/og-cover.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Evolve — play open-source simulation game at source | Playloop">
-<meta name="twitter:description" content="Play Evolve on github.com in a new tab. An open-source simulation game by pmotschmann. MPL-2.0 licence, 1293 stars, source on GitHub.">
+<meta name="twitter:title" content="Evolve — play open-source simulation game in place | Playloop">
+<meta name="twitter:description" content="Play Evolve inside the page. An open-source simulation game by pmotschmann. MPL-2.0 licence, 1293 stars, source on GitHub.">
 <meta name="twitter:image" content="https://creagonlabs.github.io/assets/og-cover.png">
 <link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="../assets/app-icon-1024.png">
@@ -44,11 +44,6 @@
  "operatingSystem": "Any",
  "isAccessibleForFree": true,
  "license": "https://spdx.org/licenses/MPL-2.0.html",
- "offers": {
-  "@type": "Offer",
-  "price": "0",
-  "priceCurrency": "GBP"
- },
  "codeRepository": "https://github.com/pmotschmann/Evolve"
 }
 </script>
@@ -131,11 +126,11 @@
   <div class="wrap">
     <span class="label">Simulation</span>
     <h1 class="display" style="font-size:clamp(38px,6vw,60px);margin-top:10px">Evolve</h1>
-    <p class="lead" style="max-width:60ch;margin-top:16px">Evolve is a simulation game from pmotschmann, built in HTML5 and JavaScript.</p>
+    <p class="lead" style="max-width:60ch;margin-top:16px">Evolve is a simulation from pmotschmann, built in HTML5 and JavaScript.</p>
     <div class="badges">
       <span class="badge" title="Licence">MPL-2.0</span>
       <span class="badge">HTML5</span>
-      <span class="badge off"><span class="dot" aria-hidden="true"></span>Plays off site</span>
+      <span class="badge warn"><span class="dot" aria-hidden="true"></span>May not load</span>
       <span class="badge" title="1293 GitHub stars">1.3k stars</span>
       <button class="save-line" type="button" data-save="pmotschmann--Evolve" aria-pressed="false">
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg><span>Save</span>
@@ -145,22 +140,22 @@
 </header>
 
 <div class="wrap">
+  <p class="small" style="margin:0 0 14px;color:var(--warning)">This game did not pass the 1280×720 frame check, so it may not load in the box. <a href="https://github.com/pmotschmann/Evolve" rel="noopener">Play at source</a>.</p>
   <div class="play-panel" id="player">
-    <div class="offsite-panel">
-      <span class="badge off"><span class="dot" aria-hidden="true"></span>Plays off site</span>
-      <h2 style="font-size:clamp(22px,3vw,28px);letter-spacing:-.03em;margin-top:12px">Play Evolve on github.com</h2>
-      <p class="small muted" style="max-width:52ch">This game does not allow our page to load it in a frame. The button opens the game on
-the author's own site in a new tab. Nothing is downloaded or copied here.</p>
-      <a class="btn btn-primary" href="https://github.com/pmotschmann/Evolve" target="_blank" rel="noopener">Play at source <svg class="arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M8 16 16 8M9 8h7v7"/></svg></a>
+    <div class="player">
+      <iframe src="https://github.com/pmotschmann/Evolve" title="Play Evolve" loading="eager" scrolling="no"
+        allow="autoplay; fullscreen; gamepad; accelerometer; gyroscope; clipboard-write"
+        referrerpolicy="no-referrer"
+        sandbox="allow-scripts allow-same-origin allow-popups allow-forms allow-modals allow-pointer-lock allow-orientation-lock"></iframe>
     </div>
     <div class="panel-foot">
-      <span class="badge off"><span class="dot" aria-hidden="true"></span>Plays off site</span>
-      <span class="small">Keyboard. 1 player. About 30 minutes.</span>
+      <span class="badge warn"><span class="dot" aria-hidden="true"></span>May not load</span>
+      <span class="small">Keyboard, Mouse. 1 player. About 10 minutes.</span>
       <span class="spacer"></span>
-      
+      <button class="btn btn-secondary btn-sm" type="button" id="fullscreen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg> Fullscreen</button>
     </div>
   </div>
-  <p class="small" style="margin-top:10px;color:var(--muted)">Play at source is hosted by github.com. The MPL-2.0 licence applies there.</p>
+  <p class="small" style="margin-top:10px;color:var(--muted)">github.com serves this game. If it does not start, <a href="pmotschmann--Evolve.html">reload this page</a> or <a href="https://github.com/pmotschmann/Evolve" rel="noopener">open the source</a>.</p>
   <div class="rate-bar" id="rating" data-game="pmotschmann--Evolve">
     <div class="rate-stars" role="group" aria-label="Rate this game from 1 to 5">
       <button type="button" data-rate="1" aria-pressed="false" aria-label="Rate 1 star"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button><button type="button" data-rate="2" aria-pressed="false" aria-label="Rate 2 stars"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button><button type="button" data-rate="3" aria-pressed="false" aria-label="Rate 3 stars"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button><button type="button" data-rate="4" aria-pressed="false" aria-label="Rate 4 stars"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button><button type="button" data-rate="5" aria-pressed="false" aria-label="Rate 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
@@ -174,141 +169,25 @@ the author's own site in a new tab. Nothing is downloaded or copied here.</p>
     <div>
       <h2 class="h3" style="margin:8px 0 4px">Facts</h2>
       <div style="overflow-x:auto"><table class="tbl">
-  <caption class="sr-only">Facts about Evolve</caption>
-  <thead><tr><th scope="col">Fact</th><th scope="col">Value</th></tr></thead>
-  <tbody>
-    <tr><td>Author</td><td><a href="https://github.com/pmotschmann" rel="noopener">pmotschmann</a></td></tr>
-    <tr><td>Licence</td><td class="mono"><a href="../licences.html">MPL-2.0</a></td></tr>
-    <tr><td>Source</td><td class="mono"><a href="https://github.com/pmotschmann/Evolve" rel="noopener">pmotschmann/Evolve <svg class="arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M8 16 16 8M9 8h7v7"/></svg></a></td></tr>
-    <tr><td>Where it plays</td><td>On the author's site (new tab)</td></tr>
-    <tr><td>Last updated</td><td>unknown</td></tr>
-    <tr><td>How long</td><td>Longer than 20 minutes</td></tr>
-    <tr><td>Players</td><td>1 player</td></tr>
-    <tr><td>Controls</td><td>Keyboard</td></tr>
-    <tr><td>Genre</td><td>Simulation</td></tr>
-    <tr><td>Platform</td><td>HTML5</td></tr>
-    <tr><td>Main language</td><td class="mono">JavaScript</td></tr>
-    <tr><td>Stars</td><td>1,293</td></tr>
-    <tr><td>First commit</td><td>unknown</td></tr>
-    <tr><td>Repository size</td><td>0 KB</td></tr>
-  </tbody>
-</table></div>
-
-      <div class="section-head" style="margin-top:40px">
-        <div><span class="label">More like this</span><h2 style="font-size:clamp(24px,3vw,32px)">Simulation</h2></div>
-        <a class="btn btn-ghost btn-sm" href="../genre/sim.html">See all <svg class="arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h13M12.5 6.5 18 12l-5.5 5.5"/></svg></a>
-      </div>
-      <div class="grid related"><article class="card">
-  <div class="shot" aria-hidden="true">
-    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">BA</text></svg>
-    <span class="badge">GPL-3.0</span>
-    <span class="badge off here"><span class="dot"></span>Plays off site</span>
-    <button class="star" type="button" data-save="Blur009--Blur-AutoClicker" aria-pressed="false" aria-label="Save Blur AutoClicker"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
-  </div>
-  <div class="body">
-    <h3><a href="../games/Blur009--Blur-AutoClicker.html">Blur AutoClicker</a></h3>
-    <p class="one-line">Blur AutoClicker is a simulation game from Blur009, built in HTML5 and JavaScript.</p>
-    <div class="by">
-      <span>Blur009</span>
-      <span aria-hidden="true">·</span>
-      <span>5 min</span>
-      <span aria-hidden="true">·</span>
-      <span>1 player</span>
+        <caption class="sr-only">Facts about Evolve</caption>
+        <thead><tr><th scope="col">Fact</th><th scope="col">Value</th></tr></thead>
+        <tbody>
+          <tr><td>Author</td><td>pmotschmann</td></tr>
+          <tr><td>Licence</td><td class="mono"><a href="../licences.html">MPL-2.0</a></td></tr>
+          <tr><td>Source</td><td class="mono"><a href="https://github.com/pmotschmann/Evolve" rel="noopener">pmotschmann/Evolve</a></td></tr>
+          <tr><td>Where it plays</td><td>May not load in the box. Use the source link.</td></tr>
+          <tr><td>How long</td><td>About 10 minutes</td></tr>
+          <tr><td>Players</td><td>1 player</td></tr>
+          <tr><td>Controls</td><td>Keyboard, Mouse</td></tr>
+          <tr><td>Genre</td><td>Simulation</td></tr>
+          <tr><td>Platform</td><td>HTML5</td></tr>
+          <tr><td>Stars</td><td>1,293</td></tr>
+        </tbody>
+      </table></div>
+      <p class="small" style="margin-top:24px"><a href="../all.html">Back to all games</a></p>
     </div>
-  </div>
-</article><article class="card">
-  <div class="shot" aria-hidden="true">
-    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">PC</text></svg>
-    <span class="badge">MIT</span>
-    <span class="badge off here"><span class="dot"></span>Plays off site</span>
-    <button class="star" type="button" data-save="particle-clicker--particle-clicker" aria-pressed="false" aria-label="Save Particle Clicker"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
-  </div>
-  <div class="body">
-    <h3><a href="../games/particle-clicker--particle-clicker.html">Particle Clicker</a></h3>
-    <p class="one-line">Particle Clicker is a simulation game from particle-clicker, built in HTML5 and JavaScript.</p>
-    <div class="by">
-      <span>particle-clicker</span>
-      <span aria-hidden="true">·</span>
-      <span>5 min</span>
-      <span aria-hidden="true">·</span>
-      <span>1 player</span>
-    </div>
-  </div>
-</article><article class="card">
-  <div class="shot" aria-hidden="true">
-    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">DZ</text></svg>
-    <span class="badge">ISC</span>
-    <span class="badge ok here"><span class="dot"></span>Play here</span>
-    <button class="star" type="button" data-save="d-zone-org--d-zone" aria-pressed="false" aria-label="Save D Zone"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
-  </div>
-  <div class="body">
-    <h3><a href="../games/d-zone-org--d-zone.html">D Zone</a></h3>
-    <p class="one-line">D Zone is a simulation game from d-zone-org, built in HTML5 and JavaScript.</p>
-    <div class="by">
-      <span>d-zone-org</span>
-      <span aria-hidden="true">·</span>
-      <span>30 min</span>
-      <span aria-hidden="true">·</span>
-      <span>1 player</span>
-    </div>
-  </div>
-</article><article class="card">
-  <div class="shot" aria-hidden="true">
-    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">IT</text></svg>
-    <span class="badge">Apache-2.0</span>
-    <span class="badge off here"><span class="dot"></span>Plays off site</span>
-    <button class="star" type="button" data-save="SandroMaglione--inkline-town" aria-pressed="false" aria-label="Save Inkline Town"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
-  </div>
-  <div class="body">
-    <h3><a href="../games/SandroMaglione--inkline-town.html">Inkline Town</a></h3>
-    <p class="one-line">Inkline Town is a simulation game from SandroMaglione, built in HTML5 and JavaScript.</p>
-    <div class="by">
-      <span>SandroMaglione</span>
-      <span aria-hidden="true">·</span>
-      <span>30 min</span>
-      <span aria-hidden="true">·</span>
-      <span>1 player</span>
-    </div>
-  </div>
-</article></div>
-
-      
-
-      <div class="prose" style="margin-top:40px">
-        <h2>About Evolve</h2>
-        <p>Evolve is a simulation game from pmotschmann, built in HTML5 and JavaScript. It has 1,293 stars and 0 forks, and the last commit was in unknown. The project started in unknown. Slow systems, small decisions and a plot that grows. The MPL-2.0 licence is explained further down the page.</p>
-        <p>It is made by <a href="https://github.com/pmotschmann" rel="noopener">pmotschmann</a> and released under the
-        <strong>MPL-2.0</strong> licence. Use, change and share it, including in a closed project. The repository is the
-        source of truth for how to run it and what it needs.</p>
-        <h2>Honest notes</h2>
-        <p>We have not tested every build on every device. Stars and dates come from the GitHub API on
-        12 December 2026. If something here is wrong, the repository is the best place to check.</p>
-        <p><strong>Credit:</strong> Evolve is the work of pmotschmann and its contributors. This page is a
-        directory entry, not a copy.</p>
-      </div>
-    </div>
-
-    <aside style="display:grid;gap:12px;align-content:start">
-      <div class="panel">
-  <span class="label">Licence</span>
-  <h3 style="margin-top:8px">In plain English</h3>
-  <p><strong style="color:var(--text);font-weight:600">You can:</strong> Use, change and share it, including in a closed project.</p>
-  <p><strong style="color:var(--text);font-weight:600">You must:</strong> Files you change that are covered by the licence must stay open.</p>
-  <p><a href="../licences.html">All licences explained <svg class="arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h13M12.5 6.5 18 12l-5.5 5.5"/></svg></a></p>
-</div>
-      <div class="panel">
-        <span class="label">Topics</span>
-        <div class="tag-row" style="margin-top:10px"><span class="small muted">No topics listed.</span></div>
-      </div>
-      <div class="panel">
-        <span class="label">Source</span>
-        <p style="margin-top:8px" class="mono small">pmotschmann/Evolve</p>
-        <a class="btn btn-secondary btn-sm" href="https://github.com/pmotschmann/Evolve" rel="noopener">Open on GitHub <svg class="arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M8 16 16 8M9 8h7v7"/></svg></a>
-      </div>
-    </aside>
   </div>
 </div>
-
 </main>
 <footer class="site-footer">
   <div class="wrap">

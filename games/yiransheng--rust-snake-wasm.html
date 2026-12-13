@@ -44,11 +44,6 @@
  "operatingSystem": "Any",
  "isAccessibleForFree": true,
  "license": "https://spdx.org/licenses/MIT.html",
- "offers": {
-  "@type": "Offer",
-  "price": "0",
-  "priceCurrency": "GBP"
- },
  "codeRepository": "https://github.com/yiransheng/rust-snake-wasm"
 }
 </script>
@@ -131,11 +126,11 @@
   <div class="wrap">
     <span class="label">Arcade</span>
     <h1 class="display" style="font-size:clamp(38px,6vw,60px);margin-top:10px">WASM Snake</h1>
-    <p class="lead" style="max-width:60ch;margin-top:16px">WASM Snake is a arcade game from yiransheng, built in WebAssembly.</p>
+    <p class="lead" style="max-width:60ch;margin-top:16px">WASM Snake is a arcade from yiransheng, built in WebAssembly.</p>
     <div class="badges">
       <span class="badge" title="Licence">MIT</span>
-      <span class="badge">WebAssembly</span>
-      <span class="badge ok"><span class="dot" aria-hidden="true"></span>Play here</span>
+      <span class="badge">HTML5</span>
+      <span class="badge warn"><span class="dot" aria-hidden="true"></span>May not load</span>
       <span class="badge" title="59 GitHub stars">59 stars</span>
       <button class="save-line" type="button" data-save="yiransheng--rust-snake-wasm" aria-pressed="false">
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg><span>Save</span>
@@ -145,6 +140,7 @@
 </header>
 
 <div class="wrap">
+  <p class="small" style="margin:0 0 14px;color:var(--warning)">This game did not pass the 1280×720 frame check, so it may not load in the box. <a href="https://yiransheng.github.io/rust-snake-wasm/" rel="noopener">Play at source</a>.</p>
   <div class="play-panel" id="player">
     <div class="player">
       <iframe src="https://yiransheng.github.io/rust-snake-wasm/" title="Play WASM Snake" loading="eager" scrolling="no"
@@ -153,13 +149,13 @@
         sandbox="allow-scripts allow-same-origin allow-popups allow-forms allow-modals allow-pointer-lock allow-orientation-lock"></iframe>
     </div>
     <div class="panel-foot">
-      <span class="badge ok"><span class="dot" aria-hidden="true"></span>Play here</span>
-      <span class="small">Keyboard. 1 player. About 5 minutes.</span>
+      <span class="badge warn"><span class="dot" aria-hidden="true"></span>May not load</span>
+      <span class="small">Keyboard, Mouse. 1 player. About 10 minutes.</span>
       <span class="spacer"></span>
       <button class="btn btn-secondary btn-sm" type="button" id="fullscreen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg> Fullscreen</button>
     </div>
   </div>
-  <p class="small" style="margin-top:10px;color:var(--muted)">yiransheng.github.io serves this game. If it does not start, <a href="yiransheng--rust-snake-wasm.html">reload this page</a>.</p>
+  <p class="small" style="margin-top:10px;color:var(--muted)">yiransheng.github.io serves this game. If it does not start, <a href="yiransheng--rust-snake-wasm.html">reload this page</a> or <a href="https://github.com/yiransheng/rust-snake-wasm" rel="noopener">open the source</a>.</p>
   <div class="rate-bar" id="rating" data-game="yiransheng--rust-snake-wasm">
     <div class="rate-stars" role="group" aria-label="Rate this game from 1 to 5">
       <button type="button" data-rate="1" aria-pressed="false" aria-label="Rate 1 star"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button><button type="button" data-rate="2" aria-pressed="false" aria-label="Rate 2 stars"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button><button type="button" data-rate="3" aria-pressed="false" aria-label="Rate 3 stars"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button><button type="button" data-rate="4" aria-pressed="false" aria-label="Rate 4 stars"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button><button type="button" data-rate="5" aria-pressed="false" aria-label="Rate 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
@@ -173,147 +169,25 @@
     <div>
       <h2 class="h3" style="margin:8px 0 4px">Facts</h2>
       <div style="overflow-x:auto"><table class="tbl">
-  <caption class="sr-only">Facts about WASM Snake</caption>
-  <thead><tr><th scope="col">Fact</th><th scope="col">Value</th></tr></thead>
-  <tbody>
-    <tr><td>Author</td><td><a href="https://github.com/yiransheng" rel="noopener">yiransheng</a></td></tr>
-    <tr><td>Licence</td><td class="mono"><a href="../licences.html">MIT</a></td></tr>
-    <tr><td>Source</td><td class="mono"><a href="https://github.com/yiransheng/rust-snake-wasm" rel="noopener">yiransheng/rust-snake-wasm <svg class="arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M8 16 16 8M9 8h7v7"/></svg></a></td></tr>
-    <tr><td>Where it plays</td><td>In this page</td></tr>
-    <tr><td>Last updated</td><td>unknown</td></tr>
-    <tr><td>How long</td><td>5 to 20 minutes</td></tr>
-    <tr><td>Players</td><td>1 player</td></tr>
-    <tr><td>Controls</td><td>Keyboard</td></tr>
-    <tr><td>Genre</td><td>Arcade</td></tr>
-    <tr><td>Platform</td><td>WebAssembly</td></tr>
-    <tr><td>Main language</td><td class="mono">Rust</td></tr>
-    <tr><td>Stars</td><td>59</td></tr>
-    <tr><td>First commit</td><td>unknown</td></tr>
-    <tr><td>Repository size</td><td>0 KB</td></tr>
-  </tbody>
-</table></div>
-
-      <div class="section-head" style="margin-top:40px">
-        <div><span class="label">More like this</span><h2 style="font-size:clamp(24px,3vw,32px)">Arcade</h2></div>
-        <a class="btn btn-ghost btn-sm" href="../genre/arcade.html">See all <svg class="arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h13M12.5 6.5 18 12l-5.5 5.5"/></svg></a>
-      </div>
-      <div class="grid related"><article class="card">
-  <div class="shot" aria-hidden="true">
-    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">YD</text></svg>
-    <span class="badge">GPL-3.0</span>
-    <span class="badge off here"><span class="dot"></span>Plays off site</span>
-    <button class="star" type="button" data-save="you-dont-need--You-Dont-Need-JavaScript" aria-pressed="false" aria-label="Save You Dont Need"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
-  </div>
-  <div class="body">
-    <h3><a href="../games/you-dont-need--You-Dont-Need-JavaScript.html">You Dont Need</a></h3>
-    <p class="one-line">You Dont Need is a arcade game from you-dont-need, built in HTML5 and JavaScript.</p>
-    <div class="by">
-      <span>you-dont-need</span>
-      <span aria-hidden="true">·</span>
-      <span>5 min</span>
-      <span aria-hidden="true">·</span>
-      <span>1 player</span>
+        <caption class="sr-only">Facts about WASM Snake</caption>
+        <thead><tr><th scope="col">Fact</th><th scope="col">Value</th></tr></thead>
+        <tbody>
+          <tr><td>Author</td><td>yiransheng</td></tr>
+          <tr><td>Licence</td><td class="mono"><a href="../licences.html">MIT</a></td></tr>
+          <tr><td>Source</td><td class="mono"><a href="https://github.com/yiransheng/rust-snake-wasm" rel="noopener">yiransheng/rust-snake-wasm</a></td></tr>
+          <tr><td>Where it plays</td><td>May not load in the box. Use the source link.</td></tr>
+          <tr><td>How long</td><td>About 10 minutes</td></tr>
+          <tr><td>Players</td><td>1 player</td></tr>
+          <tr><td>Controls</td><td>Keyboard, Mouse</td></tr>
+          <tr><td>Genre</td><td>Arcade</td></tr>
+          <tr><td>Platform</td><td>HTML5</td></tr>
+          <tr><td>Stars</td><td>59</td></tr>
+        </tbody>
+      </table></div>
+      <p class="small" style="margin-top:24px"><a href="../all.html">Back to all games</a></p>
     </div>
-  </div>
-</article><article class="card">
-  <div class="shot" aria-hidden="true">
-    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">W</text></svg>
-    <span class="badge">MIT</span>
-    <span class="badge off here"><span class="dot"></span>Plays off site</span>
-    <button class="star" type="button" data-save="olistic--warriorjs" aria-pressed="false" aria-label="Save Warriorjs"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
-  </div>
-  <div class="body">
-    <h3><a href="../games/olistic--warriorjs.html">Warriorjs</a></h3>
-    <p class="one-line">Warriorjs is a arcade game from olistic, built in HTML5 and JavaScript.</p>
-    <div class="by">
-      <span>olistic</span>
-      <span aria-hidden="true">·</span>
-      <span>5 min</span>
-      <span aria-hidden="true">·</span>
-      <span>1 player</span>
-    </div>
-  </div>
-</article><article class="card">
-  <div class="shot" aria-hidden="true">
-    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">SI</text></svg>
-    <span class="badge">GPL-3.0</span>
-    <span class="badge off here"><span class="dot"></span>Plays off site</span>
-    <button class="star" type="button" data-save="tobspr-games--shapez.io" aria-pressed="false" aria-label="Save Shapez Io"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
-  </div>
-  <div class="body">
-    <h3><a href="../games/tobspr-games--shapez.io.html">Shapez Io</a></h3>
-    <p class="one-line">Shapez Io is a arcade game from tobspr-games, built in HTML5 and JavaScript.</p>
-    <div class="by">
-      <span>tobspr-games</span>
-      <span aria-hidden="true">·</span>
-      <span>5 min</span>
-      <span aria-hidden="true">·</span>
-      <span>1 player</span>
-    </div>
-  </div>
-</article><article class="card">
-  <div class="shot" aria-hidden="true">
-    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">G</text></svg>
-    <span class="badge">Apache-2.0</span>
-    <span class="badge off here"><span class="dot"></span>Plays off site</span>
-    <button class="star" type="button" data-save="CharlesPikachu--Games" aria-pressed="false" aria-label="Save Games"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
-  </div>
-  <div class="body">
-    <h3><a href="../games/CharlesPikachu--Games.html">Games</a></h3>
-    <p class="one-line">Games is a arcade game from CharlesPikachu, built in pygame (Python).</p>
-    <div class="by">
-      <span>CharlesPikachu</span>
-      <span aria-hidden="true">·</span>
-      <span>5 min</span>
-      <span aria-hidden="true">·</span>
-      <span>1 player</span>
-    </div>
-  </div>
-</article></div>
-
-      <h2 class="h3" style="margin:40px 0 8px">Embed this game</h2>
-      <p class="small muted" style="margin-bottom:12px">yiransheng.github.io allows framing, so the game can sit inside another page.</p>
-      <div class="code">
-        <div class="bar"><span>embed.html</span><button type="button" data-copy>Copy</button></div>
-        <pre>&lt;iframe src=&quot;https://yiransheng.github.io/rust-snake-wasm/&quot; width=&quot;960&quot; height=&quot;540&quot; loading=&quot;lazy&quot; allowfullscreen title=&quot;WASM Snake&quot;&gt;&lt;/iframe&gt;</pre>
-      </div>
-      <p class="small muted" style="margin-top:10px">Keep the author's credit. The MIT licence still applies.</p>
-
-      <div class="prose" style="margin-top:40px">
-        <h2>About WASM Snake</h2>
-        <p>WASM Snake is a arcade game from yiransheng, built in WebAssembly. It has 59 stars and 0 forks, and the last commit was in unknown. The project started in unknown. One more go is the whole point. The MIT licence is explained further down the page.</p>
-        <p>It is made by <a href="https://github.com/yiransheng" rel="noopener">yiransheng</a> and released under the
-        <strong>MIT</strong> licence. Use, change and share it, even in paid work. The repository is the
-        source of truth for how to run it and what it needs.</p>
-        <h2>Honest notes</h2>
-        <p>We have not tested every build on every device. Stars and dates come from the GitHub API on
-        12 December 2026. If something here is wrong, the repository is the best place to check.</p>
-        <p><strong>Credit:</strong> WASM Snake is the work of yiransheng and its contributors. This page is a
-        directory entry, not a copy.</p>
-      </div>
-    </div>
-
-    <aside style="display:grid;gap:12px;align-content:start">
-      <div class="panel">
-  <span class="label">Licence</span>
-  <h3 style="margin-top:8px">In plain English</h3>
-  <p><strong style="color:var(--text);font-weight:600">You can:</strong> Use, change and share it, even in paid work.</p>
-  <p><strong style="color:var(--text);font-weight:600">You must:</strong> Keep the copyright notice and licence text with the code.</p>
-  <p><a href="../licences.html">All licences explained <svg class="arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h13M12.5 6.5 18 12l-5.5 5.5"/></svg></a></p>
-</div>
-      <div class="panel">
-        <span class="label">Topics</span>
-        <div class="tag-row" style="margin-top:10px"><span class="small muted">No topics listed.</span></div>
-      </div>
-      <div class="panel">
-        <span class="label">Source</span>
-        <p style="margin-top:8px" class="mono small">yiransheng/rust-snake-wasm</p>
-        <a class="btn btn-secondary btn-sm" href="https://github.com/yiransheng/rust-snake-wasm" rel="noopener">Open on GitHub <svg class="arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M8 16 16 8M9 8h7v7"/></svg></a>
-      </div>
-    </aside>
   </div>
 </div>
-
 </main>
 <footer class="site-footer">
   <div class="wrap">

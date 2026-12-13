@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tauri Chess — play open-source strategy game at source | Playloop</title>
-<meta name="description" content="Play Tauri Chess on raw.githack.com in a new tab. An open-source strategy game by jamessizeland. Apache-2.0 licence, 117 stars, source on GitHub.">
+<title>Tauri Chess — play open-source strategy game in place | Playloop</title>
+<meta name="description" content="Play Tauri Chess inside the page. An open-source strategy game by jamessizeland. Apache-2.0 licence, 117 stars, source on GitHub.">
 <link rel="canonical" href="https://creagonlabs.github.io/games/jamessizeland--tauri-chess.html">
 <meta name="theme-color" content="#0B0B0C">
 <meta name="color-scheme" content="dark light">
 <meta property="og:site_name" content="Playloop">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Tauri Chess — play open-source strategy game at source | Playloop">
-<meta property="og:description" content="Play Tauri Chess on raw.githack.com in a new tab. An open-source strategy game by jamessizeland. Apache-2.0 licence, 117 stars, source on GitHub.">
+<meta property="og:title" content="Tauri Chess — play open-source strategy game in place | Playloop">
+<meta property="og:description" content="Play Tauri Chess inside the page. An open-source strategy game by jamessizeland. Apache-2.0 licence, 117 stars, source on GitHub.">
 <meta property="og:url" content="https://creagonlabs.github.io/games/jamessizeland--tauri-chess.html">
 <meta property="og:image" content="https://creagonlabs.github.io/assets/og-cover.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Tauri Chess — play open-source strategy game at source | Playloop">
-<meta name="twitter:description" content="Play Tauri Chess on raw.githack.com in a new tab. An open-source strategy game by jamessizeland. Apache-2.0 licence, 117 stars, source on GitHub.">
+<meta name="twitter:title" content="Tauri Chess — play open-source strategy game in place | Playloop">
+<meta name="twitter:description" content="Play Tauri Chess inside the page. An open-source strategy game by jamessizeland. Apache-2.0 licence, 117 stars, source on GitHub.">
 <meta name="twitter:image" content="https://creagonlabs.github.io/assets/og-cover.png">
 <link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="../assets/app-icon-1024.png">
@@ -44,11 +44,6 @@
  "operatingSystem": "Any",
  "isAccessibleForFree": true,
  "license": "https://spdx.org/licenses/Apache-2.0.html",
- "offers": {
-  "@type": "Offer",
-  "price": "0",
-  "priceCurrency": "GBP"
- },
  "codeRepository": "https://github.com/jamessizeland/tauri-chess"
 }
 </script>
@@ -131,11 +126,11 @@
   <div class="wrap">
     <span class="label">Strategy</span>
     <h1 class="display" style="font-size:clamp(38px,6vw,60px);margin-top:10px">Tauri Chess</h1>
-    <p class="lead" style="max-width:60ch;margin-top:16px">Tauri Chess is a strategy game from jamessizeland, built in HTML5 and JavaScript.</p>
+    <p class="lead" style="max-width:60ch;margin-top:16px">Tauri Chess is a strategy from jamessizeland, built in HTML5 and JavaScript.</p>
     <div class="badges">
       <span class="badge" title="Licence">Apache-2.0</span>
       <span class="badge">HTML5</span>
-      <span class="badge off"><span class="dot" aria-hidden="true"></span>Plays off site</span>
+      <span class="badge warn"><span class="dot" aria-hidden="true"></span>May not load</span>
       <span class="badge" title="117 GitHub stars">117 stars</span>
       <button class="save-line" type="button" data-save="jamessizeland--tauri-chess" aria-pressed="false">
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg><span>Save</span>
@@ -145,22 +140,22 @@
 </header>
 
 <div class="wrap">
+  <p class="small" style="margin:0 0 14px;color:var(--warning)">This game did not pass the 1280×720 frame check, so it may not load in the box. <a href="https://raw.githack.com/jamessizeland/tauri-chess/main/index.html" rel="noopener">Play at source</a>.</p>
   <div class="play-panel" id="player">
-    <div class="offsite-panel">
-      <span class="badge off"><span class="dot" aria-hidden="true"></span>Plays off site</span>
-      <h2 style="font-size:clamp(22px,3vw,28px);letter-spacing:-.03em;margin-top:12px">Play Tauri Chess on raw.githack.com</h2>
-      <p class="small muted" style="max-width:52ch">This game does not allow our page to load it in a frame. The button opens the game on
-the author's own site in a new tab. Nothing is downloaded or copied here.</p>
-      <a class="btn btn-primary" href="https://raw.githack.com/jamessizeland/tauri-chess/main/index.html" target="_blank" rel="noopener">Play at source <svg class="arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M8 16 16 8M9 8h7v7"/></svg></a>
+    <div class="player">
+      <iframe src="https://raw.githack.com/jamessizeland/tauri-chess/main/index.html" title="Play Tauri Chess" loading="eager" scrolling="no"
+        allow="autoplay; fullscreen; gamepad; accelerometer; gyroscope; clipboard-write"
+        referrerpolicy="no-referrer"
+        sandbox="allow-scripts allow-same-origin allow-popups allow-forms allow-modals allow-pointer-lock allow-orientation-lock"></iframe>
     </div>
     <div class="panel-foot">
-      <span class="badge off"><span class="dot" aria-hidden="true"></span>Plays off site</span>
-      <span class="small">Keyboard, Mouse. 1 player. About 20 minutes.</span>
+      <span class="badge warn"><span class="dot" aria-hidden="true"></span>May not load</span>
+      <span class="small">Keyboard, Mouse. 1 player. About 10 minutes.</span>
       <span class="spacer"></span>
-      
+      <button class="btn btn-secondary btn-sm" type="button" id="fullscreen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg> Fullscreen</button>
     </div>
   </div>
-  <p class="small" style="margin-top:10px;color:var(--muted)">Play at source is hosted by raw.githack.com. The Apache-2.0 licence applies there.</p>
+  <p class="small" style="margin-top:10px;color:var(--muted)">raw.githack.com serves this game. If it does not start, <a href="jamessizeland--tauri-chess.html">reload this page</a> or <a href="https://github.com/jamessizeland/tauri-chess" rel="noopener">open the source</a>.</p>
   <div class="rate-bar" id="rating" data-game="jamessizeland--tauri-chess">
     <div class="rate-stars" role="group" aria-label="Rate this game from 1 to 5">
       <button type="button" data-rate="1" aria-pressed="false" aria-label="Rate 1 star"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button><button type="button" data-rate="2" aria-pressed="false" aria-label="Rate 2 stars"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button><button type="button" data-rate="3" aria-pressed="false" aria-label="Rate 3 stars"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button><button type="button" data-rate="4" aria-pressed="false" aria-label="Rate 4 stars"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button><button type="button" data-rate="5" aria-pressed="false" aria-label="Rate 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
@@ -174,141 +169,25 @@ the author's own site in a new tab. Nothing is downloaded or copied here.</p>
     <div>
       <h2 class="h3" style="margin:8px 0 4px">Facts</h2>
       <div style="overflow-x:auto"><table class="tbl">
-  <caption class="sr-only">Facts about Tauri Chess</caption>
-  <thead><tr><th scope="col">Fact</th><th scope="col">Value</th></tr></thead>
-  <tbody>
-    <tr><td>Author</td><td><a href="https://github.com/jamessizeland" rel="noopener">jamessizeland</a></td></tr>
-    <tr><td>Licence</td><td class="mono"><a href="../licences.html">Apache-2.0</a></td></tr>
-    <tr><td>Source</td><td class="mono"><a href="https://github.com/jamessizeland/tauri-chess" rel="noopener">jamessizeland/tauri-chess <svg class="arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M8 16 16 8M9 8h7v7"/></svg></a></td></tr>
-    <tr><td>Where it plays</td><td>On the author's site (new tab)</td></tr>
-    <tr><td>Last updated</td><td>unknown</td></tr>
-    <tr><td>How long</td><td>5 to 20 minutes</td></tr>
-    <tr><td>Players</td><td>1 player</td></tr>
-    <tr><td>Controls</td><td>Keyboard, Mouse</td></tr>
-    <tr><td>Genre</td><td>Strategy</td></tr>
-    <tr><td>Platform</td><td>HTML5</td></tr>
-    <tr><td>Main language</td><td class="mono">TypeScript</td></tr>
-    <tr><td>Stars</td><td>117</td></tr>
-    <tr><td>First commit</td><td>unknown</td></tr>
-    <tr><td>Repository size</td><td>0 KB</td></tr>
-  </tbody>
-</table></div>
-
-      <div class="section-head" style="margin-top:40px">
-        <div><span class="label">More like this</span><h2 style="font-size:clamp(24px,3vw,32px)">Strategy</h2></div>
-        <a class="btn btn-ghost btn-sm" href="../genre/strategy.html">See all <svg class="arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h13M12.5 6.5 18 12l-5.5 5.5"/></svg></a>
-      </div>
-      <div class="grid related"><article class="card">
-  <div class="shot" aria-hidden="true">
-    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">SS</text></svg>
-    <span class="badge">MIT</span>
-    <span class="badge off here"><span class="dot"></span>Plays off site</span>
-    <button class="star" type="button" data-save="pshenok--server-survival" aria-pressed="false" aria-label="Save Server Survival"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
-  </div>
-  <div class="body">
-    <h3><a href="../games/pshenok--server-survival.html">Server Survival</a></h3>
-    <p class="one-line">Server Survival is a strategy game from pshenok, built in HTML5 and JavaScript.</p>
-    <div class="by">
-      <span>pshenok</span>
-      <span aria-hidden="true">·</span>
-      <span>20 min</span>
-      <span aria-hidden="true">·</span>
-      <span>1 player</span>
+        <caption class="sr-only">Facts about Tauri Chess</caption>
+        <thead><tr><th scope="col">Fact</th><th scope="col">Value</th></tr></thead>
+        <tbody>
+          <tr><td>Author</td><td>jamessizeland</td></tr>
+          <tr><td>Licence</td><td class="mono"><a href="../licences.html">Apache-2.0</a></td></tr>
+          <tr><td>Source</td><td class="mono"><a href="https://github.com/jamessizeland/tauri-chess" rel="noopener">jamessizeland/tauri-chess</a></td></tr>
+          <tr><td>Where it plays</td><td>May not load in the box. Use the source link.</td></tr>
+          <tr><td>How long</td><td>About 10 minutes</td></tr>
+          <tr><td>Players</td><td>1 player</td></tr>
+          <tr><td>Controls</td><td>Keyboard, Mouse</td></tr>
+          <tr><td>Genre</td><td>Strategy</td></tr>
+          <tr><td>Platform</td><td>HTML5</td></tr>
+          <tr><td>Stars</td><td>117</td></tr>
+        </tbody>
+      </table></div>
+      <p class="small" style="margin-top:24px"><a href="../all.html">Back to all games</a></p>
     </div>
-  </div>
-</article><article class="card">
-  <div class="shot" aria-hidden="true">
-    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">O</text></svg>
-    <span class="badge">AGPL-3.0</span>
-    <span class="badge off here"><span class="dot"></span>Plays off site</span>
-    <button class="star" type="button" data-save="openfrontio--OpenFrontIO" aria-pressed="false" aria-label="Save OpenFrontIO"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
-  </div>
-  <div class="body">
-    <h3><a href="../games/openfrontio--OpenFrontIO.html">OpenFrontIO</a></h3>
-    <p class="one-line">OpenFrontIO is a strategy game from openfrontio, built in HTML5 and JavaScript.</p>
-    <div class="by">
-      <span>openfrontio</span>
-      <span aria-hidden="true">·</span>
-      <span>20 min</span>
-      <span aria-hidden="true">·</span>
-      <span>1 player</span>
-    </div>
-  </div>
-</article><article class="card">
-  <div class="shot" aria-hidden="true">
-    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">M</text></svg>
-    <span class="badge">GPL-3.0</span>
-    <span class="badge off here"><span class="dot"></span>Plays off site</span>
-    <button class="star" type="button" data-save="lichess-org--mobile" aria-pressed="false" aria-label="Save Mobile"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
-  </div>
-  <div class="body">
-    <h3><a href="../games/lichess-org--mobile.html">Mobile</a></h3>
-    <p class="one-line">Mobile is a strategy game from lichess-org, built in other languages.</p>
-    <div class="by">
-      <span>lichess-org</span>
-      <span aria-hidden="true">·</span>
-      <span>20 min</span>
-      <span aria-hidden="true">·</span>
-      <span>1 player</span>
-    </div>
-  </div>
-</article><article class="card">
-  <div class="shot" aria-hidden="true">
-    <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="640" height="360" fill="var(--surface-2)"/><g class="cover-dots"><circle cx="58" cy="46" r="2"/><circle cx="134" cy="46" r="2"/><circle cx="210" cy="46" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="362" cy="46" r="2"/><circle cx="438" cy="46" r="2"/><circle cx="514" cy="46" r="2"/><circle cx="590" cy="46" r="2"/><circle cx="58" cy="122" r="2"/><circle cx="134" cy="122" r="2"/><circle cx="210" cy="122" r="2"/><circle cx="286" cy="122" r="2"/><circle cx="362" cy="122" r="2"/><circle cx="438" cy="122" r="2"/><circle cx="514" cy="122" r="2"/><circle cx="590" cy="122" r="2"/><circle cx="58" cy="198" r="2"/><circle cx="134" cy="198" r="2"/><circle cx="210" cy="198" r="2"/><circle cx="286" cy="198" r="2"/><circle cx="362" cy="198" r="2"/><circle cx="438" cy="198" r="2"/><circle cx="514" cy="198" r="2"/><circle cx="590" cy="198" r="2"/><circle cx="58" cy="274" r="2"/><circle cx="134" cy="274" r="2"/><circle cx="210" cy="274" r="2"/><circle cx="286" cy="274" r="2"/><circle cx="362" cy="274" r="2"/><circle cx="438" cy="274" r="2"/><circle cx="514" cy="274" r="2"/><circle cx="590" cy="274" r="2"/><circle cx="58" cy="350" r="2"/><circle cx="134" cy="350" r="2"/><circle cx="210" cy="350" r="2"/><circle cx="286" cy="350" r="2"/><circle cx="362" cy="350" r="2"/><circle cx="438" cy="350" r="2"/><circle cx="514" cy="350" r="2"/><circle cx="590" cy="350" r="2"/></g><text class="cover-mark" x="34" y="300" font-family="Inter, sans-serif" font-weight="600" font-size="196" letter-spacing="-12">YR</text></svg>
-    <span class="badge">GPL-3.0</span>
-    <span class="badge ok here"><span class="dot"></span>Play here</span>
-    <button class="star" type="button" data-save="plbrault--youre-the-os" aria-pressed="false" aria-label="Save You&#x27;re the OS!"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
-  </div>
-  <div class="body">
-    <h3><a href="../games/plbrault--youre-the-os.html">You&#x27;re the OS!</a></h3>
-    <p class="one-line">You&#x27;re the OS! is a strategy game from plbrault, built in pygame (Python).</p>
-    <div class="by">
-      <span>plbrault</span>
-      <span aria-hidden="true">·</span>
-      <span>20 min</span>
-      <span aria-hidden="true">·</span>
-      <span>1 player</span>
-    </div>
-  </div>
-</article></div>
-
-      
-
-      <div class="prose" style="margin-top:40px">
-        <h2>About Tauri Chess</h2>
-        <p>Tauri Chess is a strategy game from jamessizeland, built in HTML5 and JavaScript. It has 117 stars and 0 forks, and the last commit was in unknown. The project started in unknown. Plan, place, and watch it hold or fall apart. The Apache-2.0 licence is explained further down the page.</p>
-        <p>It is made by <a href="https://github.com/jamessizeland" rel="noopener">jamessizeland</a> and released under the
-        <strong>Apache-2.0</strong> licence. Use, change and share it, including commercially. The repository is the
-        source of truth for how to run it and what it needs.</p>
-        <h2>Honest notes</h2>
-        <p>We have not tested every build on every device. Stars and dates come from the GitHub API on
-        12 December 2026. If something here is wrong, the repository is the best place to check.</p>
-        <p><strong>Credit:</strong> Tauri Chess is the work of jamessizeland and its contributors. This page is a
-        directory entry, not a copy.</p>
-      </div>
-    </div>
-
-    <aside style="display:grid;gap:12px;align-content:start">
-      <div class="panel">
-  <span class="label">Licence</span>
-  <h3 style="margin-top:8px">In plain English</h3>
-  <p><strong style="color:var(--text);font-weight:600">You can:</strong> Use, change and share it, including commercially.</p>
-  <p><strong style="color:var(--text);font-weight:600">You must:</strong> Keep the notice, state what you changed, and do not use the author&#x27;s trademarks.</p>
-  <p><a href="../licences.html">All licences explained <svg class="arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h13M12.5 6.5 18 12l-5.5 5.5"/></svg></a></p>
-</div>
-      <div class="panel">
-        <span class="label">Topics</span>
-        <div class="tag-row" style="margin-top:10px"><span class="small muted">No topics listed.</span></div>
-      </div>
-      <div class="panel">
-        <span class="label">Source</span>
-        <p style="margin-top:8px" class="mono small">jamessizeland/tauri-chess</p>
-        <a class="btn btn-secondary btn-sm" href="https://github.com/jamessizeland/tauri-chess" rel="noopener">Open on GitHub <svg class="arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M8 16 16 8M9 8h7v7"/></svg></a>
-      </div>
-    </aside>
   </div>
 </div>
-
 </main>
 <footer class="site-footer">
   <div class="wrap">
