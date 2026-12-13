@@ -28,7 +28,9 @@ const { PNG } = require('pngjs');
 
 const ROOT = path.resolve(__dirname, '..');
 const GAMES_FILE = path.join(ROOT, 'data/games.json');
-const QUEUE_FILE = path.join(ROOT, 'data/recover-queue.json');
+const QUEUE_FILE = process.env.RECOVER_QUEUE
+  ? path.resolve(process.env.RECOVER_QUEUE)
+  : path.join(ROOT, 'data/recover-queue.json');
 const RESULTS_FILE = path.join(ROOT, 'data/recover-results.json');
 const SHOT_DIR = path.join(ROOT, '.quality/recover');
 const VIEW = { width: 1280, height: 720 };
@@ -300,7 +302,25 @@ async function playTest(page, url, gameId) {
         const sig2 = await page.evaluate(surfaceSig);
         out.canvasArea = Math.max(out.canvasArea, sig2.canvasArea);
         out.text = sig2.text;
+        // the start control must be gone and the frame must have moved: a page
+        // that keeps its Play or Start button is a start screen, not play
+        const stillThere = await page.evaluate(() => [...document.querySelectorAll('button,a,[role="button"],input[type="button"]')]
+          .some((e) => {
+            const r = e.getBoundingClientRect();
+            const t = String(e.innerText || e.value || e.getAttribute('aria-label') || '').trim();
+            return r.width > 0 && r.height > 0 && /^(play|start|start game|begin|continue|tap to start|\u25b6)$/i.test(t);
+          }));
+        if (stillThere && out.input < 0.02) {
+          out.reason = 'a Play or Start button is still on screen: the game did not start';
+          return out;
+        }
       }
+    }
+    // a loading bar is motion, not play
+    if (out.text < 900 && /(^|\W)(loading|please wait|initiali[sz]ing|preparing)(\W|$)/i.test(String(out.sample || '')) &&
+        out.coverage < 0.15 && out.input < 0.05) {
+      out.reason = 'the page is still loading, not playing';
+      return out;
     }
     let after = null;
     try { after = await page.evaluate(surfaceProbe); } catch (e) { /* frame may not answer */ }
@@ -374,6 +394,11 @@ function saveResults(queue) {
   if (ONLY) pending = pending.filter((e) => e.id === ONLY);
   const IDS = String(arg('ids', '')).split(',').map((s) => s.trim()).filter(Boolean);
   if (IDS.length) pending = queue.entries.filter((e) => IDS.includes(e.id));
+  const SHARD = String(arg('shard', ''));
+  if (SHARD) {
+    const [i, n] = SHARD.split('/').map(Number);
+    pending = pending.filter((e, k) => k % n === i);
+  }
   pending = pending.slice(0, LIMIT);
   log('browser: ' + CHROME);
   log(pending.length + ' records to test of ' + queue.entries.filter((e) => !e.done).length + ' left in the queue');

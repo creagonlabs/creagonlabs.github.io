@@ -12959,47 +12959,6 @@
       "elements": 416,
       "ink": 0.7415
     },
-    "victorqribeiro--invaderz": {
-      "id": "victorqribeiro--invaderz",
-      "url": "https://victorribeiro.com/invaderz",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:11:44.138Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 19% of the frame"
-      ],
-      "coverage": 0.1944,
-      "visible": true,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://victorribeiro.com/invaderz/",
-      "title": "InvaderZ - Space invaders that evolve",
-      "loadMs": 227,
-      "stable": true,
-      "screenshot": ".quality/shots/victorqribeiro--invaderz.png",
-      "score": 43,
-      "parts": {
-        "coverage": 0.1944,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.9506232002432554,
-        "speed": 1
-      },
-      "motion": 0.0014,
-      "settleMs": 2700,
-      "colours": 17,
-      "background": "#080808",
-      "textSample": "",
-      "canvas": 1,
-      "elements": 25,
-      "ink": 0.1327
-    },
     "itlwei--Chess": {
       "id": "itlwei--Chess",
       "url": "https://itlwei.github.io/Chess/",
@@ -13226,50 +13185,6 @@
         "reason": ""
       }
     },
-    "trungvose--angular-tetris": {
-      "id": "trungvose--angular-tetris",
-      "url": "https://tetris.trungk18.com",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:12:04.968Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 0% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0,
-      "visible": false,
-      "consoleErrors": [
-        "JSHandle@error"
-      ],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 204,
-      "finalUrl": "https://tetris.trungk18.com/",
-      "title": "Angular Tetris built with Akita - by trung18",
-      "loadMs": 914,
-      "stable": true,
-      "screenshot": ".quality/shots/trungvose--angular-tetris.png",
-      "score": 36,
-      "parts": {
-        "coverage": 0,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.9105295883955796,
-        "speed": 1
-      },
-      "motion": 0,
-      "settleMs": 2700,
-      "colours": 1,
-      "background": "#08a190",
-      "textSample": "",
-      "canvas": 0,
-      "elements": 37,
-      "ink": 0
-    },
     "dionyziz--canvas-tetris": {
       "id": "dionyziz--canvas-tetris",
       "url": "https://raw.githack.com/dionyziz/canvas-tetris/master/index.html",
@@ -13448,47 +13363,6 @@
         "reason": ""
       }
     },
-    "hczhcz--Flappy-2048": {
-      "id": "hczhcz--Flappy-2048",
-      "url": "https://hczhcz.github.io/Flappy-2048/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:12:40.115Z",
-      "pass": false,
-      "reasons": [
-        "needs a scroll at 1280x720"
-      ],
-      "coverage": 0.3681,
-      "visible": true,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": true,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://hczhcz.github.io/Flappy-2048/",
-      "title": "Flappy 2048",
-      "loadMs": 348,
-      "stable": true,
-      "screenshot": ".quality/shots/hczhcz--Flappy-2048.png",
-      "score": 47,
-      "parts": {
-        "coverage": 0.3681,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.8257070849065542,
-        "speed": 1
-      },
-      "motion": 0,
-      "settleMs": 2700,
-      "colours": 10,
-      "background": "#fffff6",
-      "textSample": "",
-      "canvas": 0,
-      "elements": 87,
-      "ink": 0.2772
-    },
     "jackrugile--radius-raid-js13k": {
       "id": "jackrugile--radius-raid-js13k",
       "url": "https://raw.githack.com/jackrugile/radius-raid-js13k/master/index.html",
@@ -13532,50 +13406,6 @@
       "elements": 32,
       "ink": 0.0004
     },
-    "antfu--vue-minesweeper": {
-      "id": "antfu--vue-minesweeper",
-      "url": "https://vuesweeper.netlify.app/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:12:49.552Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 6% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0.0556,
-      "visible": false,
-      "consoleErrors": [
-        "JSHandle@error"
-      ],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://vuesweeper.netlify.app/",
-      "title": "Minesweeper",
-      "loadMs": 230,
-      "stable": true,
-      "screenshot": ".quality/shots/antfu--vue-minesweeper.png",
-      "score": 36,
-      "parts": {
-        "coverage": 0.0556,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.809378264676263,
-        "speed": 1
-      },
-      "motion": 0,
-      "settleMs": 2700,
-      "colours": 18,
-      "background": "#080808",
-      "textSample": "",
-      "canvas": 0,
-      "elements": 121,
-      "ink": 0.0128
-    },
     "leftstick--vue-memory-game": {
       "id": "leftstick--vue-memory-game",
       "url": "https://leftstick.github.io/vue-memory-game",
@@ -13617,47 +13447,6 @@
       "canvas": 0,
       "elements": 10,
       "ink": 0
-    },
-    "omariosouto--flappy-bird-devsoutinho": {
-      "id": "omariosouto--flappy-bird-devsoutinho",
-      "url": "https://omariosouto.github.io/flappy-bird-devsoutinho/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:12:55.355Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 19% of the frame"
-      ],
-      "coverage": 0.1944,
-      "visible": true,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 206,
-      "finalUrl": "https://omariosouto.github.io/flappy-bird-devsoutinho/",
-      "title": "Flappy Bird - DevSoutinho",
-      "loadMs": 366,
-      "stable": true,
-      "screenshot": ".quality/shots/omariosouto--flappy-bird-devsoutinho.png",
-      "score": 41,
-      "parts": {
-        "coverage": 0.1944,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.7927993003160458,
-        "speed": 1
-      },
-      "motion": 0.0007,
-      "settleMs": 2700,
-      "colours": 24,
-      "background": "#080808",
-      "textSample": "",
-      "canvas": 1,
-      "elements": 11,
-      "ink": 0.1667
     },
     "ytiurin--tetris": {
       "id": "ytiurin--tetris",
@@ -13882,133 +13671,6 @@
       "canvas": 2,
       "elements": 23,
       "ink": 0.0011
-    },
-    "mykola-dev--Tetris": {
-      "id": "mykola-dev--Tetris",
-      "url": "https://mykola-dev.github.io/Tetris/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:13:21.737Z",
-      "pass": false,
-      "reasons": [
-        "needs a scroll at 1280x720"
-      ],
-      "coverage": 0.375,
-      "visible": true,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": true,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://mykola-dev.github.io/Tetris/",
-      "title": "Tetris MP",
-      "loadMs": 819,
-      "stable": true,
-      "screenshot": ".quality/shots/mykola-dev--Tetris.png",
-      "score": 47,
-      "parts": {
-        "coverage": 0.375,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.7747608184325642,
-        "speed": 1
-      },
-      "motion": 0.0054,
-      "settleMs": 2700,
-      "colours": 70,
-      "background": "#080808",
-      "textSample": "",
-      "canvas": 1,
-      "elements": 10,
-      "ink": 0.3475
-    },
-    "LeeYiyuan--tetrisai": {
-      "id": "LeeYiyuan--tetrisai",
-      "url": "https://leeyiyuan.github.io/tetrisai",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:13:27.989Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 7% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0.0694,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://leeyiyuan.github.io/tetrisai/",
-      "title": "Tetris AI",
-      "loadMs": 376,
-      "stable": true,
-      "screenshot": ".quality/shots/LeeYiyuan--tetrisai.png",
-      "score": 36,
-      "parts": {
-        "coverage": 0.0694,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.7698767224752996,
-        "speed": 1
-      },
-      "motion": 0.0074,
-      "settleMs": 5700,
-      "waitedForLoad": true,
-      "colours": 45,
-      "background": "#ffffff",
-      "textSample": "",
-      "canvas": 2,
-      "elements": 35,
-      "ink": 0.0191
-    },
-    "danprince--norman-the-necromancer": {
-      "id": "danprince--norman-the-necromancer",
-      "url": "https://norman-the-necromancer.netlify.app/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:13:34.647Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 0% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://norman-the-necromancer.netlify.app/",
-      "title": "",
-      "loadMs": 682,
-      "stable": true,
-      "screenshot": ".quality/shots/danprince--norman-the-necromancer.png",
-      "score": 34,
-      "parts": {
-        "coverage": 0,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.767732019140163,
-        "speed": 1
-      },
-      "motion": 0.0023,
-      "settleMs": 5700,
-      "waitedForLoad": true,
-      "colours": 8,
-      "background": "#19192a",
-      "textSample": "",
-      "canvas": 1,
-      "elements": 5,
-      "ink": 0.0068
     },
     "charliegerard--flappy-windows": {
       "id": "charliegerard--flappy-windows",
@@ -14264,94 +13926,6 @@
       "canvas": 1,
       "elements": 45,
       "ink": 0
-    },
-    "LouanBen--wordle-fr": {
-      "id": "LouanBen--wordle-fr",
-      "url": "https://wordle.louan.me",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:14:12.332Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 18% of the frame"
-      ],
-      "coverage": 0.1806,
-      "visible": true,
-      "consoleErrors": [
-        "JSHandle@error"
-      ],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 204,
-      "finalUrl": "https://wordle.louan.me/",
-      "title": "Le Mot - Wordle en français",
-      "loadMs": 648,
-      "stable": true,
-      "screenshot": ".quality/shots/LouanBen--wordle-fr.png",
-      "score": 39,
-      "parts": {
-        "coverage": 0.1806,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.715376011892746,
-        "speed": 1
-      },
-      "motion": 0,
-      "settleMs": 2700,
-      "colours": 56,
-      "background": "#080808",
-      "textSample": "",
-      "canvas": 0,
-      "elements": 96,
-      "ink": 0.0908
-    },
-    "brandly--react-tetris": {
-      "id": "brandly--react-tetris",
-      "url": "https://brandly.github.io/react-tetris/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:14:15.490Z",
-      "pass": false,
-      "reasons": [
-        "needs a scroll at 1280x720",
-        "nearly empty: content covers 10% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0.0972,
-      "visible": false,
-      "consoleErrors": [
-        "Warning: ReactDOM.render is no longer supported in React 18. Use createRoot instead. Until you switch to the new API, your app will behave as if it's running React 17. Learn more: https://reactjs.org/link/switch-to-createroot"
-      ],
-      "frameEscape": false,
-      "needsScroll": true,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://brandly.github.io/react-tetris/",
-      "title": "Tetris",
-      "loadMs": 382,
-      "stable": true,
-      "screenshot": ".quality/shots/brandly--react-tetris.png",
-      "score": 36,
-      "parts": {
-        "coverage": 0.0972,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.714338266751365,
-        "speed": 1
-      },
-      "motion": 0.0008,
-      "settleMs": 2700,
-      "colours": 8,
-      "background": "#ffffff",
-      "textSample": "",
-      "canvas": 0,
-      "elements": 410,
-      "ink": 0.0324
     },
     "ninest--Shots": {
       "id": "ninest--Shots",
@@ -14702,49 +14276,6 @@
       "elements": 76,
       "ink": 0.2773
     },
-    "kevinAlbs--SphericalSnake": {
-      "id": "kevinAlbs--SphericalSnake",
-      "url": "https://kevinalbs.com/spherical_snake",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:15:18.445Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 6% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0.0556,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://kevinalbs.com/spherical_snake/",
-      "title": "Spherical Snake",
-      "loadMs": 934,
-      "stable": true,
-      "screenshot": ".quality/shots/kevinAlbs--SphericalSnake.png",
-      "score": 34,
-      "parts": {
-        "coverage": 0.0556,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.6751019550882568,
-        "speed": 1
-      },
-      "motion": 0.0043,
-      "settleMs": 5700,
-      "waitedForLoad": true,
-      "colours": 140,
-      "background": "#f6ffff",
-      "textSample": "",
-      "canvas": 1,
-      "elements": 46,
-      "ink": 0.0181
-    },
     "jakesgordon--javascript-tower-platformer": {
       "id": "jakesgordon--javascript-tower-platformer",
       "url": "https://raw.githack.com/jakesgordon/javascript-tower-platformer/master/index.html",
@@ -14795,49 +14326,6 @@
         "ok": true,
         "reason": ""
       }
-    },
-    "semyon422--rizu": {
-      "id": "semyon422--rizu",
-      "url": "https://rizu.su",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:15:29.081Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 11% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0.1111,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://rizu.su/",
-      "title": "Rizu",
-      "loadMs": 1561,
-      "stable": true,
-      "screenshot": ".quality/shots/semyon422--rizu.png",
-      "score": 34,
-      "parts": {
-        "coverage": 0.1111,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.673729766356646,
-        "speed": 0.8
-      },
-      "motion": 0,
-      "settleMs": 5700,
-      "waitedForLoad": true,
-      "colours": 109,
-      "background": "#ffffff",
-      "textSample": "",
-      "canvas": 1,
-      "elements": 220,
-      "ink": 0.0338
     },
     "xiaozhu188--pixi-game-match3": {
       "id": "xiaozhu188--pixi-game-match3",
@@ -15015,48 +14503,6 @@
       "elements": 10,
       "ink": 0
     },
-    "claudiopro--2048-react": {
-      "id": "claudiopro--2048-react",
-      "url": "https://claudiopro.github.io/2048-react/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:15:57.594Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 0% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://claudiopro.github.io/2048-react/",
-      "title": "2048",
-      "loadMs": 232,
-      "stable": true,
-      "screenshot": ".quality/shots/claudiopro--2048-react.png",
-      "score": 32,
-      "parts": {
-        "coverage": 0,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.6414264286872938,
-        "speed": 1
-      },
-      "motion": 0,
-      "settleMs": 2700,
-      "colours": 1,
-      "background": "#fffff6",
-      "textSample": "",
-      "canvas": 0,
-      "elements": 17,
-      "ink": 0
-    },
     "KarthikNedunchezhiyan--google-chrome-dino": {
       "id": "KarthikNedunchezhiyan--google-chrome-dino",
       "url": "https://karthiknedunchezhiyan.com/google-chrome-dino/",
@@ -15182,89 +14628,6 @@
       "canvas": 0,
       "elements": 282,
       "ink": 0.4311
-    },
-    "fridek--Threejs-Tetris": {
-      "id": "fridek--Threejs-Tetris",
-      "url": "https://fridek.github.io/Threejs-Tetris/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:16:12.438Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 14% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0.1389,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://fridek.github.io/Threejs-Tetris/",
-      "title": "Three.js Tetris",
-      "loadMs": 330,
-      "stable": true,
-      "screenshot": ".quality/shots/fridek--Threejs-Tetris.png",
-      "score": 36,
-      "parts": {
-        "coverage": 0.1389,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.6379379507945723,
-        "speed": 1
-      },
-      "motion": 0,
-      "settleMs": 2700,
-      "colours": 79,
-      "background": "#080808",
-      "textSample": "",
-      "canvas": 4,
-      "elements": 193,
-      "ink": 0.0945
-    },
-    "liona24--wasm-tetris": {
-      "id": "liona24--wasm-tetris",
-      "url": "https://liona24.github.io/wasm-tetris/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:16:15.267Z",
-      "pass": false,
-      "reasons": [
-        "needs a scroll at 1280x720"
-      ],
-      "coverage": 0.25,
-      "visible": true,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": true,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://liona24.github.io/wasm-tetris/",
-      "title": "Hello wasm-pack!",
-      "loadMs": 224,
-      "stable": true,
-      "screenshot": ".quality/shots/liona24--wasm-tetris.png",
-      "score": 40,
-      "parts": {
-        "coverage": 0.25,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.6343633289973145,
-        "speed": 1
-      },
-      "motion": 0.0035,
-      "settleMs": 2700,
-      "colours": 3,
-      "background": "#191919",
-      "textSample": "",
-      "canvas": 1,
-      "elements": 8,
-      "ink": 0.1402
     },
     "gmamaladze--deep-snake": {
       "id": "gmamaladze--deep-snake",
@@ -15444,48 +14807,6 @@
       "canvas": 0,
       "elements": 265,
       "ink": 0.1995
-    },
-    "mat-sz--2048": {
-      "id": "mat-sz--2048",
-      "url": "https://demo.mat.dev/2048/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:16:31.989Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 0% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://demo.mat.dev/2048/",
-      "title": "2048 (React)",
-      "loadMs": 671,
-      "stable": true,
-      "screenshot": ".quality/shots/mat-sz--2048.png",
-      "score": 31,
-      "parts": {
-        "coverage": 0,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.6230772399103254,
-        "speed": 1
-      },
-      "motion": 0,
-      "settleMs": 2700,
-      "colours": 1,
-      "background": "#fffff6",
-      "textSample": "",
-      "canvas": 0,
-      "elements": 18,
-      "ink": 0
     },
     "codethejason--checkers": {
       "id": "codethejason--checkers",
@@ -16068,50 +15389,6 @@
       "elements": 117,
       "ink": 0.0656
     },
-    "wheatjs--vue-2048": {
-      "id": "wheatjs--vue-2048",
-      "url": "https://2048.wheatjs.me",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:17:39.288Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 0% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0,
-      "visible": false,
-      "consoleErrors": [
-        "JSHandle@error"
-      ],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://2048.wheatjs.me/",
-      "title": "Vue 2048",
-      "loadMs": 648,
-      "stable": true,
-      "screenshot": ".quality/shots/wheatjs--vue-2048.png",
-      "score": 31,
-      "parts": {
-        "coverage": 0,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.574758623200263,
-        "speed": 1
-      },
-      "motion": 0,
-      "settleMs": 2700,
-      "colours": 1,
-      "background": "#080808",
-      "textSample": "",
-      "canvas": 0,
-      "elements": 22,
-      "ink": 0
-    },
     "bibhuticoder--snake.io": {
       "id": "bibhuticoder--snake.io",
       "url": "https://bibhuticoder.github.io/snake.io",
@@ -16206,47 +15483,6 @@
       "elements": 66,
       "ink": 0.0051
     },
-    "IgorRozani--flappy-bird": {
-      "id": "IgorRozani--flappy-bird",
-      "url": "https://igorrozani.github.io/flappy-bird",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:17:49.760Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 19% of the frame"
-      ],
-      "coverage": 0.1944,
-      "visible": true,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://igorrozani.github.io/flappy-bird/",
-      "title": "Flappy Bird",
-      "loadMs": 950,
-      "stable": true,
-      "screenshot": ".quality/shots/IgorRozani--flappy-bird.png",
-      "score": 37,
-      "parts": {
-        "coverage": 0.1944,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.5604137457918624,
-        "speed": 1
-      },
-      "motion": 0.0002,
-      "settleMs": 2700,
-      "colours": 52,
-      "background": "#080808",
-      "textSample": "",
-      "canvas": 1,
-      "elements": 32,
-      "ink": 0.16
-    },
     "voithos--elemental-one": {
       "id": "voithos--elemental-one",
       "url": "https://voithos.io/elemental-one",
@@ -16298,49 +15534,6 @@
         "reason": ""
       }
     },
-    "awslabs--the-qubit-factory": {
-      "id": "awslabs--the-qubit-factory",
-      "url": "https://www.qubitfactory.io/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:18:00.269Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 0% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://www.qubitfactory.io/",
-      "title": "QubitFactory",
-      "loadMs": 377,
-      "stable": true,
-      "screenshot": ".quality/shots/awslabs--the-qubit-factory.png",
-      "score": 30,
-      "parts": {
-        "coverage": 0,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.5573659526452391,
-        "speed": 1
-      },
-      "motion": 0,
-      "settleMs": 5700,
-      "waitedForLoad": true,
-      "colours": 4,
-      "background": "#5d6e7f",
-      "textSample": "",
-      "canvas": 58,
-      "elements": 338,
-      "ink": 0
-    },
     "abdoutech19--hangman-game": {
       "id": "abdoutech19--hangman-game",
       "url": "https://raw.githack.com/abdoutech19/hangman-game/main/index.html",
@@ -16384,48 +15577,6 @@
       "canvas": 1,
       "elements": 97,
       "ink": 0.1511
-    },
-    "Neil-Ni--ng2-2048": {
-      "id": "Neil-Ni--ng2-2048",
-      "url": "https://neil-ni.github.io/ng2-2048/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:18:06.271Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 0% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://neil-ni.github.io/ng2-2048/",
-      "title": "ng2-2048",
-      "loadMs": 362,
-      "stable": true,
-      "screenshot": ".quality/shots/Neil-Ni--ng2-2048.png",
-      "score": 30,
-      "parts": {
-        "coverage": 0,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.5510708379251146,
-        "speed": 1
-      },
-      "motion": 0,
-      "settleMs": 2700,
-      "colours": 1,
-      "background": "#fffff6",
-      "textSample": "",
-      "canvas": 0,
-      "elements": 17,
-      "ink": 0
     },
     "MurhafSousli--8puzzle": {
       "id": "MurhafSousli--8puzzle",
@@ -16838,49 +15989,6 @@
         "reason": ""
       }
     },
-    "r3nanp--flappy-bird": {
-      "id": "r3nanp--flappy-bird",
-      "url": "https://flappy-bird-rust.vercel.app",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:18:50.884Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 10% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0.0972,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://flappy-bird-rust.vercel.app/",
-      "title": "Flappy Bird",
-      "loadMs": 201,
-      "stable": true,
-      "screenshot": ".quality/shots/r3nanp--flappy-bird.png",
-      "score": 33,
-      "parts": {
-        "coverage": 0.0972,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.5340199971093208,
-        "speed": 1
-      },
-      "motion": 0,
-      "settleMs": 5700,
-      "waitedForLoad": true,
-      "colours": 4,
-      "background": "#ffffff",
-      "textSample": "",
-      "canvas": 1,
-      "elements": 38,
-      "ink": 0.0137
-    },
     "berkerol--typer": {
       "id": "berkerol--typer",
       "url": "https://berkerol.github.io/typer/",
@@ -17151,49 +16259,6 @@
         "ok": false,
         "reason": "no game surface: no canvas, WebGL or board"
       }
-    },
-    "cholf5--blazor-clicker": {
-      "id": "cholf5--blazor-clicker",
-      "url": "https://cholf5.github.io/blazor-clicker/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:19:20.253Z",
-      "pass": false,
-      "reasons": [
-        "download instead of a game",
-        "nearly empty: content covers 8% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0.0764,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": true,
-      "httpStatus": 200,
-      "finalUrl": "https://cholf5.github.io/blazor-clicker/",
-      "title": "Cookie Clicker — Blazor Fan Remake (unofficial)",
-      "loadMs": 326,
-      "stable": true,
-      "screenshot": ".quality/shots/cholf5--blazor-clicker.png",
-      "score": 32,
-      "parts": {
-        "coverage": 0.0764,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.5146893481167586,
-        "speed": 1
-      },
-      "motion": 0,
-      "settleMs": 2700,
-      "colours": 139,
-      "background": "#191908",
-      "textSample": "",
-      "canvas": 0,
-      "elements": 788,
-      "ink": 0.0494
     },
     "mad4j--loderunner-in-a-box": {
       "id": "mad4j--loderunner-in-a-box",
@@ -17822,47 +16887,6 @@
         "reason": ""
       }
     },
-    "0x0800--2048-CUPCAKES": {
-      "id": "0x0800--2048-CUPCAKES",
-      "url": "https://0x0800.github.io/2048-CUPCAKES/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:22:25.000Z",
-      "pass": false,
-      "reasons": [
-        "needs a scroll at 1280x720"
-      ],
-      "coverage": 0.4236,
-      "visible": true,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": true,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://0x0800.github.io/2048-CUPCAKES/",
-      "title": "2048 CUPCAKES",
-      "loadMs": 311,
-      "stable": true,
-      "screenshot": ".quality/shots/0x0800--2048-CUPCAKES.png",
-      "score": 44,
-      "parts": {
-        "coverage": 0.4236,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.487465999299652,
-        "speed": 1
-      },
-      "motion": 0,
-      "settleMs": 2700,
-      "colours": 598,
-      "background": "#ffffff",
-      "textSample": "",
-      "canvas": 0,
-      "elements": 95,
-      "ink": 0.3102
-    },
     "VBoureaud--CTFBourgPalette": {
       "id": "VBoureaud--CTFBourgPalette",
       "url": "https://ctf-bourgpalette.vercel.app/",
@@ -18080,49 +17104,6 @@
       "canvas": 0,
       "elements": 127,
       "ink": 0.6249
-    },
-    "wuisabel-gif--backroom_level_0": {
-      "id": "wuisabel-gif--backroom_level_0",
-      "url": "https://wuisabel-gif.github.io/backroom_level_0/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:22:51.793Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 0% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://wuisabel-gif.github.io/backroom_level_0/",
-      "title": "THE BACKROOMS — Level 0",
-      "loadMs": 450,
-      "stable": true,
-      "screenshot": ".quality/shots/wuisabel-gif--backroom_level_0.png",
-      "score": 29,
-      "parts": {
-        "coverage": 0,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.4823860104474064,
-        "speed": 1
-      },
-      "motion": 0.0027,
-      "settleMs": 5700,
-      "waitedForLoad": true,
-      "colours": 16,
-      "background": "#080808",
-      "textSample": "",
-      "canvas": 1,
-      "elements": 195,
-      "ink": 0.0041
     },
     "MortimerGoro--PingPongWebGL": {
       "id": "MortimerGoro--PingPongWebGL",
@@ -18585,91 +17566,6 @@
       "elements": 21,
       "ink": 0.0046
     },
-    "aashrafh--minesweeper": {
-      "id": "aashrafh--minesweeper",
-      "url": "https://aashrafh.github.io/minesweeper/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:23:57.559Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 0% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://aashrafh.github.io/minesweeper/",
-      "title": "Minesweeper",
-      "loadMs": 718,
-      "stable": true,
-      "screenshot": ".quality/shots/aashrafh--minesweeper.png",
-      "score": 29,
-      "parts": {
-        "coverage": 0,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.46007041390386866,
-        "speed": 1
-      },
-      "motion": 0,
-      "settleMs": 2700,
-      "colours": 22,
-      "background": "#2a2a2a",
-      "textSample": "",
-      "canvas": 0,
-      "elements": 174,
-      "ink": 0.0006
-    },
-    "defold--sample-pixel-line-platformer": {
-      "id": "defold--sample-pixel-line-platformer",
-      "url": "https://defold.github.io/sample-pixel-line-platformer/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:24:03.588Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 10% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0.1042,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 301,
-      "finalUrl": "https://defold.com/sample-pixel-line-platformer/",
-      "title": "PixelLinePlatformer 1.0",
-      "loadMs": 298,
-      "stable": true,
-      "screenshot": ".quality/shots/defold--sample-pixel-line-platformer.png",
-      "score": 33,
-      "parts": {
-        "coverage": 0.1042,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.46007041390386866,
-        "speed": 1
-      },
-      "motion": 0,
-      "settleMs": 5700,
-      "waitedForLoad": true,
-      "colours": 265,
-      "background": "#ffffff",
-      "textSample": "",
-      "canvas": 1,
-      "elements": 22,
-      "ink": 0.0479
-    },
     "error311--vimmonsters-academy": {
       "id": "error311--vimmonsters-academy",
       "url": "https://raw.githack.com/error311/vimmonsters-academy/main/index.html",
@@ -18720,48 +17616,6 @@
         "ok": true,
         "reason": ""
       }
-    },
-    "kschuetz--checkers": {
-      "id": "kschuetz--checkers",
-      "url": "https://kschuetz.github.io/checkers",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:24:13.834Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 0% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://kschuetz.github.io/checkers/",
-      "title": "Checkers",
-      "loadMs": 354,
-      "stable": true,
-      "screenshot": ".quality/shots/kschuetz--checkers.png",
-      "score": 29,
-      "parts": {
-        "coverage": 0,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.45390927867253095,
-        "speed": 1
-      },
-      "motion": 0,
-      "settleMs": 2700,
-      "colours": 1,
-      "background": "#080808",
-      "textSample": "",
-      "canvas": 0,
-      "elements": 16,
-      "ink": 0
     },
     "Insality--crowd-runner-defold": {
       "id": "Insality--crowd-runner-defold",
@@ -19159,132 +18013,6 @@
         "reason": ""
       }
     },
-    "jsocol--asteroids": {
-      "id": "jsocol--asteroids",
-      "url": "https://jamessocol.com/asteroids/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:24:48.878Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 0% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://jamessocol.com/asteroids/",
-      "title": "Asteroids",
-      "loadMs": 324,
-      "stable": true,
-      "screenshot": ".quality/shots/jsocol--asteroids.png",
-      "score": 28,
-      "parts": {
-        "coverage": 0,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.4262512003176096,
-        "speed": 1
-      },
-      "motion": 0,
-      "settleMs": 5700,
-      "waitedForLoad": true,
-      "colours": 2,
-      "background": "#080808",
-      "textSample": "",
-      "canvas": 1,
-      "elements": 13,
-      "ink": 0.0025
-    },
-    "DSDmark--FlappyBrid": {
-      "id": "DSDmark--FlappyBrid",
-      "url": "https://dsdmark.github.io/FlappyBrid/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:24:52.026Z",
-      "pass": false,
-      "reasons": [
-        "needs a scroll at 1280x720"
-      ],
-      "coverage": 0.8056,
-      "visible": true,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": true,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://dsdmark.github.io/FlappyBrid/",
-      "title": "AS੯ames",
-      "loadMs": 320,
-      "stable": true,
-      "screenshot": ".quality/shots/DSDmark--FlappyBrid.png",
-      "score": 57,
-      "parts": {
-        "coverage": 0.8056,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.4262512003176096,
-        "speed": 1
-      },
-      "motion": 0,
-      "settleMs": 2700,
-      "colours": 37,
-      "background": "#4cffb2",
-      "textSample": "",
-      "canvas": 1,
-      "elements": 17,
-      "ink": 0.7829
-    },
-    "Mo7ammedd--color-quiz-application": {
-      "id": "Mo7ammedd--color-quiz-application",
-      "url": "https://mo7ammedd.github.io/color-quiz-application/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:24:54.929Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 1% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0.0139,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://mo7ammedd.github.io/color-quiz-application/",
-      "title": "Color Guessing Game",
-      "loadMs": 345,
-      "stable": true,
-      "screenshot": ".quality/shots/Mo7ammedd--color-quiz-application.png",
-      "score": 29,
-      "parts": {
-        "coverage": 0.0139,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.4184241683677687,
-        "speed": 1
-      },
-      "motion": 0,
-      "settleMs": 2700,
-      "colours": 23,
-      "background": "#a17fff",
-      "textSample": "",
-      "canvas": 0,
-      "elements": 23,
-      "ink": 0.0065
-    },
     "doczi-dominik--gelavolt": {
       "id": "doczi-dominik--gelavolt",
       "url": "https://doczi-dominik.github.io/gelavolt-web/",
@@ -19649,50 +18377,6 @@
       "elements": 56,
       "ink": 0
     },
-    "selimanac--defold-daabbcc-example-platformer": {
-      "id": "selimanac--defold-daabbcc-example-platformer",
-      "url": "https://selimanac.github.io/defold-daabbcc-example-platformer/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:26:08.261Z",
-      "pass": false,
-      "reasons": [
-        "download instead of a game",
-        "nearly empty: content covers 0% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": true,
-      "httpStatus": 200,
-      "finalUrl": "https://selimanac.github.io/defold-daabbcc-example-platformer/",
-      "title": "defold-daabbcc-platformer 1.0",
-      "loadMs": 211,
-      "stable": true,
-      "screenshot": ".quality/shots/selimanac--defold-daabbcc-example-platformer.png",
-      "score": 28,
-      "parts": {
-        "coverage": 0,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.3920304196852271,
-        "speed": 1
-      },
-      "motion": 0,
-      "settleMs": 5700,
-      "waitedForLoad": true,
-      "colours": 6,
-      "background": "#2a193b",
-      "textSample": "",
-      "canvas": 1,
-      "elements": 24,
-      "ink": 0.0001
-    },
     "Amey-Thakur--FLAPPY-BIRD-USING-PYGAME": {
       "id": "Amey-Thakur--FLAPPY-BIRD-USING-PYGAME",
       "url": "https://amey-thakur.github.io/FLAPPY-BIRD-USING-PYGAME/",
@@ -20021,49 +18705,6 @@
         "reason": ""
       }
     },
-    "Milchreis--zombie-hunter": {
-      "id": "Milchreis--zombie-hunter",
-      "url": "https://milchreis.github.io/zombie-hunter/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:27:22.879Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 0% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://milchreis.github.io/zombie-hunter/",
-      "title": "Zombie Hunter",
-      "loadMs": 921,
-      "stable": true,
-      "screenshot": ".quality/shots/Milchreis--zombie-hunter.png",
-      "score": 28,
-      "parts": {
-        "coverage": 0,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.3920304196852271,
-        "speed": 1
-      },
-      "motion": 0,
-      "settleMs": 5700,
-      "waitedForLoad": true,
-      "colours": 1,
-      "background": "#080808",
-      "textSample": "",
-      "canvas": 1,
-      "elements": 34,
-      "ink": 0
-    },
     "hehao98--QualityCampusTheGame": {
       "id": "hehao98--QualityCampusTheGame",
       "url": "https://hehao98.github.io/PlayQualityCampus-Desktop/",
@@ -20351,48 +18992,6 @@
         "reason": ""
       }
     },
-    "yudinikita--dodging-fish": {
-      "id": "yudinikita--dodging-fish",
-      "url": "https://dodging-fish.vercel.app",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:28:23.340Z",
-      "pass": false,
-      "reasons": [
-        "download instead of a game",
-        "no visible game"
-      ],
-      "coverage": 0.375,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": true,
-      "httpStatus": 200,
-      "finalUrl": "https://dodging-fish.vercel.app/",
-      "title": "Dodging Fish",
-      "loadMs": 685,
-      "stable": true,
-      "screenshot": ".quality/shots/yudinikita--dodging-fish.png",
-      "score": 41,
-      "parts": {
-        "coverage": 0.375,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.3713144507689456,
-        "speed": 1
-      },
-      "motion": 0,
-      "settleMs": 2700,
-      "colours": 36,
-      "background": "#3b6ee5",
-      "textSample": "",
-      "canvas": 1,
-      "elements": 30,
-      "ink": 0.3164
-    },
     "milsaware--Javascript-Clock-Patience-Solitaire": {
       "id": "milsaware--Javascript-Clock-Patience-Solitaire",
       "url": "https://milsaware.github.io/Javascript-Clock-Patience-Solitaire/",
@@ -20634,49 +19233,6 @@
       "elements": 20,
       "ink": 0
     },
-    "bbales--battle-snake": {
-      "id": "bbales--battle-snake",
-      "url": "https://bbales.github.io/battle-snake/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:28:51.458Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 0% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://bbales.github.io/battle-snake/",
-      "title": "BattleSnake v0.1",
-      "loadMs": 225,
-      "stable": true,
-      "screenshot": ".quality/shots/bbales--battle-snake.png",
-      "score": 27,
-      "parts": {
-        "coverage": 0,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.35972708201587494,
-        "speed": 1
-      },
-      "motion": 0.0019,
-      "settleMs": 5700,
-      "waitedForLoad": true,
-      "colours": 150,
-      "background": "#080808",
-      "textSample": "",
-      "canvas": 1,
-      "elements": 35,
-      "ink": 0.0015
-    },
     "zhangjikai--searchx": {
       "id": "zhangjikai--searchx",
       "url": "https://searchx.zhangjikai.com/",
@@ -20811,90 +19367,6 @@
         "ok": true,
         "reason": ""
       }
-    },
-    "MeroVinggen--CSS-3D-Dungeon": {
-      "id": "MeroVinggen--CSS-3D-Dungeon",
-      "url": "https://merovinggen.github.io/CSS-3D-Dungeon/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:29:03.533Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 1% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0.0069,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 206,
-      "finalUrl": "https://merovinggen.github.io/CSS-3D-Dungeon/",
-      "title": "A CSS 3D game created using HTML and CSS transforms",
-      "loadMs": 457,
-      "stable": true,
-      "screenshot": ".quality/shots/MeroVinggen--CSS-3D-Dungeon.png",
-      "score": 27,
-      "parts": {
-        "coverage": 0.0069,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.34713089505274164,
-        "speed": 1
-      },
-      "motion": 0.0037,
-      "settleMs": 2700,
-      "colours": 16,
-      "background": "#080808",
-      "textSample": "",
-      "canvas": 0,
-      "elements": 344,
-      "ink": 0.0027
-    },
-    "lukeslp--hexsweeper": {
-      "id": "lukeslp--hexsweeper",
-      "url": "https://dr.eamer.dev/games/hexsweeper/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:29:15.134Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 21% of the frame"
-      ],
-      "coverage": 0.2083,
-      "visible": true,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://lukesteuber.com/games/hexsweeper/",
-      "title": "Hexsweeper",
-      "loadMs": 1441,
-      "stable": false,
-      "screenshot": ".quality/shots/lukeslp--hexsweeper.png",
-      "score": 34,
-      "parts": {
-        "coverage": 0.2083,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.34713089505274164,
-        "speed": 1
-      },
-      "motion": 0.0596,
-      "settleMs": 8700,
-      "waitedForLoad": true,
-      "colours": 32,
-      "background": "#ffffff",
-      "textSample": "",
-      "canvas": 1,
-      "elements": 285,
-      "ink": 0.0384
     },
     "tobiasvonarx--HTML5-JS": {
       "id": "tobiasvonarx--HTML5-JS",
@@ -21193,49 +19665,6 @@
       "elements": 14,
       "ink": 0
     },
-    "scriptex--material-snake": {
-      "id": "scriptex--material-snake",
-      "url": "https://snake.atanas.info",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:30:14.082Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 3% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0.0278,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://snake.atanas.info/",
-      "title": "Material Snake | by Atanas Atanasov",
-      "loadMs": 276,
-      "stable": true,
-      "screenshot": ".quality/shots/scriptex--material-snake.png",
-      "score": 28,
-      "parts": {
-        "coverage": 0.0278,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.3333333333333333,
-        "speed": 1
-      },
-      "motion": 0,
-      "settleMs": 5700,
-      "waitedForLoad": true,
-      "colours": 60,
-      "background": "#5d6e7f",
-      "textSample": "",
-      "canvas": 1,
-      "elements": 43,
-      "ink": 0.0078
-    },
     "c1t1zen1--Michi-Neko-The-Cat-Philosophers-Path": {
       "id": "c1t1zen1--Michi-Neko-The-Cat-Philosophers-Path",
       "url": "https://c1t1zen1.github.io/Michi-Neko-The-Cat-Philosophers-Path/",
@@ -21286,50 +19715,6 @@
         "ok": true,
         "reason": ""
       }
-    },
-    "alanrsoares--ts-mines": {
-      "id": "alanrsoares--ts-mines",
-      "url": "https://ts-mines.netlify.app",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:30:21.081Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 0% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0,
-      "visible": false,
-      "consoleErrors": [
-        "JSHandle@error"
-      ],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://ts-mines.netlify.app/",
-      "title": "Mines - Minesweeper Game",
-      "loadMs": 928,
-      "stable": true,
-      "screenshot": ".quality/shots/alanrsoares--ts-mines.png",
-      "score": 27,
-      "parts": {
-        "coverage": 0,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.3333333333333333,
-        "speed": 1
-      },
-      "motion": 0,
-      "settleMs": 2700,
-      "colours": 1,
-      "background": "#080808",
-      "textSample": "",
-      "canvas": 0,
-      "elements": 22,
-      "ink": 0
     },
     "schibir--mineslitter": {
       "id": "schibir--mineslitter",
@@ -21685,47 +20070,6 @@
       "elements": 29,
       "ink": 0
     },
-    "mealeyst--dungeonDelvers": {
-      "id": "mealeyst--dungeonDelvers",
-      "url": "https://mealeyst.github.io/dungeonDelvers/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:31:07.055Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 18% of the frame"
-      ],
-      "coverage": 0.1806,
-      "visible": true,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://mealeyst.github.io/dungeonDelvers/",
-      "title": "Dungeon Delvers",
-      "loadMs": 1175,
-      "stable": true,
-      "screenshot": ".quality/shots/mealeyst--dungeonDelvers.png",
-      "score": 33,
-      "parts": {
-        "coverage": 0.1806,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.318080836479775,
-        "speed": 1
-      },
-      "motion": 0.0095,
-      "settleMs": 3300,
-      "colours": 227,
-      "background": "#e5e5e5",
-      "textSample": "",
-      "canvas": 1,
-      "elements": 39,
-      "ink": 0.1115
-    },
     "oleonardosilva--JogoIF117-LPRGT": {
       "id": "oleonardosilva--JogoIF117-LPRGT",
       "url": "https://raw.githack.com/oleonardosilva/JogoIF117-LPRGT/master/index.html",
@@ -21933,49 +20277,6 @@
       "elements": 56,
       "ink": 0.6037
     },
-    "tulustul--shutter-asylum": {
-      "id": "tulustul--shutter-asylum",
-      "url": "https://tulustul.github.io/shutter-asylum/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:31:34.827Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 0% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://tulustul.github.io/shutter-asylum/",
-      "title": "",
-      "loadMs": 217,
-      "stable": true,
-      "screenshot": ".quality/shots/tulustul--shutter-asylum.png",
-      "score": 27,
-      "parts": {
-        "coverage": 0,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.318080836479775,
-        "speed": 1
-      },
-      "motion": 0,
-      "settleMs": 5700,
-      "waitedForLoad": true,
-      "colours": 1,
-      "background": "#080808",
-      "textSample": "",
-      "canvas": 1,
-      "elements": 6,
-      "ink": 0
-    },
     "hisschemoller--single-line-3d-text": {
       "id": "hisschemoller--single-line-3d-text",
       "url": "https://hisschemoller.github.io/single-line-3d-text",
@@ -22061,49 +20362,6 @@
       "elements": 19,
       "ink": 0.7901
     },
-    "giorgosn--wallbrawl": {
-      "id": "giorgosn--wallbrawl",
-      "url": "https://giorgosn.github.io/wallbrawl/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:31:55.606Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 0% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://giorgosn.github.io/wallbrawl/",
-      "title": "WallBrawl",
-      "loadMs": 246,
-      "stable": true,
-      "screenshot": ".quality/shots/giorgosn--wallbrawl.png",
-      "score": 27,
-      "parts": {
-        "coverage": 0,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.318080836479775,
-        "speed": 1
-      },
-      "motion": 0,
-      "settleMs": 5700,
-      "waitedForLoad": true,
-      "colours": 1,
-      "background": "#080808",
-      "textSample": "",
-      "canvas": 2,
-      "elements": 90,
-      "ink": 0
-    },
     "michelebucelli--xonix-js": {
       "id": "michelebucelli--xonix-js",
       "url": "https://michelebucelli.github.io/xonix-js",
@@ -22146,25 +20404,6 @@
       "canvas": 3,
       "elements": 16,
       "ink": 0.003
-    },
-    "henry-oberholtzer--zen-minesweeper": {
-      "id": "henry-oberholtzer--zen-minesweeper",
-      "url": "https://henry-oberholtzer.github.io/zen-minesweeper/",
-      "checked": "2026-12-12T21:32:32.202Z",
-      "pass": false,
-      "reasons": [
-        "probe crashed: game did not answer after 30s"
-      ],
-      "coverage": 0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "score": 0,
-      "parts": {}
     },
     "ALGSN1386--carrot-defense": {
       "id": "ALGSN1386--carrot-defense",
@@ -22441,48 +20680,6 @@
       "elements": 191,
       "ink": 0.0215
     },
-    "oussbenk--minesweeper": {
-      "id": "oussbenk--minesweeper",
-      "url": "https://oussbenk.github.io/minesweeper/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:33:00.619Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 4% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0.0417,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://oussbenk.github.io/minesweeper/",
-      "title": "Minesweeper v1.0",
-      "loadMs": 239,
-      "stable": true,
-      "screenshot": ".quality/shots/oussbenk--minesweeper.png",
-      "score": 28,
-      "parts": {
-        "coverage": 0.0417,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.3010299956639812,
-        "speed": 1
-      },
-      "motion": 0,
-      "settleMs": 2700,
-      "colours": 24,
-      "background": "#fff6e5",
-      "textSample": "",
-      "canvas": 0,
-      "elements": 135,
-      "ink": 0.0199
-    },
     "Armasyll--psde": {
       "id": "Armasyll--psde",
       "url": "https://raw.githack.com/Armasyll/psde/master/index.html",
@@ -22526,48 +20723,6 @@
       "canvas": 1,
       "elements": 48,
       "ink": 0
-    },
-    "TheCodingRocket--3D-Pong": {
-      "id": "TheCodingRocket--3D-Pong",
-      "url": "https://3dpong.netlify.app",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:33:31.933Z",
-      "pass": false,
-      "reasons": [
-        "download instead of a game",
-        "no visible game"
-      ],
-      "coverage": 0.6806,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": true,
-      "httpStatus": 200,
-      "finalUrl": "https://3dpong.netlify.app/",
-      "title": "3D Pong",
-      "loadMs": 1971,
-      "stable": true,
-      "screenshot": ".quality/shots/TheCodingRocket--3D-Pong.png",
-      "score": 48,
-      "parts": {
-        "coverage": 0.6806,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.28169934667141894,
-        "speed": 0.8
-      },
-      "motion": 0.0076,
-      "settleMs": 5700,
-      "colours": 116,
-      "background": "#080808",
-      "textSample": "",
-      "canvas": 1,
-      "elements": 180,
-      "ink": 0.5505
     },
     "rubychi--eloquentjs-a-platform-game": {
       "id": "rubychi--eloquentjs-a-platform-game",
@@ -22658,49 +20813,6 @@
         "ok": true,
         "reason": ""
       }
-    },
-    "michelebucelli--csnake": {
-      "id": "michelebucelli--csnake",
-      "url": "https://michelebucelli.github.io/csnake",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:33:45.122Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 0% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://michelebucelli.github.io/csnake/",
-      "title": "Circular Snake",
-      "loadMs": 261,
-      "stable": true,
-      "screenshot": ".quality/shots/michelebucelli--csnake.png",
-      "score": 26,
-      "parts": {
-        "coverage": 0,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.28169934667141894,
-        "speed": 1
-      },
-      "motion": 0,
-      "settleMs": 5700,
-      "waitedForLoad": true,
-      "colours": 20,
-      "background": "#2a2a2a",
-      "textSample": "",
-      "canvas": 1,
-      "elements": 15,
-      "ink": 0.0007
     },
     "nidup--collect-and-conquer": {
       "id": "nidup--collect-and-conquer",
@@ -23835,91 +21947,6 @@
         "reason": ""
       }
     },
-    "deciduously--dots": {
-      "id": "deciduously--dots",
-      "url": "https://deciduously.github.io/dots/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:35:56.564Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 0% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://deciduously.github.io/dots/",
-      "title": "dots",
-      "loadMs": 217,
-      "stable": true,
-      "screenshot": ".quality/shots/deciduously--dots.png",
-      "score": 26,
-      "parts": {
-        "coverage": 0,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.25938375012788123,
-        "speed": 1
-      },
-      "motion": 0,
-      "settleMs": 5700,
-      "waitedForLoad": true,
-      "colours": 1,
-      "background": "#080808",
-      "textSample": "",
-      "canvas": 1,
-      "elements": 14,
-      "ink": 0
-    },
-    "inj-krish19--F1-Thunder": {
-      "id": "inj-krish19--F1-Thunder",
-      "url": "https://f1thunder.vercel.app",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:36:03.565Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 10% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0.0972,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 206,
-      "finalUrl": "https://f1thunder.vercel.app/",
-      "title": "F1 Thunder - 4 Modes | Play Free by Krish",
-      "loadMs": 464,
-      "stable": true,
-      "screenshot": ".quality/shots/inj-krish19--F1-Thunder.png",
-      "score": 29,
-      "parts": {
-        "coverage": 0.0972,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.25938375012788123,
-        "speed": 1
-      },
-      "motion": 0.0065,
-      "settleMs": 5100,
-      "colours": 86,
-      "background": "#193b5d",
-      "textSample": "",
-      "canvas": 0,
-      "elements": 73,
-      "ink": 0.0175
-    },
     "misterabdul--flappy-bird": {
       "id": "misterabdul--flappy-bird",
       "url": "https://misterabdul.moe/flappy-bird/",
@@ -24148,90 +22175,6 @@
         "reason": ""
       }
     },
-    "mburakerman--memorizr": {
-      "id": "mburakerman--memorizr",
-      "url": "https://mburakerman.github.io/memorizr/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:36:27.821Z",
-      "pass": false,
-      "reasons": [
-        "needs a scroll at 1280x720"
-      ],
-      "coverage": 0.5139,
-      "visible": true,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": true,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://mburakerman.github.io/memorizr/",
-      "title": "Memorizr | Animal Pairs Game",
-      "loadMs": 445,
-      "stable": true,
-      "screenshot": ".quality/shots/mburakerman--memorizr.png",
-      "score": 44,
-      "parts": {
-        "coverage": 0.5139,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.25938375012788123,
-        "speed": 1
-      },
-      "motion": 0,
-      "settleMs": 2700,
-      "colours": 49,
-      "background": "#192a2a",
-      "textSample": "",
-      "canvas": 0,
-      "elements": 140,
-      "ink": 0.3334
-    },
-    "AJLoveChina--Piano-Tiles": {
-      "id": "AJLoveChina--Piano-Tiles",
-      "url": "https://ajlovechina.github.io/Piano-Tiles/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:36:33.724Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 0% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://ajlovechina.github.io/Piano-Tiles/",
-      "title": "NoWhiteSpace",
-      "loadMs": 230,
-      "stable": true,
-      "screenshot": ".quality/shots/AJLoveChina--Piano-Tiles.png",
-      "score": 26,
-      "parts": {
-        "coverage": 0,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.25938375012788123,
-        "speed": 1
-      },
-      "motion": 0.0036,
-      "settleMs": 5700,
-      "waitedForLoad": true,
-      "colours": 4,
-      "background": "#080808",
-      "textSample": "",
-      "canvas": 1,
-      "elements": 15,
-      "ink": 0.0059
-    },
     "ShivamKR12--Pong-Web": {
       "id": "ShivamKR12--Pong-Web",
       "url": "https://shivamkr12.github.io/Pong-Web/",
@@ -24402,90 +22345,6 @@
       "canvas": 1,
       "elements": 74,
       "ink": 0.0054
-    },
-    "stambolievv--Space-Shooter": {
-      "id": "stambolievv--Space-Shooter",
-      "url": "https://stambolievv.github.io/Space-Shooter/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:37:38.723Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 0% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://stambolievv.github.io/Space-Shooter/",
-      "title": "Space Shooter",
-      "loadMs": 358,
-      "stable": true,
-      "screenshot": ".quality/shots/stambolievv--Space-Shooter.png",
-      "score": 26,
-      "parts": {
-        "coverage": 0,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.25938375012788123,
-        "speed": 1
-      },
-      "motion": 0,
-      "settleMs": 2700,
-      "colours": 1,
-      "background": "#080808",
-      "textSample": "",
-      "canvas": 0,
-      "elements": 35,
-      "ink": 0
-    },
-    "sepandhaghighi--spinhook": {
-      "id": "sepandhaghighi--spinhook",
-      "url": "https://spinhook.ir/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T21:37:42.101Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 3% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0.0278,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://spinhook.ir/",
-      "title": "SpinHook: A Hyper-Casual Orbit Arcade Game",
-      "loadMs": 788,
-      "stable": true,
-      "screenshot": ".quality/shots/sepandhaghighi--spinhook.png",
-      "score": 27,
-      "parts": {
-        "coverage": 0.0278,
-        "proof": 0,
-        "licence": 1,
-        "description": 0.2,
-        "popularity": 0.25938375012788123,
-        "speed": 1
-      },
-      "motion": 0,
-      "settleMs": 2700,
-      "colours": 46,
-      "background": "#080808",
-      "textSample": "",
-      "canvas": 0,
-      "elements": 72,
-      "ink": 0.0096
     },
     "stackshub--stacks": {
       "id": "stackshub--stacks",
@@ -26563,49 +24422,6 @@
         ]
       }
     },
-    "26f-studio-techmino": {
-      "id": "26f-studio-techmino",
-      "url": "https://www.studio26f.org",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: not a game: no score, turn, player, lives or moves label before the click"
-      ],
-      "coverage": 0.084,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://www.studio26f.org",
-      "title": "Techmino",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "not a game: no score, turn, player, lives or moves label before the click",
-        "framing": "allowed",
-        "canvas": 0,
-        "canvas_ratio": 0,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/26f-studio-techmino.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: not a game: nothing moved (0.00% changed in one second, 0.00% after input, no canvas reaction)"
-        ]
-      }
-    },
     "xmuli-chinesechess": {
       "id": "xmuli-chinesechess",
       "url": "https://www.bilibili.com/video/av45509758/",
@@ -26821,49 +24637,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: not a game: nothing moved (0.11% changed in one second, 0.09% after input, no canvas reaction)"
-        ]
-      }
-    },
-    "evanbacon-pillar-valley": {
-      "id": "evanbacon-pillar-valley",
-      "url": "https://pillarvalley.expo.app/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: not a game: no board or grid (2 clickable cells, 0 tables, canvas 100%)"
-      ],
-      "coverage": 1.0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://pillarvalley.expo.app/",
-      "title": "Pillar Valley",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "not a game: no board or grid (2 clickable cells, 0 tables, canvas 100%)",
-        "framing": "allowed",
-        "canvas": 1,
-        "canvas_ratio": 1,
-        "text_len": 7,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/evanbacon-pillar-valley.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 7% of the frame (under the 40% bar)"
         ]
       }
     },
@@ -28883,49 +26656,6 @@
         ]
       }
     },
-    "davidwengier-trains-net": {
-      "id": "davidwengier-trains-net",
-      "url": "https://davidwengier.github.io/Trains.NET/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: page did not settle inside 60s (runaway script or endless loading)"
-      ],
-      "coverage": 0.0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://davidwengier.github.io/Trains.NET/",
-      "title": "Trains NET",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "page did not settle inside 60s (runaway script or endless loading)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": null,
-        "text_len": null,
-        "checked_at": "2026-12-12",
-        "screenshot": null
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: page did not settle inside 60s (runaway script or endless loading)"
-        ]
-      }
-    },
     "cosmo0-arcade-manager": {
       "id": "cosmo0-arcade-manager",
       "url": "https://cosmo0.github.io/arcade-manager/",
@@ -29395,48 +27125,6 @@
         "pass": true,
         "reasons": []
       }
-    },
-    "cialloking-ba-click-fx": {
-      "id": "cialloking-ba-click-fx",
-      "url": "https://ba-click-fx.cialloking.top",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T23:54:41.141Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 0% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://ba-click-fx.cialloking.top/",
-      "title": "蔚蓝档案网页点击特效与鼠标拖尾 | Blue Archive Click Effect | ba-click-fx",
-      "loadMs": 4825,
-      "stable": true,
-      "screenshot": ".quality/shots/cialloking-ba-click-fx.png",
-      "score": 37,
-      "parts": {
-        "coverage": 0,
-        "proof": 0,
-        "licence": 1,
-        "description": 1,
-        "popularity": 0.7781512503836435,
-        "speed": 0.5
-      },
-      "motion": 0,
-      "settleMs": 2700,
-      "ink": 0.0006,
-      "colours": 37,
-      "background": "#08192a",
-      "textSample": "相对 OKLCH（推荐） 仅色相（兼容） WebGPU WebGPU HDR（实验） 纯 WebGL2 WebGL2 Bloom 软件 Bloom 原生辉光 场景合成 透明覆盖层 Coverage 传输和 旧版视觉最大值 不补偿 浅色背景高能核心 Source-over DOM Add（近似） Plus-lighter",
-      "canvas": 3,
-      "elements": 651
     },
     "yangyunhe369-h5-game-plantsvszombies": {
       "id": "yangyunhe369-h5-game-plantsvszombies",
@@ -30271,48 +27959,6 @@
         ]
       }
     },
-    "far-beyond-dev-horizon": {
-      "id": "far-beyond-dev-horizon",
-      "url": "https://horizon.farbeyond.dev/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12T23:56:44.051Z",
-      "pass": false,
-      "reasons": [
-        "nearly empty: content covers 2% of the frame",
-        "no visible game"
-      ],
-      "coverage": 0.0208,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://horizon.farbeyond.dev/",
-      "title": "",
-      "loadMs": 2514,
-      "stable": true,
-      "screenshot": ".quality/shots/far-beyond-dev-horizon.png",
-      "score": 39,
-      "parts": {
-        "coverage": 0.0208,
-        "proof": 0,
-        "licence": 1,
-        "description": 1,
-        "popularity": 0.704647784102279,
-        "speed": 0.8
-      },
-      "motion": 0.0013,
-      "settleMs": 2700,
-      "ink": 0.0079,
-      "colours": 43,
-      "background": "#080808",
-      "textSample": "",
-      "canvas": 1,
-      "elements": 534
-    },
     "asdfjkl-jfxchess": {
       "id": "asdfjkl-jfxchess",
       "url": "https://asdfjkl.github.io/jfxchess/",
@@ -30619,51 +28265,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: not a game: static page (no canvas, nothing moved, no reaction to input)"
-        ]
-      }
-    },
-    "tmpstpdwn-ctetris": {
-      "id": "tmpstpdwn-ctetris",
-      "url": "https://tmpstpdwn.github.io/cTetris/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: not a game: nothing moved (0.00% changed in one second, 0.00% after input, no canvas reaction)"
-      ],
-      "coverage": 1.0,
-      "visible": false,
-      "consoleErrors": [
-        "pageerror: Cannot read properties of undefined (reading 'bindTexture')"
-      ],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://tmpstpdwn.github.io/cTetris/",
-      "title": "CTetris",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "not a game: nothing moved (0.00% changed in one second, 0.00% after input, no canvas reaction)",
-        "framing": "allowed",
-        "canvas": 1,
-        "canvas_ratio": 1,
-        "text_len": 31,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/tmpstpdwn-ctetris.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: not a game: nothing moved (0.00% changed in one second, 0.00% after input, no canvas reaction)"
         ]
       }
     },
@@ -32202,49 +29803,6 @@
         ]
       }
     },
-    "rezmike-2048": {
-      "id": "rezmike-2048",
-      "url": "https://rezmike.github.io/2048/",
-      "viewport": "1280x720",
-      "checked": "2026-12-13",
-      "pass": false,
-      "reasons": [
-        "hunt gate: not a game: nothing moved (0.00% changed in one second, 0.00% after input, no canvas reaction)"
-      ],
-      "coverage": 1.0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://rezmike.github.io/2048/",
-      "title": "2048 — RezMike",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "not a game: nothing moved (0.00% changed in one second, 0.00% after input, no canvas reaction)",
-        "framing": "allowed",
-        "canvas": 1,
-        "canvas_ratio": 1,
-        "text_len": 1258,
-        "checked_at": "2026-12-13",
-        "screenshot": "data/shots/rezmike-2048.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: not a game: nothing moved (0.00% changed in one second, 0.00% after input, no canvas reaction)"
-        ]
-      }
-    },
     "roboflow-blackjack-basic-strategy": {
       "id": "roboflow-blackjack-basic-strategy",
       "url": "https://roboflow.github.io/blackjack-basic-strategy/",
@@ -32870,92 +30428,6 @@
         ]
       }
     },
-    "marshalljdem-superctf": {
-      "id": "marshalljdem-superctf",
-      "url": "https://superctf.com",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: page did not settle inside 60s (runaway script or endless loading)"
-      ],
-      "coverage": 0.0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://superctf.com",
-      "title": "SuperCTF",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "page did not settle inside 60s (runaway script or endless loading)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": null,
-        "text_len": null,
-        "checked_at": "2026-12-12",
-        "screenshot": null
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: page did not settle inside 60s (runaway script or endless loading)"
-        ]
-      }
-    },
-    "hoangsonww-flappy-bird-game": {
-      "id": "hoangsonww-flappy-bird-game",
-      "url": "https://hoangsonww.github.io/Flappy-Bird-Game/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: not a game: no score, turn, player, lives or moves label before the click"
-      ],
-      "coverage": 0.024,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://hoangsonww.github.io/Flappy-Bird-Game/",
-      "title": "Flappy Bird — hoangsonww",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "not a game: no score, turn, player, lives or moves label before the click",
-        "framing": "allowed",
-        "canvas": 0,
-        "canvas_ratio": 0.193,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/hoangsonww-flappy-bird-game.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 31.2% of the frame (under the 40% bar)"
-        ]
-      }
-    },
     "singingrivulet-smoothly": {
       "id": "singingrivulet-smoothly",
       "url": "https://singingrivulet.github.io/Smoothly/",
@@ -33189,49 +30661,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: not a game: static page (no canvas, nothing moved, no reaction to input)"
-        ]
-      }
-    },
-    "braedonsaunders-voidstrike": {
-      "id": "braedonsaunders-voidstrike",
-      "url": "https://voidstrike-five.vercel.app",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: load failed: cdpSession.send: Protocol error (Page.captureScreenshot): Internal error"
-      ],
-      "coverage": 0.0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://voidstrike-five.vercel.app",
-      "title": "Voidstrike",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "load failed: cdpSession.send: Protocol error (Page.captureScreenshot): Internal error",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": null,
-        "text_len": null,
-        "checked_at": "2026-12-12",
-        "screenshot": null
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: load failed: cdpSession.send: Protocol error (Page.captureScreenshot): Internal error"
         ]
       }
     },
@@ -33627,49 +31056,6 @@
       "previous": {
         "pass": true,
         "reasons": []
-      }
-    },
-    "sheng-neo-ra2-web": {
-      "id": "sheng-neo-ra2-web",
-      "url": "https://peaceful-wave-530.fly.dev",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: not a game: no score, turn, start control or board state that changed"
-      ],
-      "coverage": 1.0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://peaceful-wave-530.fly.dev",
-      "title": "Ra2 Web",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "not a game: no score, turn, start control or board state that changed",
-        "framing": "allowed",
-        "canvas": 1,
-        "canvas_ratio": 1,
-        "text_len": 600,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/sheng-neo-ra2-web.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 38.7% of the frame (under the 40% bar)"
-        ]
       }
     },
     "ishaansh06-blockninja": {
@@ -34088,52 +31474,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: not a game: nothing moved (0.00% changed in one second, 0.00% after input, no canvas reaction)"
-        ]
-      }
-    },
-    "vagabond-k-vegraris": {
-      "id": "vagabond-k-vegraris",
-      "url": "https://vagabond-k.github.io/VegrarisDemo/",
-      "viewport": "1280x720",
-      "checked": "2026-12-13",
-      "pass": false,
-      "reasons": [
-        "hunt gate: not a game: static page (no canvas, nothing moved, no reaction to input)"
-      ],
-      "coverage": 0.227,
-      "visible": false,
-      "consoleErrors": [
-        "Failed to load resource: the server responded with a status of 404 ()",
-        "Failed to load resource: the server responded with a status of 404 ()"
-      ],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://vagabond-k.github.io/VegrarisDemo/",
-      "title": "VEGRARIS",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "not a game: static page (no canvas, nothing moved, no reaction to input)",
-        "framing": "allowed",
-        "canvas": 0,
-        "canvas_ratio": 0,
-        "text_len": 172,
-        "checked_at": "2026-12-13",
-        "screenshot": "data/shots/vagabond-k-vegraris.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: not a game: static page (no canvas, nothing moved, no reaction to input)"
         ]
       }
     },
@@ -34774,49 +32114,6 @@
         ]
       }
     },
-    "zernie-typescript-redux-card-game": {
-      "id": "zernie-typescript-redux-card-game",
-      "url": "https://zernie.github.io/typescript-redux-card-game/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: not a game: static page (no canvas, nothing moved, no reaction to input)"
-      ],
-      "coverage": 0.183,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://zernie.github.io/typescript-redux-card-game/",
-      "title": "Typescript Redux Card",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "not a game: static page (no canvas, nothing moved, no reaction to input)",
-        "framing": "allowed",
-        "canvas": 0,
-        "canvas_ratio": 0,
-        "text_len": 1779,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/zernie-typescript-redux-card-game.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: not a game: static page (no canvas, nothing moved, no reaction to input)"
-        ]
-      }
-    },
     "vuengine-capitan-sevilla-3d": {
       "id": "vuengine-capitan-sevilla-3d",
       "url": "https://www.virtual-boy.com/homebrew/capitan-sevilla-3d/",
@@ -35110,49 +32407,6 @@
       "canvas": 0,
       "elements": 58
     },
-    "pr0mming-towerhanoi": {
-      "id": "pr0mming-towerhanoi",
-      "url": "https://towerhanoi.pr0mming.dev",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: not a game: no board or grid (1 clickable cells, 0 tables, canvas 66%)"
-      ],
-      "coverage": 0.664,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://towerhanoi.pr0mming.dev",
-      "title": "TowerHanoi",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "not a game: no board or grid (1 clickable cells, 0 tables, canvas 66%)",
-        "framing": "allowed",
-        "canvas": 1,
-        "canvas_ratio": 0.664,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/pr0mming-towerhanoi.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 10.3% of the frame (under the 40% bar)"
-        ]
-      }
-    },
     "basemax-audiovisualizerjs": {
       "id": "basemax-audiovisualizerjs",
       "url": "https://basemax.github.io/AudioVisualizerJS/",
@@ -35190,52 +32444,6 @@
       "previous": {
         "pass": true,
         "reasons": []
-      }
-    },
-    "andre-la-baixada-game-jam-game": {
-      "id": "andre-la-baixada-game-jam-game",
-      "url": "https://andre-la.github.io/baixada-game-jam-game/index.html",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: not a game: no board or grid (1 clickable cells, 0 tables, canvas 52%)"
-      ],
-      "coverage": 0.521,
-      "visible": false,
-      "consoleErrors": [
-        "exception thrown: SecurityError: Failed to execute 'getGamepads' on 'Navigator': Access to the feature \"gamepad\" is disallowed by permissions policy.,SecurityEr",
-        "pageerror: Failed to execute 'getGamepads' on 'Navigator': Access to the feature \"gamepad\" is disallowed by permissions policy."
-      ],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://andre-la.github.io/baixada-game-jam-game/index.html",
-      "title": "Baixada Game Jam",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "not a game: no board or grid (1 clickable cells, 0 tables, canvas 52%)",
-        "framing": "allowed",
-        "canvas": 1,
-        "canvas_ratio": 0.521,
-        "text_len": 1923,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/andre-la-baixada-game-jam-game.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: not a game: nothing moved (0.00% changed in one second, 0.00% after input, no canvas reaction)"
-        ]
       }
     },
     "bocaletto-luca-cluedo-multiplayer": {
@@ -35508,49 +32716,6 @@
       "previous": {
         "pass": true,
         "reasons": []
-      }
-    },
-    "zephyrstudio-zephyrjs": {
-      "id": "zephyrstudio-zephyrjs",
-      "url": "https://zephyrjs.pages.dev/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: not a game: static page (no canvas, nothing moved, no reaction to input)"
-      ],
-      "coverage": 0.218,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://zephyrjs.pages.dev/",
-      "title": "ZephyrJS",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "not a game: static page (no canvas, nothing moved, no reaction to input)",
-        "framing": "allowed",
-        "canvas": 0,
-        "canvas_ratio": 0,
-        "text_len": 3547,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/zephyrstudio-zephyrjs.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: not a game: static page (no canvas, nothing moved, no reaction to input)"
-        ]
       }
     },
     "bocaletto-luca-arkanoid": {
@@ -36089,49 +33254,6 @@
         ]
       }
     },
-    "dev-tanay-tower-bloxx": {
-      "id": "dev-tanay-tower-bloxx",
-      "url": "https://dev-tanay.github.io/Tower-Bloxx/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: page did not settle inside 60s (runaway script or endless loading)"
-      ],
-      "coverage": 0.0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://dev-tanay.github.io/Tower-Bloxx/",
-      "title": "Tower Bloxx",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "page did not settle inside 60s (runaway script or endless loading)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": null,
-        "text_len": null,
-        "checked_at": "2026-12-12",
-        "screenshot": null
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: page did not settle inside 60s (runaway script or endless loading)"
-        ]
-      }
-    },
     "djzmo-triple-triad": {
       "id": "djzmo-triple-triad",
       "url": "https://djzmo.github.io/triple-triad/",
@@ -36641,49 +33763,6 @@
         "text_len": 4785,
         "checked_at": "2026-12-12",
         "screenshot": "data/shots/donovan-ratefison-tadidy.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: not a game: static page (no canvas, nothing moved, no reaction to input)"
-        ]
-      }
-    },
-    "amiryuv-tic-tac-toe-react-redux": {
-      "id": "amiryuv-tic-tac-toe-react-redux",
-      "url": "https://amiryuv.github.io/tic-tac-toe-react-redux/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: not a game: static page (no canvas, nothing moved, no reaction to input)"
-      ],
-      "coverage": 0.37,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://amiryuv.github.io/tic-tac-toe-react-redux/",
-      "title": "Tic Tac Toe React Redux",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "not a game: static page (no canvas, nothing moved, no reaction to input)",
-        "framing": "allowed",
-        "canvas": 0,
-        "canvas_ratio": 0,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/amiryuv-tic-tac-toe-react-redux.jpg"
       },
       "previous": {
         "pass": false,
@@ -38441,49 +35520,6 @@
         ]
       }
     },
-    "cursedprograms-cursed-snake": {
-      "id": "cursedprograms-cursed-snake",
-      "url": "https://cursedprograms.github.io/cursed-snake/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: not a game: static page (no canvas, nothing moved, no reaction to input)"
-      ],
-      "coverage": 0.245,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://cursedprograms.github.io/cursed-snake/",
-      "title": "Cursed Snake",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "not a game: static page (no canvas, nothing moved, no reaction to input)",
-        "framing": "allowed",
-        "canvas": 0,
-        "canvas_ratio": 0,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/cursedprograms-cursed-snake.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: not a game: static page (no canvas, nothing moved, no reaction to input)"
-        ]
-      }
-    },
     "mabdelaal86-djambi": {
       "id": "mabdelaal86-djambi",
       "url": "https://mabdelaal86.github.io/djambi/",
@@ -38612,51 +35648,6 @@
       "canvas": 0,
       "elements": 152
     },
-    "jafnee-generic-space-shooter": {
-      "id": "jafnee-generic-space-shooter",
-      "url": "https://jafnee.github.io/Generic-Space-Shooter/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: not a game: error or information page (\"Generic Space Shooter\")"
-      ],
-      "coverage": 0.543,
-      "visible": false,
-      "consoleErrors": [
-        "pageerror: Cannot read properties of null (reading 'canvas')"
-      ],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://jafnee.github.io/Generic-Space-Shooter/",
-      "title": "Generic Space Shooter",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "not a game: error or information page (\"Generic Space Shooter\")",
-        "framing": "allowed",
-        "canvas": 1,
-        "canvas_ratio": 0.543,
-        "text_len": 77,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/jafnee-generic-space-shooter.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: not a game: error or information page (\"Generic Space Shooter\")"
-        ]
-      }
-    },
     "qwiri-gyf": {
       "id": "qwiri-gyf",
       "url": "https://qwiri.github.io/GYF/",
@@ -38737,49 +35728,6 @@
       "previous": {
         "pass": true,
         "reasons": []
-      }
-    },
-    "luiscleto-minebender": {
-      "id": "luiscleto-minebender",
-      "url": "https://luiscleto.github.io/minebender/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: not a game: no score, turn, player, lives or moves label before the click"
-      ],
-      "coverage": 0.023,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://luiscleto.github.io/minebender/",
-      "title": "Minebender",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "not a game: no score, turn, player, lives or moves label before the click",
-        "framing": "allowed",
-        "canvas": 0,
-        "canvas_ratio": 0,
-        "text_len": 4000,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/luiscleto-minebender.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: not a game: nothing moved (0.00% changed in one second, 0.00% after input, no canvas reaction)"
-        ]
       }
     },
     "niravcodes-octopus-game-js": {
@@ -38952,49 +35900,6 @@
       "previous": {
         "pass": true,
         "reasons": []
-      }
-    },
-    "saganaki22-plinksy": {
-      "id": "saganaki22-plinksy",
-      "url": "https://drbaph.is-a.dev/Plinksy/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: not a game: no score, turn, player, lives or moves label before the click"
-      ],
-      "coverage": 0.012,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://drbaph.is-a.dev/Plinksy/",
-      "title": "Plinksy",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "not a game: no score, turn, player, lives or moves label before the click",
-        "framing": "allowed",
-        "canvas": 0,
-        "canvas_ratio": 0,
-        "text_len": 4000,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/saganaki22-plinksy.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: not a game: nothing moved (0.00% changed in one second, 0.00% after input, no canvas reaction)"
-        ]
       }
     },
     "ljoboy-puzzle": {
@@ -39279,49 +36184,6 @@
         ]
       }
     },
-    "lzaquine-stranger-things-jump-the-game": {
-      "id": "lzaquine-stranger-things-jump-the-game",
-      "url": "https://lzaquine.github.io/Stranger-Things-Jump-The-Game/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: not a game: nothing moved (0.00% changed in one second, 0.00% after input, no canvas reaction)"
-      ],
-      "coverage": 0.638,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://lzaquine.github.io/Stranger-Things-Jump-The-Game/",
-      "title": "Stranger Things Jump The",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "not a game: nothing moved (0.00% changed in one second, 0.00% after input, no canvas reaction)",
-        "framing": "allowed",
-        "canvas": 1,
-        "canvas_ratio": 0.312,
-        "text_len": 322,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/lzaquine-stranger-things-jump-the-game.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: not a game: nothing moved (0.00% changed in one second, 0.00% after input, no canvas reaction)"
-        ]
-      }
-    },
     "joyrider3774-znax": {
       "id": "joyrider3774-znax",
       "url": "https://joyrider3774.github.io/Znax/",
@@ -39364,49 +36226,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: not a game: nothing moved (0.00% changed in one second, 0.00% after input, no canvas reaction)"
-        ]
-      }
-    },
-    "jellytech3438-2022-flutter-puzzle-hack": {
-      "id": "jellytech3438-2022-flutter-puzzle-hack",
-      "url": "https://flutter-puzzle-hack-fdeeb.web.app/#/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: page did not settle inside 60s (runaway script or endless loading)"
-      ],
-      "coverage": 0.0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://flutter-puzzle-hack-fdeeb.web.app/#/",
-      "title": "2022 Flutter Puzzle Hack",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "page did not settle inside 60s (runaway script or endless loading)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": null,
-        "text_len": null,
-        "checked_at": "2026-12-12",
-        "screenshot": null
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: page did not settle inside 60s (runaway script or endless loading)"
         ]
       }
     },
@@ -40247,49 +37066,6 @@
         "reasons": []
       }
     },
-    "vik-ma-pathfinding-race": {
-      "id": "vik-ma-pathfinding-race",
-      "url": "https://vik-ma.github.io/pathfinding-race/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: not a game: no score, turn, player, lives or moves label before the click"
-      ],
-      "coverage": 0.089,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://vik-ma.github.io/pathfinding-race/",
-      "title": "Pathfinding Race",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "not a game: no score, turn, player, lives or moves label before the click",
-        "framing": "allowed",
-        "canvas": 0,
-        "canvas_ratio": 0,
-        "text_len": 1148,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/vik-ma-pathfinding-race.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: not a game: nothing moved (0.00% changed in one second, 0.00% after input, no canvas reaction)"
-        ]
-      }
-    },
     "okrohan-phaser3-boink": {
       "id": "okrohan-phaser3-boink",
       "url": "https://oknagisa.github.io/boink/",
@@ -41075,49 +37851,6 @@
         "reasons": []
       }
     },
-    "nenadalm-backgammon": {
-      "id": "nenadalm-backgammon",
-      "url": "https://nenadalm.github.io/backgammon/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: not a game: static page (no canvas, nothing moved, no reaction to input)"
-      ],
-      "coverage": 0.531,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://nenadalm.github.io/backgammon/",
-      "title": "Backgammon — nenadalm",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "not a game: static page (no canvas, nothing moved, no reaction to input)",
-        "framing": "allowed",
-        "canvas": 0,
-        "canvas_ratio": 0,
-        "text_len": 75,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/nenadalm-backgammon.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: not a game: static page (no canvas, nothing moved, no reaction to input)"
-        ]
-      }
-    },
     "antoninprazsky-bs3d": {
       "id": "antoninprazsky-bs3d",
       "url": "https://bs3d.winphonew.eu",
@@ -41769,92 +38502,6 @@
         ]
       }
     },
-    "taowenlin-earthdefense": {
-      "id": "taowenlin-earthdefense",
-      "url": "https://taowenlin.github.io/EarthDefense/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: page did not settle inside 60s (runaway script or endless loading)"
-      ],
-      "coverage": 0.0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://taowenlin.github.io/EarthDefense/",
-      "title": "EarthDefense",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "page did not settle inside 60s (runaway script or endless loading)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": null,
-        "text_len": null,
-        "checked_at": "2026-12-12",
-        "screenshot": null
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: page did not settle inside 60s (runaway script or endless loading)"
-        ]
-      }
-    },
-    "jeremyckahn-farmhand-shuffle": {
-      "id": "jeremyckahn-farmhand-shuffle",
-      "url": "https://farmhand-shuffle.vercel.app/match/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: not a game: no score, turn, player, lives or moves label before the click"
-      ],
-      "coverage": 0.166,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://farmhand-shuffle.vercel.app/match/",
-      "title": "Farmhand Shuffle",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "not a game: no score, turn, player, lives or moves label before the click",
-        "framing": "allowed",
-        "canvas": 0,
-        "canvas_ratio": 0,
-        "text_len": 2926,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/jeremyckahn-farmhand-shuffle.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: not a game: nothing moved (0.01% changed in one second, 0.08% after input, no canvas reaction)"
-        ]
-      }
-    },
     "soturine-fazenda-inteligente-cbr": {
       "id": "soturine-fazenda-inteligente-cbr",
       "url": "https://soturine.github.io/fazenda-inteligente-cbr/",
@@ -42024,49 +38671,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: content covered 19.8% of the frame (under the 40% bar)"
-        ]
-      }
-    },
-    "0thernes-glidiebirdie": {
-      "id": "0thernes-glidiebirdie",
-      "url": "https://0thernes.github.io/glidiebirdie/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: not a game: no score, turn, player, lives or moves label before the click"
-      ],
-      "coverage": 0.002,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://0thernes.github.io/glidiebirdie/",
-      "title": "Glidiebirdie",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "not a game: no score, turn, player, lives or moves label before the click",
-        "framing": "allowed",
-        "canvas": 0,
-        "canvas_ratio": 0.206,
-        "text_len": 3211,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/0thernes-glidiebirdie.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 20.6% of the frame (under the 40% bar)"
         ]
       }
     },
@@ -42297,98 +38901,6 @@
         "reasons": []
       }
     },
-    "erickpetru-js13k-jewelsback": {
-      "id": "erickpetru-js13k-jewelsback",
-      "url": "https://erickpetru.github.io/js13k-jewelsback/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: not a game: no score, turn, player, lives or moves label before the click"
-      ],
-      "coverage": 1.0,
-      "visible": false,
-      "consoleErrors": [
-        "Failed to load resource: the server responded with a status of 404 ()",
-        "Failed to load resource: the server responded with a status of 404 ()",
-        "Failed to load resource: the server responded with a status of 404 ()",
-        "Failed to load resource: the server responded with a status of 404 ()",
-        "Failed to load resource: the server responded with a status of 404 ()"
-      ],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://erickpetru.github.io/js13k-jewelsback/",
-      "title": "Js13k Jewelsback",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "not a game: no score, turn, player, lives or moves label before the click",
-        "framing": "allowed",
-        "canvas": 0,
-        "canvas_ratio": 0,
-        "text_len": 4000,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/erickpetru-js13k-jewelsback.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 23% of the frame (under the 40% bar)"
-        ]
-      }
-    },
-    "leidzhang-jsxiangqi": {
-      "id": "leidzhang-jsxiangqi",
-      "url": "https://leidzhang.github.io/JSXiangqi/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: not a game: nothing changed after a click on the board (0.00% of pixels)"
-      ],
-      "coverage": 0.0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://leidzhang.github.io/JSXiangqi/",
-      "title": "JSXiangqi",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "not a game: nothing changed after a click on the board (0.00% of pixels)",
-        "framing": "allowed",
-        "canvas": 0,
-        "canvas_ratio": 0,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/leidzhang-jsxiangqi.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: not a game: nothing moved (0.00% changed in one second, 0.00% after input, no canvas reaction)"
-        ]
-      }
-    },
     "chengr4-jungo-web": {
       "id": "chengr4-jungo-web",
       "url": "https://chengr4.github.io/jungo-web/",
@@ -42554,49 +39066,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: not a game: static page (no canvas, nothing moved, no reaction to input)"
-        ]
-      }
-    },
-    "caciniep-mathconnect": {
-      "id": "caciniep-mathconnect",
-      "url": "https://caciniep.github.io/MathConnect/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: not a game: nothing moved (0.04% changed in one second, 0.02% after input, no canvas reaction)"
-      ],
-      "coverage": 1.0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://caciniep.github.io/MathConnect/",
-      "title": "MathConnect",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "not a game: nothing moved (0.04% changed in one second, 0.02% after input, no canvas reaction)",
-        "framing": "allowed",
-        "canvas": 1,
-        "canvas_ratio": 1,
-        "text_len": 170,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/caciniep-mathconnect.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: not a game: nothing moved (0.04% changed in one second, 0.02% after input, no canvas reaction)"
         ]
       }
     },
@@ -43729,49 +40198,6 @@
       "previous": {
         "pass": true,
         "reasons": []
-      }
-    },
-    "1379475267-svg-string-blade": {
-      "id": "1379475267-svg-string-blade",
-      "url": "https://stringblade.netlify.app",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 25.5% of the frame (under the 40% bar)"
-      ],
-      "coverage": 0.255,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://stringblade.netlify.app",
-      "title": "String Blade",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 25.5% of the frame (under the 40% bar)",
-        "framing": "allowed",
-        "canvas": 1,
-        "canvas_ratio": 0.255,
-        "text_len": 485,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/1379475267-svg-string-blade.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 25.5% of the frame (under the 40% bar)"
-        ]
       }
     },
     "iliagrigorevdev-tangram": {
