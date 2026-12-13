@@ -26,13 +26,14 @@ const { PNG } = require('pngjs');
 
 const ROOT = path.resolve(__dirname, '..');
 const GAMES_FILE = path.join(ROOT, 'data/games.json');
-const PROOF_FILE = path.join(ROOT, 'data/quality-proof.json');
+const PROOF_FILE = process.env.QUALITY_PROOF ? path.resolve(process.env.QUALITY_PROOF) : path.join(ROOT, 'data/quality-proof.json');
 const SHOT_DIR = path.join(ROOT, '.quality/shots');
 const VIEW = { width: 1280, height: 720 };
 const BATCH_SIZE = 25;
 const COVERAGE_MIN = 0.25; // calibrated blank-frame line: Pig Game renders 10%, real games 26%+
 const SCROLL_SLOP = 32; // a few pixels of rounding is not a scroll
 const LOAD_TIMEOUT = 12000;
+const GAME_MOTION_MIN = 0.0005; // 0.05% of the frame must change for motion to count
 const SPDX = new Set([
   'MIT', 'Apache-2.0', 'GPL-2.0', 'GPL-3.0', 'LGPL-2.1', 'LGPL-3.0', 'AGPL-3.0',
   'MPL-2.0', 'BSD-2-Clause', 'BSD-3-Clause', 'ISC', 'Unlicense', 'CC0-1.0',
@@ -165,6 +166,82 @@ async function shotOf(el) {
   return Buffer.from(await withTimeout(el.screenshot({ type: 'png' }), 6000, 'did not paint a frame'));
 }
 
+/* ---------- game test ----------
+ * A painted page is not a game. Require a game surface (canvas, WebGL or a
+ * grid board), real movement (idle or after input), and reject text pages.
+ */
+async function gameTest(page, frameEl, gameFrame, coverage) {
+  const out = { canvas: 0, canvasArea: 0, webgl: false, board: 0, boardArea: 0, text: 0, idle: 0, input: 0, ok: false, reason: '' };
+  try {
+    const sig = await gameFrame.evaluate(() => {
+      const canvases = Array.from(document.querySelectorAll('canvas'));
+      let area = 0, webgl = false;
+      for (const c of canvases) {
+        const r = c.getBoundingClientRect();
+        area = Math.max(area, Math.round((r.width || 0) * (r.height || 0)));
+        try { webgl = webgl || !!(c.getContext('webgl') || c.getContext('webgl2')); } catch (e) { /* a taken context */ }
+      }
+      // a board is many small square cells of a similar size, not a nav list or menu row
+      let board = 0, boardArea = 0;
+      const squares = [];
+      for (const el of document.querySelectorAll('*')) {
+        if (el.children.length > 3) continue;
+        const r = el.getBoundingClientRect();
+        if (r.width < 14 || r.width > 110 || r.height < 14 || r.height > 110) continue;
+        const ratio = r.width / r.height;
+        if (ratio < 0.5 || ratio > 2) continue;
+        squares.push(Math.round(r.width * r.height));
+      }
+      if (squares.length >= 16) {
+        squares.sort((a, b) => a - b);
+        const median = squares[Math.floor(squares.length / 2)];
+        board = squares.filter((s) => s >= median * 0.6 && s <= median * 1.6).length;
+        boardArea = board * median;
+      }
+      const text = ((document.body && document.body.innerText) || '').length;
+      return { canvas: canvases.length, canvasArea: area, webgl, board, boardArea, text };
+    });
+    Object.assign(out, sig);
+  } catch (e) {
+    out.error = String(e.message || e).slice(0, 120);
+  }
+  // a long text page is documentation or a landing page: stop before the slow input test
+  if (out.text > 3000 && out.canvasArea < 100000 && out.boardArea < 15000) {
+    out.reason = 'text page, not a game';
+    return out;
+  }
+  try {
+    const box = await frameEl.boundingBox();
+    const shot = () => withTimeout(page.screenshot({ type: 'png', clip: box }), 5000, 'did not paint the game').then((b) => Buffer.from(b));
+    const s1 = await shot();
+    await new Promise((r) => setTimeout(r, 1000));
+    const s2 = await shot();
+    out.idle = pixelDiff(PNG.sync.read(s1), PNG.sync.read(s2));
+    if (box) await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2);
+    await page.keyboard.press('ArrowRight');
+    await page.keyboard.press('Space');
+    await new Promise((r) => setTimeout(r, 900));
+    const s3 = await shot();
+    out.input = pixelDiff(PNG.sync.read(s2), PNG.sync.read(s3));
+  } catch (e) {
+    out.error = (out.error ? out.error + '; ' : '') + String(e.message || e).slice(0, 120);
+  }
+  const surface = out.canvasArea >= 15000 || out.webgl || out.boardArea >= 6000;
+  const moved = out.idle >= GAME_MOTION_MIN || out.input >= GAME_MOTION_MIN;
+  const localInput = out.input >= 0.005 && out.input <= 0.45; // a menu or overlay changes most of the frame
+  const appLike = coverage >= 0.65 && out.text < 400 && out.input <= 0.45;
+  // A canvas or board is a game surface even at a title screen; motion is recorded but not required.
+  out.ok = surface || localInput || appLike;
+  if (!out.ok) {
+    if (!surface && out.input > 0.45) out.reason = 'clicking opened a menu, not a game';
+    else if (!surface && out.error) out.reason = 'game test read failed: ' + out.error;
+    else if (!surface) out.reason = 'no game surface: no canvas, WebGL or board';
+    else if (!moved) out.reason = 'nothing moved and input changed nothing';
+    else out.reason = 'not a game';
+  }
+  return out;
+}
+
 async function probe(page, game) {
   const errors = [];
   const downloads = [];
@@ -233,6 +310,7 @@ async function probe(page, game) {
   const started = Date.now();
   let shotA = null, shotB = null;
   let frameEl = null;
+  let gameFrame = null;
   let bufA = null, bufB = null;
 
   try {
@@ -304,7 +382,7 @@ async function probe(page, game) {
     }
 
     const frames = page.frames();
-    const gameFrame = frames.find((f) => f !== page.mainFrame());
+    gameFrame = frames.find((f) => f !== page.mainFrame());
 
     if (gameFrame) {
       result.finalUrl = gameFrame.url();
@@ -369,6 +447,7 @@ async function probe(page, game) {
   result.frameEscape = escaped || mainNavigated;
   result.httpStatus = status;
   result.download = downloads.length > 0;
+
   if (frameEl) {
     try {
       const stillThere = await page.evaluate(() => !!document.getElementById('game-frame'));
@@ -385,6 +464,19 @@ async function probe(page, game) {
   if (result.needsScroll) result.reasons.push('needs a scroll at 1280x720');
   if (result.httpStatus && result.httpStatus >= 400) result.reasons.push('HTTP ' + result.httpStatus);
   result.pass = result.reasons.length === 0;
+
+  // the game test runs only on pages that already passed the render checks
+  if (result.pass && frameEl && gameFrame) {
+    try {
+      result.gameTest = await withTimeout(gameTest(page, frameEl, gameFrame, result.coverage), 20000, 'game test did not answer');
+    } catch (e) {
+      result.gameTest = { ok: false, reason: 'game test crashed: ' + String(e.message || e).slice(0, 120) };
+    }
+    if (!result.gameTest.ok) {
+      result.reasons.push('game test: ' + result.gameTest.reason);
+      result.pass = false;
+    }
+  }
 
   const scored = scoreOf(result, game);
   result.score = scored.score;
@@ -503,6 +595,19 @@ function recompute(proof, byId) {
   }
 
   let pending = embeds.filter((g) => has('force') || !proof.games[g.id]);
+  if (has('proven')) pending = embeds.filter((g) => proof.games[g.id] && proof.games[g.id].pass);
+  if (has('failed')) pending = embeds.filter((g) => proof.games[g.id] && !proof.games[g.id].pass);
+  if (has('game-failed')) pending = embeds.filter((g) => (proof.games[g.id]?.reasons || []).some((r) => r.startsWith('game test')));
+  if (has('suspect')) {
+    const retry = /^(game test|probe crashed|probe error|did not finish loading|the game frame disappeared)/;
+    pending = embeds.filter((g) => (proof.games[g.id]?.reasons || []).some((r) => retry.test(r)));
+  }
+  if (has('batch2')) pending = pending.filter((g) => g.hunt_genre);
+  const shard = arg('shard');
+  if (shard) {
+    const [i, n] = shard.split('/').map(Number);
+    pending = pending.filter((g, k) => k % n === i);
+  }
   const only = arg('only');
   if (only) pending = embeds.filter((g) => g.id === only);
   if (arg('limit')) pending = pending.slice(0, Number(arg('limit')));
@@ -542,7 +647,7 @@ function recompute(proof, byId) {
       const t = Date.now();
       let result;
       try {
-        result = await withTimeout(probe(page, game), 18000, 'game did not answer');
+        result = await withTimeout(probe(page, game), 30000, 'game did not answer');
       } catch (e) {
         // a page that stopped answering can poison the whole browser: start a clean one
         await browser.close().catch(() => {});

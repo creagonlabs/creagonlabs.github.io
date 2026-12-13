@@ -426,8 +426,12 @@ def game_page(game: dict, proof: dict) -> str:
         f'<a href="{esc(play_url)}" rel="noopener">Play at source</a>.</p>'
     )
     title = f"{name} — play open-source {genre.lower()} game in place | Playloop"
+    stars = game.get('stars')
+    star_badge = (f'<span class="badge" title="{stars} GitHub stars">{stars_label(stars)} stars</span>'
+                  if stars else '')
+    star_fact = f'<tr><td>Stars</td><td>{int(stars):,}</td></tr>' if stars else ''
     desc = (f"Play {name} inside the page. An open-source {genre.lower()} game by {author}. "
-            f"{licence} licence, {game.get('stars') or 0} stars, source on GitHub.")
+            f"{licence} licence" + (f", {stars} stars" if stars else '') + ", source on GitHub.")
     main = f"""<main id="main">
 <div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb">
@@ -446,7 +450,7 @@ def game_page(game: dict, proof: dict) -> str:
       <span class="badge" title="Licence">{esc(licence)}</span>
       <span class="badge">HTML5</span>
       {badge}
-      <span class="badge" title="{game.get('stars') or 0} GitHub stars">{stars_label(game.get('stars'))} stars</span>
+      {star_badge}
       <button class="save-line" type="button" data-save="{esc(gid)}" aria-pressed="false">
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg><span>Save</span>
       </button>
@@ -496,7 +500,7 @@ def game_page(game: dict, proof: dict) -> str:
           <tr><td>Controls</td><td>Keyboard, Mouse</td></tr>
           <tr><td>Genre</td><td>{esc(genre)}</td></tr>
           <tr><td>Platform</td><td>HTML5</td></tr>
-          <tr><td>Stars</td><td>{int(game.get('stars') or 0):,}</td></tr>
+          {star_fact}
         </tbody>
       </table></div>
       <p class="small" style="margin-top:24px"><a href="../all.html">Back to all games</a></p>
