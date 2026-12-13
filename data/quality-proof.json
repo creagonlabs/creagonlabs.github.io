@@ -152839,51 +152839,6 @@
         ]
       }
     },
-    "AdsGames--brick-breaker-js": {
-      "id": "AdsGames--brick-breaker-js",
-      "url": "https://www.adsgames.net/games/brickbreaker/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: frame could not be read: Error: frame.evaluate: Target crashed "
-      ],
-      "coverage": 0.0,
-      "visible": false,
-      "consoleErrors": [
-        "screenshot: Error: cdpSession.send: Protocol error (Page.captureScreenshot): Internal error"
-      ],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://www.adsgames.net/games/brickbreaker/",
-      "title": "Brick Breaker — AdsGames",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "frame could not be read: Error: frame.evaluate: Target crashed ",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": null,
-        "text_len": null,
-        "checked_at": "2026-12-12",
-        "screenshot": null
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: frame could not be read: Error: frame.evaluate: Target crashed "
-        ]
-      }
-    },
     "bdaenen--phaser-3-prototypes": {
       "id": "bdaenen--phaser-3-prototypes",
       "url": "https://bdaenen.github.io/phaser-3-prototypes/",
@@ -152924,51 +152879,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: text page, no game drawn (no canvas, 0% of pixels drawn)"
-        ]
-      }
-    },
-    "orlovmyk--phaser-multiplayer-game": {
-      "id": "orlovmyk--phaser-multiplayer-game",
-      "url": "https://orlovmyk.github.io/phaser-multiplayer-game/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 34.7% of the frame (under the 60% bar) and the page showed no text"
-      ],
-      "coverage": 0.347,
-      "visible": false,
-      "consoleErrors": [
-        "pageerror: Failed to execute 'getImageData' on 'CanvasRenderingContext2D': The source width is 0."
-      ],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://orlovmyk.github.io/phaser-multiplayer-game/",
-      "title": "Phaser Multiplayer",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 34.7% of the frame (under the 60% bar) and the page showed no text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.347,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/orlovmyk-phaser-multiplayer-game.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 34.7% of the frame (under the 60% bar) and the page showed no text"
         ]
       }
     },
@@ -153728,51 +153638,6 @@
         ]
       }
     },
-    "escalopa--dragon-city": {
-      "id": "escalopa--dragon-city",
-      "url": "https://dragon-city-omega.vercel.app",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: text page, no game drawn (no canvas, 5.4% of pixels drawn)"
-      ],
-      "coverage": 0.122,
-      "visible": false,
-      "consoleErrors": [
-        "Error\nThe following features required to run Godot projects on the Web are missing:\nSecure Context - Check web server configuration (use HTTPS)"
-      ],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://dragon-city-omega.vercel.app",
-      "title": "Dragon City",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "text page, no game drawn (no canvas, 5.4% of pixels drawn)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.049,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/escalopa-dragon-city.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: text page, no game drawn (no canvas, 5.4% of pixels drawn)"
-        ]
-      }
-    },
     "tkers--grind": {
       "id": "tkers--grind",
       "url": "https://tkers.github.io/grind/",
@@ -154204,49 +154069,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: text page, no game drawn (no canvas, 4.9% of pixels drawn)"
-        ]
-      }
-    },
-    "ducthang-vu--memory---game": {
-      "id": "ducthang-vu--memory---game",
-      "url": "https://ducthang-vu.github.io/memory---game/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: text page, no game drawn (no canvas, 0.8% of pixels drawn)"
-      ],
-      "coverage": 0.008,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://ducthang-vu.github.io/memory---game/",
-      "title": "Memory — ducthang-vu",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "text page, no game drawn (no canvas, 0.8% of pixels drawn)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/ducthang-vu-memory-game.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: text page, no game drawn (no canvas, 0.8% of pixels drawn)"
         ]
       }
     },
@@ -154865,49 +154687,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: text page, no game drawn (no canvas, 0% of pixels drawn)"
-        ]
-      }
-    },
-    "rusheng-world--nonogram-online": {
-      "id": "rusheng-world--nonogram-online",
-      "url": "https://rusheng-world.github.io/nonogram-online/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: text page, no game drawn (no canvas, 1.6% of pixels drawn)"
-      ],
-      "coverage": 0.016,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://rusheng-world.github.io/nonogram-online/",
-      "title": "Nonogram Online",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "text page, no game drawn (no canvas, 1.6% of pixels drawn)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0,
-        "text_len": 817,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/rusheng-world-nonogram-online.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: text page, no game drawn (no canvas, 1.6% of pixels drawn)"
         ]
       }
     },
@@ -155614,49 +155393,6 @@
         ]
       }
     },
-    "Sabyasachi-Seal--ChromeDinoGame": {
-      "id": "Sabyasachi-Seal--ChromeDinoGame",
-      "url": "https://sabyasachi-seal.github.io/ChromeDinoGame/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 9.8% of the frame (under the 60% bar) and the page showed little text"
-      ],
-      "coverage": 0.098,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://sabyasachi-seal.github.io/ChromeDinoGame/",
-      "title": "ChromeDinoGame",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 9.8% of the frame (under the 60% bar) and the page showed little text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.098,
-        "text_len": 173,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/sabyasachi-seal-chromedinogame.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 9.8% of the frame (under the 60% bar) and the page showed little text"
-        ]
-      }
-    },
     "joeseesun--ai-fushengji": {
       "id": "joeseesun--ai-fushengji",
       "url": "https://fusheng.qiaomu.ai/",
@@ -156087,49 +155823,6 @@
         ]
       }
     },
-    "reinhard-z--vision-jev": {
-      "id": "reinhard-z--vision-jev",
-      "url": "https://drive.mrza.ch/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 39.3% of the frame (under the 40% bar)"
-      ],
-      "coverage": 0.393,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://drive.mrza.ch/",
-      "title": "Vision Jev",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 39.3% of the frame (under the 40% bar)",
-        "framing": "allowed",
-        "canvas": 1,
-        "canvas_ratio": 0.309,
-        "text_len": 504,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/reinhard-z-vision-jev.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 39.3% of the frame (under the 40% bar)"
-        ]
-      }
-    },
     "Xenira--enigma": {
       "id": "Xenira--enigma",
       "url": "https://raw.githack.com/Xenira/enigma/master/enigma-frontend/src/index.html",
@@ -156256,49 +155949,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: text page, no game drawn (no canvas, 6.2% of pixels drawn)"
-        ]
-      }
-    },
-    "igbanam--tick-tack-tohh": {
-      "id": "igbanam--tick-tack-tohh",
-      "url": "https://tick-tack-tohh.pages.dev/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: page did not settle inside 60s (runaway script or endless loading)"
-      ],
-      "coverage": 0.0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://tick-tack-tohh.pages.dev/",
-      "title": "Tick Tack Tohh",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "page did not settle inside 60s (runaway script or endless loading)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": null,
-        "text_len": null,
-        "checked_at": "2026-12-12",
-        "screenshot": null
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: page did not settle inside 60s (runaway script or endless loading)"
         ]
       }
     },
@@ -158693,221 +158343,6 @@
         ]
       }
     },
-    "RolandoAndrade--snake": {
-      "id": "RolandoAndrade--snake",
-      "url": "https://rolandoandrade.github.io/snake/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 17.4% of the frame (under the 60% bar) and the page showed no text"
-      ],
-      "coverage": 0.174,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://rolandoandrade.github.io/snake/",
-      "title": "Snake — RolandoAndrade",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 17.4% of the frame (under the 60% bar) and the page showed no text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.174,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/rolandoandrade-snake.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 17.4% of the frame (under the 60% bar) and the page showed no text"
-        ]
-      }
-    },
-    "simondiep--sliding-robots": {
-      "id": "simondiep--sliding-robots",
-      "url": "https://simondiep.github.io/sliding-robots/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 44.4% of the frame (under the 60% bar) and the page showed little text"
-      ],
-      "coverage": 0.444,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://simondiep.github.io/sliding-robots/",
-      "title": "Sliding Robots",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 44.4% of the frame (under the 60% bar) and the page showed little text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.444,
-        "text_len": 262,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/simondiep-sliding-robots.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 44.4% of the frame (under the 60% bar) and the page showed little text"
-        ]
-      }
-    },
-    "AlbertoBarrago--mario-murru-game": {
-      "id": "AlbertoBarrago--mario-murru-game",
-      "url": "https://mario-murru-the-game.netlify.app/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 42.8% of the frame (under the 60% bar) and the page showed no text"
-      ],
-      "coverage": 0.428,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://mario-murru-the-game.netlify.app/",
-      "title": "Mario Murru",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 42.8% of the frame (under the 60% bar) and the page showed no text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.428,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/albertobarrago-mario-murru-game.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 42.8% of the frame (under the 60% bar) and the page showed no text"
-        ]
-      }
-    },
-    "gabrielcostarep-zz--Snake-Game": {
-      "id": "gabrielcostarep-zz--Snake-Game",
-      "url": "https://gabrielcostarep.github.io/Snake-Game/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 47.7% of the frame (under the 60% bar) and the page showed no text"
-      ],
-      "coverage": 0.477,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://gabrielcostarep.github.io/Snake-Game/",
-      "title": "Snake — gabrielcostarep-zz",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 47.7% of the frame (under the 60% bar) and the page showed no text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.474,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/gabrielcostarep-zz-snake-game.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 47.7% of the frame (under the 60% bar) and the page showed no text"
-        ]
-      }
-    },
-    "CodeWithSupriyo--Snake": {
-      "id": "CodeWithSupriyo--Snake",
-      "url": "https://snake-js-supriyo.netlify.app/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 52.8% of the frame (under the 60% bar) and the page showed little text"
-      ],
-      "coverage": 0.528,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://snake-js-supriyo.netlify.app/",
-      "title": "Snake — CodeWithSupriyo",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 52.8% of the frame (under the 60% bar) and the page showed little text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.391,
-        "text_len": 44,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/codewithsupriyo-snake.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 52.8% of the frame (under the 60% bar) and the page showed little text"
-        ]
-      }
-    },
     "irevenko--snake-game": {
       "id": "irevenko--snake-game",
       "url": "https://raw.githack.com/irevenko/snake-game/master/public/index.html",
@@ -159612,92 +159047,6 @@
         ]
       }
     },
-    "inflagames--azetz": {
-      "id": "inflagames--azetz",
-      "url": "https://inflagames.github.io/azetz/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 31.6% of the frame (under the 60% bar) and the page showed little text"
-      ],
-      "coverage": 0.316,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://inflagames.github.io/azetz/",
-      "title": "Azetz",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 31.6% of the frame (under the 60% bar) and the page showed little text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.316,
-        "text_len": 42,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/inflagames-azetz.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 31.6% of the frame (under the 60% bar) and the page showed little text"
-        ]
-      }
-    },
-    "PalashBansal--Pacman": {
-      "id": "PalashBansal--Pacman",
-      "url": "https://palashbansal.github.io/Pacman/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 50.8% of the frame (under the 60% bar) and the page showed no text"
-      ],
-      "coverage": 0.508,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://palashbansal.github.io/Pacman/",
-      "title": "Pacman — PalashBansal",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 50.8% of the frame (under the 60% bar) and the page showed no text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/palashbansal-pacman.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 50.8% of the frame (under the 60% bar) and the page showed no text"
-        ]
-      }
-    },
     "piesku--roar": {
       "id": "piesku--roar",
       "url": "https://raw.githack.com/piesku/roar/master/index.html",
@@ -160232,49 +159581,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: text page, no game drawn (no canvas, 5.4% of pixels drawn)"
-        ]
-      }
-    },
-    "KoustabK2006--Ludo": {
-      "id": "KoustabK2006--Ludo",
-      "url": "https://koustabk2006.github.io/Ludo/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 48.9% of the frame (under the 60% bar) and the page showed no text"
-      ],
-      "coverage": 0.489,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://koustabk2006.github.io/Ludo/",
-      "title": "Ludo — KoustabK2006",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 48.9% of the frame (under the 60% bar) and the page showed no text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/koustabk2006-ludo.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 48.9% of the frame (under the 60% bar) and the page showed no text"
         ]
       }
     },
@@ -161264,49 +160570,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: text page, no game drawn (no canvas, 0% of pixels drawn)"
-        ]
-      }
-    },
-    "georgegach--Flipper.Jokeri": {
-      "id": "georgegach--Flipper.Jokeri",
-      "url": "https://joker.agentic.ge",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 53.7% of the frame (under the 60% bar) and the page showed no text"
-      ],
-      "coverage": 0.537,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://joker.agentic.ge",
-      "title": "Flipper Jokeri",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 53.7% of the frame (under the 60% bar) and the page showed no text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.132,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/georgegach-flipper-jokeri.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 53.7% of the frame (under the 60% bar) and the page showed no text"
         ]
       }
     },
@@ -164002,49 +163265,6 @@
         ]
       }
     },
-    "GameDev4Funs--void-pulse": {
-      "id": "GameDev4Funs--void-pulse",
-      "url": "https://gamedev4funs.github.io/void-pulse/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: page did not settle inside 60s (runaway script or endless loading)"
-      ],
-      "coverage": 0.0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://gamedev4funs.github.io/void-pulse/",
-      "title": "Void Pulse",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "page did not settle inside 60s (runaway script or endless loading)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": null,
-        "text_len": null,
-        "checked_at": "2026-12-12",
-        "screenshot": null
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: page did not settle inside 60s (runaway script or endless loading)"
-        ]
-      }
-    },
     "RainMT-dv--Rain-Craft": {
       "id": "RainMT-dv--Rain-Craft",
       "url": "https://rainmt-dv.github.io/Rain-Craft/",
@@ -164304,49 +163524,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: frame could not be read: Error: timeout dom read"
-        ]
-      }
-    },
-    "Starciad--StarZombieChase": {
-      "id": "Starciad--StarZombieChase",
-      "url": "https://starciad.github.io/StarZombieChase/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: text page, no game drawn (no canvas, 2.6% of pixels drawn)"
-      ],
-      "coverage": 0.08,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://starciad.github.io/StarZombieChase/",
-      "title": "StarZombieChase",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "text page, no game drawn (no canvas, 2.6% of pixels drawn)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0,
-        "text_len": 404,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/starciad-starzombiechase.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: text page, no game drawn (no canvas, 2.6% of pixels drawn)"
         ]
       }
     },
@@ -164702,49 +163879,6 @@
         ]
       }
     },
-    "RuHRabin--Gargantua": {
-      "id": "RuHRabin--Gargantua",
-      "url": "https://ruhrbin.site/Gargantua/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: page did not settle inside 60s (runaway script or endless loading)"
-      ],
-      "coverage": 0.0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://ruhrbin.site/Gargantua/",
-      "title": "Gargantua",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "page did not settle inside 60s (runaway script or endless loading)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": null,
-        "text_len": null,
-        "checked_at": "2026-12-12",
-        "screenshot": null
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: page did not settle inside 60s (runaway script or endless loading)"
-        ]
-      }
-    },
     "NyuxRGB--Touhou-Tales-of-Danmaku": {
       "id": "NyuxRGB--Touhou-Tales-of-Danmaku",
       "url": "https://raw.githack.com/NyuxRGB/Touhou-Tales-of-Danmaku/main/index.html",
@@ -164787,49 +163921,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: nothing game-like drawn (no canvas, no text)"
-        ]
-      }
-    },
-    "VictorZakharov--NebReck": {
-      "id": "VictorZakharov--NebReck",
-      "url": "https://victorzakharov.github.io/NebReck/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: page did not settle inside 60s (runaway script or endless loading)"
-      ],
-      "coverage": 0.0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://victorzakharov.github.io/NebReck/",
-      "title": "NebReck",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "page did not settle inside 60s (runaway script or endless loading)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": null,
-        "text_len": null,
-        "checked_at": "2026-12-12",
-        "screenshot": null
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: page did not settle inside 60s (runaway script or endless loading)"
         ]
       }
     },
@@ -165664,92 +164755,6 @@
         ]
       }
     },
-    "cookieukw--Advanced-Snake-Game": {
-      "id": "cookieukw--Advanced-Snake-Game",
-      "url": "https://advanced-snake-game.vercel.app",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 17.5% of the frame (under the 60% bar) and the page showed no text"
-      ],
-      "coverage": 0.175,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://advanced-snake-game.vercel.app",
-      "title": "Advanced Snake",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 17.5% of the frame (under the 60% bar) and the page showed no text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.175,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/cookieukw-advanced-snake-game.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 17.5% of the frame (under the 60% bar) and the page showed no text"
-        ]
-      }
-    },
-    "import-this--notbot": {
-      "id": "import-this--notbot",
-      "url": "https://import-this.github.io/notbot/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 42.3% of the frame (under the 60% bar) and the page showed no text"
-      ],
-      "coverage": 0.423,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://import-this.github.io/notbot/",
-      "title": "Notbot",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 42.3% of the frame (under the 60% bar) and the page showed no text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/import-this-notbot.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 42.3% of the frame (under the 60% bar) and the page showed no text"
-        ]
-      }
-    },
     "chetanck03--Sortify-BallSortPuzzle": {
       "id": "chetanck03--Sortify-BallSortPuzzle",
       "url": "https://raw.githack.com/chetanck03/Sortify-BallSortPuzzle/main/website/index.html",
@@ -165878,49 +164883,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: content covered 33.3% of the frame (under the 60% bar) and the page showed no text"
-        ]
-      }
-    },
-    "mert574--one-more-jump": {
-      "id": "mert574--one-more-jump",
-      "url": "https://mert574.github.io/one-more-jump/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 31.4% of the frame (under the 60% bar) and the page showed little text"
-      ],
-      "coverage": 0.314,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://mert574.github.io/one-more-jump/",
-      "title": "One More Jump",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 31.4% of the frame (under the 60% bar) and the page showed little text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.302,
-        "text_len": 51,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/mert574-one-more-jump.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 31.4% of the frame (under the 60% bar) and the page showed little text"
         ]
       }
     },
@@ -166401,49 +165363,6 @@
         ]
       }
     },
-    "JignasP--Alien-Attacker": {
-      "id": "JignasP--Alien-Attacker",
-      "url": "https://jignasp.github.io/Alien-Attacker/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 29.2% of the frame (under the 60% bar) and the page showed no text"
-      ],
-      "coverage": 0.292,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://jignasp.github.io/Alien-Attacker/",
-      "title": "Alien Attacker",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 29.2% of the frame (under the 60% bar) and the page showed no text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.28,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/jignasp-alien-attacker.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 29.2% of the frame (under the 60% bar) and the page showed no text"
-        ]
-      }
-    },
     "alliterhorst--neon-vanguard": {
       "id": "alliterhorst--neon-vanguard",
       "url": "https://alliterhorst.github.io/neon-vanguard/",
@@ -166484,49 +165403,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: content covered 31.6% of the frame (under the 60% bar)"
-        ]
-      }
-    },
-    "spetterman66--pet-caring-game": {
-      "id": "spetterman66--pet-caring-game",
-      "url": "https://pet-caring-game.vercel.app",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: text page, no game drawn (no canvas, 0.1% of pixels drawn)"
-      ],
-      "coverage": 0.001,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://pet-caring-game.vercel.app",
-      "title": "Pet Caring",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "text page, no game drawn (no canvas, 0.1% of pixels drawn)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/spetterman66-pet-caring-game.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: text page, no game drawn (no canvas, 0.1% of pixels drawn)"
         ]
       }
     },
@@ -166572,49 +165448,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: frame could not be read: Error: frame.evaluate: Target crashed "
-        ]
-      }
-    },
-    "jesselpalmer--brick-breaker": {
-      "id": "jesselpalmer--brick-breaker",
-      "url": "https://brick-breaker-b56a1.web.app/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: error or download page, not a game: \"Brick Breaker\""
-      ],
-      "coverage": 0.356,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://brick-breaker-b56a1.web.app/",
-      "title": "Brick Breaker — jesselpalmer",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "error or download page, not a game: \"Brick Breaker\"",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.346,
-        "text_len": 92,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/jesselpalmer-brick-breaker.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: error or download page, not a game: \"Brick Breaker\""
         ]
       }
     },
@@ -167241,49 +166074,6 @@
         ]
       }
     },
-    "FR0ST1N--Pew-Pew": {
-      "id": "FR0ST1N--Pew-Pew",
-      "url": "https://fr0st1n.github.io/Pew-Pew/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 52.4% of the frame (under the 60% bar) and the page showed no text"
-      ],
-      "coverage": 0.524,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://fr0st1n.github.io/Pew-Pew/",
-      "title": "Pew Pew",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 52.4% of the frame (under the 60% bar) and the page showed no text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.524,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/fr0st1n-pew-pew.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 52.4% of the frame (under the 60% bar) and the page showed no text"
-        ]
-      }
-    },
     "arsterliu--imposter-game-generator": {
       "id": "arsterliu--imposter-game-generator",
       "url": "https://playimposter.com/",
@@ -167766,49 +166556,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: frame could not be read: Error: frame.evaluate: Target crashed "
-        ]
-      }
-    },
-    "utkarsh1311--wordle-clone": {
-      "id": "utkarsh1311--wordle-clone",
-      "url": "https://utkarsh1311.github.io/wordle-clone/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: text page, no game drawn (no canvas, 9.6% of pixels drawn)"
-      ],
-      "coverage": 0.156,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://utkarsh1311.github.io/wordle-clone/",
-      "title": "Wordle — utkarsh1311",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "text page, no game drawn (no canvas, 9.6% of pixels drawn)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0,
-        "text_len": 322,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/utkarsh1311-wordle-clone.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: text page, no game drawn (no canvas, 9.6% of pixels drawn)"
         ]
       }
     },
@@ -168526,49 +167273,6 @@
         ]
       }
     },
-    "JohnDev19--Flappy-Ball": {
-      "id": "JohnDev19--Flappy-Ball",
-      "url": "https://johndev19.github.io/Flappy-Ball/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 26% of the frame (under the 60% bar) and the page showed no text"
-      ],
-      "coverage": 0.26,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://johndev19.github.io/Flappy-Ball/",
-      "title": "Flappy Ball",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 26% of the frame (under the 60% bar) and the page showed no text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.26,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/johndev19-flappy-ball.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 26% of the frame (under the 60% bar) and the page showed no text"
-        ]
-      }
-    },
     "nglthu--Classic-Arcade-Game-Clone": {
       "id": "nglthu--Classic-Arcade-Game-Clone",
       "url": "https://nglthu.github.io/Classic-Arcade-Game-Clone/",
@@ -168699,49 +167403,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: content covered 35.1% of the frame (under the 60% bar) and the page showed no text"
-        ]
-      }
-    },
-    "timotheeMM--snake-game": {
-      "id": "timotheeMM--snake-game",
-      "url": "https://timotheemm.github.io/snake-game/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 32.2% of the frame (under the 60% bar) and the page showed little text"
-      ],
-      "coverage": 0.322,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://timotheemm.github.io/snake-game/",
-      "title": "Snake — timotheeMM",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 32.2% of the frame (under the 60% bar) and the page showed little text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.267,
-        "text_len": 28,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/timotheemm-snake-game.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 32.2% of the frame (under the 60% bar) and the page showed little text"
         ]
       }
     },
@@ -169505,49 +168166,6 @@
         ]
       }
     },
-    "janzeteachesit--interphase1-hoops": {
-      "id": "janzeteachesit--interphase1-hoops",
-      "url": "https://janzeteachesit.github.io/interphase1-hoops/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 52.1% of the frame (under the 60% bar) and the page showed no text"
-      ],
-      "coverage": 0.521,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://janzeteachesit.github.io/interphase1-hoops/",
-      "title": "Interphase1 Hoops",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 52.1% of the frame (under the 60% bar) and the page showed no text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.521,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/janzeteachesit-interphase1-hoops.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 52.1% of the frame (under the 60% bar) and the page showed no text"
-        ]
-      }
-    },
     "arescrimson--Elemental-Clash": {
       "id": "arescrimson--Elemental-Clash",
       "url": "https://raw.githack.com/arescrimson/Elemental-Clash/master/index.html",
@@ -170262,52 +168880,6 @@
         ]
       }
     },
-    "sorskoot--js13kgames_2017_Lost": {
-      "id": "sorskoot--js13kgames_2017_Lost",
-      "url": "https://raw.githack.com/sorskoot/js13kgames_2017_Lost/master/dist/index.html",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: text page, no game drawn (no canvas, 0.2% of pixels drawn)"
-      ],
-      "coverage": 0.002,
-      "visible": false,
-      "consoleErrors": [
-        "SecurityError: Failed to execute 'texImage2D' on 'WebGLRenderingContext': The image element contains cross-origin data, and may not be loaded.\n    at Object.N [as texImage2D] (https://aframe.io/releas",
-        "SecurityError: Failed to execute 'texImage2D' on 'WebGLRenderingContext': The image element contains cross-origin data, and may not be loaded.\n    at Object.N [as texImage2D] (https://aframe.io/releas"
-      ],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://raw.githack.com/sorskoot/js13kgames_2017_Lost/master/dist/index.html",
-      "title": "Js13kgames 2017 Lost",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "text page, no game drawn (no canvas, 0.2% of pixels drawn)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/sorskoot-js13kgames-2017-lost.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: text page, no game drawn (no canvas, 0.2% of pixels drawn)"
-        ]
-      }
-    },
     "kaizau--an-http-story": {
       "id": "kaizau--an-http-story",
       "url": "https://an-http-story.vercel.app",
@@ -170784,49 +169356,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: text page, no game drawn (no canvas, 5.4% of pixels drawn)"
-        ]
-      }
-    },
-    "irvingSaenzColon--flappy.birdJs": {
-      "id": "irvingSaenzColon--flappy.birdJs",
-      "url": "https://flappy-bird-js-blond.vercel.app",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 32.5% of the frame (under the 60% bar) and the page showed no text"
-      ],
-      "coverage": 0.325,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://flappy-bird-js-blond.vercel.app",
-      "title": "Flappy BirdJs",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 32.5% of the frame (under the 60% bar) and the page showed no text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.316,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/irvingsaenzcolon-flappy-birdjs.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 32.5% of the frame (under the 60% bar) and the page showed no text"
         ]
       }
     },
@@ -171534,52 +170063,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: text page, no game drawn (no canvas, 0% of pixels drawn)"
-        ]
-      }
-    },
-    "Maeva-RODRIGUES--cvgame_python": {
-      "id": "Maeva-RODRIGUES--cvgame_python",
-      "url": "https://maeva-rodrigues.github.io/cvgame_python/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 44.4% of the frame (under the 60% bar)"
-      ],
-      "coverage": 0.444,
-      "visible": false,
-      "consoleErrors": [
-        "FIXME: SecurityError: Failed to read a named property 'blanker' from 'Window': Blocked a frame with origin \"https://maeva-rodrigues.github.io\" from accessing a cross-origin frame.",
-        "PyMain: BrowserFS not found"
-      ],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://maeva-rodrigues.github.io/cvgame_python/",
-      "title": "Cvgame Python",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 44.4% of the frame (under the 60% bar)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.444,
-        "text_len": 55935,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/maeva-rodrigues-cvgame-python.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 44.4% of the frame (under the 60% bar)"
         ]
       }
     },
@@ -173962,51 +172445,6 @@
         ]
       }
     },
-    "Ryan1729--otrio": {
-      "id": "Ryan1729--otrio",
-      "url": "https://ryan1729.github.io/otrio/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 39.6% of the frame (under the 60% bar)"
-      ],
-      "coverage": 0.396,
-      "visible": false,
-      "consoleErrors": [
-        "Failed to load resource: the server responded with a status of 403 ()"
-      ],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://ryan1729.github.io/otrio/",
-      "title": "Otrio",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 39.6% of the frame (under the 60% bar)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.016,
-        "text_len": 678,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/ryan1729-otrio.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 39.6% of the frame (under the 60% bar)"
-        ]
-      }
-    },
     "RosetteGames--royalur-java": {
       "id": "RosetteGames--royalur-java",
       "url": "https://royalur.github.io/RoyalUrJava/",
@@ -174495,49 +172933,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: frame could not be read: Error: frame.evaluate: Target crashed "
-        ]
-      }
-    },
-    "RuTsEST--root-reach-calculator": {
-      "id": "RuTsEST--root-reach-calculator",
-      "url": "https://rutsest.github.io/root-reach-calculator/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: text page, no game drawn (no canvas, 3.4% of pixels drawn)"
-      ],
-      "coverage": 0.39,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://rutsest.github.io/root-reach-calculator/",
-      "title": "Root Reach Calculator",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "text page, no game drawn (no canvas, 3.4% of pixels drawn)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0,
-        "text_len": 493,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/rutsest-root-reach-calculator.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: text page, no game drawn (no canvas, 3.4% of pixels drawn)"
         ]
       }
     },
@@ -175751,51 +174146,6 @@
         ]
       }
     },
-    "dannykkg--Link24": {
-      "id": "dannykkg--Link24",
-      "url": "https://dannykkg.github.io/Link24/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: text page, no game drawn (no canvas, 5.4% of pixels drawn)"
-      ],
-      "coverage": 0.122,
-      "visible": false,
-      "consoleErrors": [
-        "Error\nThe following features required to run Godot projects on the Web are missing:\nSecure Context - Check web server configuration (use HTTPS)"
-      ],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://dannykkg.github.io/Link24/",
-      "title": "Link24",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "text page, no game drawn (no canvas, 5.4% of pixels drawn)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.049,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/dannykkg-link24.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: text page, no game drawn (no canvas, 5.4% of pixels drawn)"
-        ]
-      }
-    },
     "vlumi--donpa": {
       "id": "vlumi--donpa",
       "url": "https://donpa.app",
@@ -176818,51 +175168,6 @@
         ]
       }
     },
-    "rugpullgames--rpg-404-nokia3310": {
-      "id": "rugpullgames--rpg-404-nokia3310",
-      "url": "https://raw.githack.com/rugpullgames/rpg-404-nokia3310/main/texture/cloud/build/web/index.html",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: text page, no game drawn (no canvas, 0.6% of pixels drawn)"
-      ],
-      "coverage": 0.049,
-      "visible": false,
-      "consoleErrors": [
-        "pageerror: WebAssembly.instantiateStreaming(): expected magic word 00 61 73 6d, found 76 65 72 73 @+0"
-      ],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://raw.githack.com/rugpullgames/rpg-404-nokia3310/main/texture/cloud/build/web/index.html",
-      "title": "Rpg 404 Nokia3310",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "text page, no game drawn (no canvas, 0.6% of pixels drawn)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.049,
-        "text_len": 2936,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/rugpullgames-rpg-404-nokia3310.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: text page, no game drawn (no canvas, 0.6% of pixels drawn)"
-        ]
-      }
-    },
     "sorskoot--js13kgames_2022": {
       "id": "sorskoot--js13kgames_2022",
       "url": "https://raw.githack.com/sorskoot/js13kgames_2022/main/src/static/index.html",
@@ -176905,49 +175210,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: not a game: nothing moved (0.00% changed in one second, 0.00% after input, no canvas reaction)"
-        ]
-      }
-    },
-    "BenoitPrmt--GravityGarden": {
-      "id": "BenoitPrmt--GravityGarden",
-      "url": "https://gravitygarden.benoit.fun",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 45% of the frame (under the 60% bar) and the page showed no text"
-      ],
-      "coverage": 0.45,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://gravitygarden.benoit.fun",
-      "title": "GravityGarden",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 45% of the frame (under the 60% bar) and the page showed no text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.45,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/benoitprmt-gravitygarden.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 45% of the frame (under the 60% bar) and the page showed no text"
         ]
       }
     },
@@ -177477,49 +175739,6 @@
         ]
       }
     },
-    "justa-cai--chess": {
-      "id": "justa-cai--chess",
-      "url": "https://justa-cai.github.io/chess/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: not a game: static page (no canvas, nothing moved, no reaction to input)"
-      ],
-      "coverage": 0.303,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://justa-cai.github.io/chess/",
-      "title": "Chess — justa-cai",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "not a game: static page (no canvas, nothing moved, no reaction to input)",
-        "framing": "allowed",
-        "canvas": 0,
-        "canvas_ratio": 0,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/justa-cai-chess.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: not a game: static page (no canvas, nothing moved, no reaction to input)"
-        ]
-      }
-    },
     "Lunaneco--veilspire": {
       "id": "Lunaneco--veilspire",
       "url": "https://lunaneco.github.io/veilspire/",
@@ -177870,49 +176089,6 @@
         ]
       }
     },
-    "HypnoLaser--Snaik": {
-      "id": "HypnoLaser--Snaik",
-      "url": "https://hypnolaser.github.io/Snaik/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 22.1% of the frame (under the 60% bar) and the page showed little text"
-      ],
-      "coverage": 0.221,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://hypnolaser.github.io/Snaik/",
-      "title": "Snaik",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 22.1% of the frame (under the 60% bar) and the page showed little text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.174,
-        "text_len": 127,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/hypnolaser-snaik.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 22.1% of the frame (under the 60% bar) and the page showed little text"
-        ]
-      }
-    },
     "Obed0101--force": {
       "id": "Obed0101--force",
       "url": "https://raw.githack.com/Obed0101/force/main/index.html",
@@ -178090,49 +176266,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: text page, no game drawn (no canvas, 7.5% of pixels drawn)"
-        ]
-      }
-    },
-    "guigulaoshi--bunny-run": {
-      "id": "guigulaoshi--bunny-run",
-      "url": "https://guigulaoshi.github.io/bunny-run/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: page did not settle inside 60s (runaway script or endless loading)"
-      ],
-      "coverage": 0.0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://guigulaoshi.github.io/bunny-run/",
-      "title": "Bunny Run",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "page did not settle inside 60s (runaway script or endless loading)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": null,
-        "text_len": null,
-        "checked_at": "2026-12-12",
-        "screenshot": null
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: page did not settle inside 60s (runaway script or endless loading)"
         ]
       }
     },
@@ -178532,49 +176665,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: text page, no game drawn (no canvas, 2.8% of pixels drawn)"
-        ]
-      }
-    },
-    "shivlalsharma--rock-paper-scissors": {
-      "id": "shivlalsharma--rock-paper-scissors",
-      "url": "https://rock-paper-scissors30.netlify.app/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: text page, no game drawn (no canvas, 1.9% of pixels drawn)"
-      ],
-      "coverage": 0.019,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://rock-paper-scissors30.netlify.app/",
-      "title": "Rock Paper Scissors — shivlalsharma",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "text page, no game drawn (no canvas, 1.9% of pixels drawn)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0,
-        "text_len": 35,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/shivlalsharma-rock-paper-scissors.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: text page, no game drawn (no canvas, 1.9% of pixels drawn)"
         ]
       }
     },
@@ -179099,51 +177189,6 @@
         "text_len": null,
         "checked_at": "2026-12-12",
         "screenshot": null
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: frame could not be read: Error: timeout dom read"
-        ]
-      }
-    },
-    "HamzaYslmn--GRAVOLVE": {
-      "id": "HamzaYslmn--GRAVOLVE",
-      "url": "https://hamzayslmn.github.io/GRAVOLVE/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: frame could not be read: Error: timeout dom read"
-      ],
-      "coverage": 0.994,
-      "visible": false,
-      "consoleErrors": [
-        "pageerror: Failed to execute 'postMessage' on 'Window': Invalid target origin '' in a call to 'postMessage'."
-      ],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://hamzayslmn.github.io/GRAVOLVE/",
-      "title": "GRAVOLVE",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "frame could not be read: Error: timeout dom read",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": null,
-        "text_len": null,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/hamzayslmn-gravolve.jpg"
       },
       "previous": {
         "pass": false,
@@ -179895,49 +177940,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: text page, no game drawn (no canvas, 6.2% of pixels drawn)"
-        ]
-      }
-    },
-    "abc3dz--TekGame": {
-      "id": "abc3dz--TekGame",
-      "url": "https://abc3dz.github.io/TekGame/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: page did not settle inside 60s (runaway script or endless loading)"
-      ],
-      "coverage": 0.0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://abc3dz.github.io/TekGame/",
-      "title": "TekGame",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "page did not settle inside 60s (runaway script or endless loading)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": null,
-        "text_len": null,
-        "checked_at": "2026-12-12",
-        "screenshot": null
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: page did not settle inside 60s (runaway script or endless loading)"
         ]
       }
     },
@@ -180777,54 +178779,6 @@
         ]
       }
     },
-    "awf-cpu--taba": {
-      "id": "awf-cpu--taba",
-      "url": "https://awf-cpu.github.io/taba/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 45.6% of the frame (under the 60% bar)"
-      ],
-      "coverage": 0.456,
-      "visible": false,
-      "consoleErrors": [
-        "Failed to load resource: the server responded with a status of 404 ()",
-        "Failed to load resource: the server responded with a status of 404 ()",
-        "Failed to load resource: the server responded with a status of 404 ()",
-        "Failed to load resource: the server responded with a status of 404 ()"
-      ],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://awf-cpu.github.io/taba/",
-      "title": "Taba",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 45.6% of the frame (under the 60% bar)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0,
-        "text_len": 100637,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/awf-cpu-taba.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 45.6% of the frame (under the 60% bar)"
-        ]
-      }
-    },
     "mert574--gravity-pong": {
       "id": "mert574--gravity-pong",
       "url": "https://mert574.github.io/gravity-pong/",
@@ -181658,49 +179612,6 @@
         ]
       }
     },
-    "dneese--ULTIMATE-TIC-TAC-TOE-CYBERPUNK-EDITION": {
-      "id": "dneese--ULTIMATE-TIC-TAC-TOE-CYBERPUNK-EDITION",
-      "url": "https://dneese.github.io/ULTIMATE-TIC-TAC-TOE-CYBERPUNK-EDITION/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 53.8% of the frame (under the 60% bar)"
-      ],
-      "coverage": 0.538,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://dneese.github.io/ULTIMATE-TIC-TAC-TOE-CYBERPUNK-EDITION/",
-      "title": "ULTIMATE TIC TAC TOE CYBERPUNK EDITION",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 53.8% of the frame (under the 60% bar)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0,
-        "text_len": 21972,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/dneese-ultimate-tic-tac-toe-cyberpunk-edition.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 53.8% of the frame (under the 60% bar)"
-        ]
-      }
-    },
     "MundaPlus--roguelites": {
       "id": "MundaPlus--roguelites",
       "url": "https://mundaplus.github.io/roguelites/",
@@ -181913,49 +179824,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: text page, no game drawn (no canvas, 0.4% of pixels drawn)"
-        ]
-      }
-    },
-    "onihei--msolitairejs": {
-      "id": "onihei--msolitairejs",
-      "url": "https://onihei.github.io/msolitairejs/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 41.7% of the frame (under the 60% bar) and the page showed no text"
-      ],
-      "coverage": 0.417,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://onihei.github.io/msolitairejs/",
-      "title": "Msolitairejs",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 41.7% of the frame (under the 60% bar) and the page showed no text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.417,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/onihei-msolitairejs.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 41.7% of the frame (under the 60% bar) and the page showed no text"
         ]
       }
     },
@@ -182178,49 +180046,6 @@
         ]
       }
     },
-    "xenleme--pong-game": {
-      "id": "xenleme--pong-game",
-      "url": "https://xenleme.github.io/pong-game/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 55.4% of the frame (under the 60% bar) and the page showed little text"
-      ],
-      "coverage": 0.554,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://xenleme.github.io/pong-game/",
-      "title": "Pong — xenleme",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 55.4% of the frame (under the 60% bar) and the page showed little text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.547,
-        "text_len": 28,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/xenleme-pong-game.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 55.4% of the frame (under the 60% bar) and the page showed little text"
-        ]
-      }
-    },
     "purplefrizzel--snake": {
       "id": "purplefrizzel--snake",
       "url": "https://www.purplefrizzel.com/snake/",
@@ -182261,62 +180086,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: content covered 17.5% of the frame (under the 60% bar)"
-        ]
-      }
-    },
-    "thecrusader25225--space-shooter": {
-      "id": "thecrusader25225--space-shooter",
-      "url": "https://space-shooter-flame.vercel.app",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 41.1% of the frame (under the 60% bar) and the page showed little text"
-      ],
-      "coverage": 0.411,
-      "visible": false,
-      "consoleErrors": [
-        "Failed to load resource: the server responded with a status of 404 ()",
-        "Failed to load resource: the server responded with a status of 404 ()",
-        "Failed to load resource: the server responded with a status of 404 ()",
-        "Failed to load resource: the server responded with a status of 404 ()",
-        "Failed to load resource: the server responded with a status of 404 ()",
-        "Failed to load resource: the server responded with a status of 404 ()",
-        "Failed to load resource: the server responded with a status of 404 ()",
-        "Failed to load resource: the server responded with a status of 404 ()",
-        "Failed to load resource: the server responded with a status of 404 ()",
-        "Failed to load resource: the server responded with a status of 404 ()",
-        "Failed to load resource: the server responded with a status of 404 ()",
-        "Failed to load resource: the server responded with a status of 404 ()"
-      ],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://space-shooter-flame.vercel.app",
-      "title": "Space Shooter — thecrusader25225",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 41.1% of the frame (under the 60% bar) and the page showed little text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.393,
-        "text_len": 18,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/thecrusader25225-space-shooter.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 41.1% of the frame (under the 60% bar) and the page showed little text"
         ]
       }
     },
@@ -182365,49 +180134,6 @@
         ]
       }
     },
-    "8ega4--ima-doko-game": {
-      "id": "8ega4--ima-doko-game",
-      "url": "https://8ega4.github.io/ima-doko-game/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 33.5% of the frame (under the 60% bar) and the page showed little text"
-      ],
-      "coverage": 0.335,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://8ega4.github.io/ima-doko-game/",
-      "title": "Ima Doko",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 33.5% of the frame (under the 60% bar) and the page showed little text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.098,
-        "text_len": 93,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/8ega4-ima-doko-game.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 33.5% of the frame (under the 60% bar) and the page showed little text"
-        ]
-      }
-    },
     "cat-in-the-dark--ludum_52_omsk": {
       "id": "cat-in-the-dark--ludum_52_omsk",
       "url": "https://cat-in-the-dark.github.io/ludum_52_omsk/",
@@ -182448,92 +180174,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: text page, no game drawn (no canvas, 8.9% of pixels drawn)"
-        ]
-      }
-    },
-    "visionarylabs--puzzle": {
-      "id": "visionarylabs--puzzle",
-      "url": "https://visionarylabs.github.io/puzzle/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 50% of the frame (under the 60% bar) and the page showed little text"
-      ],
-      "coverage": 0.5,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://visionarylabs.github.io/puzzle/",
-      "title": "Puzzle — visionarylabs",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 50% of the frame (under the 60% bar) and the page showed little text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.5,
-        "text_len": 43,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/visionarylabs-puzzle.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 50% of the frame (under the 60% bar) and the page showed little text"
-        ]
-      }
-    },
-    "rafaeldevvv--snake-game": {
-      "id": "rafaeldevvv--snake-game",
-      "url": "https://rafaeldevvv.github.io/snake-game/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 20.5% of the frame (under the 60% bar) and the page showed little text"
-      ],
-      "coverage": 0.205,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://rafaeldevvv.github.io/snake-game/",
-      "title": "Snake — rafaeldevvv",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 20.5% of the frame (under the 60% bar) and the page showed little text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.174,
-        "text_len": 182,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/rafaeldevvv-snake-game.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 20.5% of the frame (under the 60% bar) and the page showed little text"
         ]
       }
     },
@@ -182711,49 +180351,6 @@
         ]
       }
     },
-    "simondiep--dodge-the-balls": {
-      "id": "simondiep--dodge-the-balls",
-      "url": "https://simondiep.github.io/dodge-the-balls/index.html",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 33.3% of the frame (under the 60% bar) and the page showed little text"
-      ],
-      "coverage": 0.333,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://simondiep.github.io/dodge-the-balls/index.html",
-      "title": "Dodge The Balls",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 33.3% of the frame (under the 60% bar) and the page showed little text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.333,
-        "text_len": 37,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/simondiep-dodge-the-balls.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 33.3% of the frame (under the 60% bar) and the page showed little text"
-        ]
-      }
-    },
     "J4S0Nc--flappybrent": {
       "id": "J4S0Nc--flappybrent",
       "url": "https://raw.githack.com/J4S0Nc/flappybrent/master/src/index.html",
@@ -182796,49 +180393,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: text page, no game drawn (no canvas, 0.8% of pixels drawn)"
-        ]
-      }
-    },
-    "CGGTeam--Lode-Runner": {
-      "id": "CGGTeam--Lode-Runner",
-      "url": "https://cggteam.github.io/Lode-Runner/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 22.2% of the frame (under the 60% bar) and the page showed little text"
-      ],
-      "coverage": 0.222,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://cggteam.github.io/Lode-Runner/",
-      "title": "Lode Runner",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 22.2% of the frame (under the 60% bar) and the page showed little text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.222,
-        "text_len": 113,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/cggteam-lode-runner.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 22.2% of the frame (under the 60% bar) and the page showed little text"
         ]
       }
     },
@@ -182972,92 +180526,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: frame could not be read: Error: frame.evaluate: Target crashed "
-        ]
-      }
-    },
-    "luizfelipedasilva678--flappy-bird": {
-      "id": "luizfelipedasilva678--flappy-bird",
-      "url": "https://luizfelipedasilva678.github.io/flappy-bird/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: error or download page, not a game: \"Flappy Bird\""
-      ],
-      "coverage": 0.169,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://luizfelipedasilva678.github.io/flappy-bird/",
-      "title": "Flappy Bird — luizfelipedasilva678",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "error or download page, not a game: \"Flappy Bird\"",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.167,
-        "text_len": 56,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/luizfelipedasilva678-flappy-bird.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: error or download page, not a game: \"Flappy Bird\""
-        ]
-      }
-    },
-    "geraldchecka--frogger": {
-      "id": "geraldchecka--frogger",
-      "url": "https://geraldchecka.github.io/frogger/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 24.4% of the frame (under the 60% bar) and the page showed little text"
-      ],
-      "coverage": 0.244,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://geraldchecka.github.io/frogger/",
-      "title": "Frogger — geraldchecka",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 24.4% of the frame (under the 60% bar) and the page showed little text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.244,
-        "text_len": 7,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/geraldchecka-frogger.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 24.4% of the frame (under the 60% bar) and the page showed little text"
         ]
       }
     },
@@ -183236,92 +180704,6 @@
         ]
       }
     },
-    "kevin0521-wjw--space-line": {
-      "id": "kevin0521-wjw--space-line",
-      "url": "https://kevin0521-wjw.github.io/space-line/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 52.1% of the frame (under the 60% bar) and the page showed no text"
-      ],
-      "coverage": 0.521,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://kevin0521-wjw.github.io/space-line/",
-      "title": "Space Line",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 52.1% of the frame (under the 60% bar) and the page showed no text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.521,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/kevin0521-wjw-space-line.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 52.1% of the frame (under the 60% bar) and the page showed no text"
-        ]
-      }
-    },
-    "shervinchen--gobang": {
-      "id": "shervinchen--gobang",
-      "url": "https://gobang-ai.vercel.app/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: error or download page, not a game: \"gobang\""
-      ],
-      "coverage": 0.234,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://gobang-ai.vercel.app/",
-      "title": "Gobang — shervinchen",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "error or download page, not a game: \"gobang\"",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.234,
-        "text_len": 69,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/shervinchen-gobang.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: error or download page, not a game: \"gobang\""
-        ]
-      }
-    },
     "PhilVargas--js_game_of_afterlife": {
       "id": "PhilVargas--js_game_of_afterlife",
       "url": "https://philvargas.github.io/js_game_of_afterlife/",
@@ -183453,49 +180835,6 @@
         ]
       }
     },
-    "joseontiveros--javascript-tetris": {
-      "id": "joseontiveros--javascript-tetris",
-      "url": "https://joseontiveros.github.io/javascript-tetris/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 33.3% of the frame (under the 60% bar)"
-      ],
-      "coverage": 0.333,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://joseontiveros.github.io/javascript-tetris/",
-      "title": "Javascript Tetris",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 33.3% of the frame (under the 60% bar)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.333,
-        "text_len": 665,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/joseontiveros-javascript-tetris.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 33.3% of the frame (under the 60% bar)"
-        ]
-      }
-    },
     "rajansagarwal--snake": {
       "id": "rajansagarwal--snake",
       "url": "https://rajansagarwal.github.io/snake/",
@@ -183539,94 +180878,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: content covered 17.4% of the frame (under the 60% bar) and the page showed little text"
-        ]
-      }
-    },
-    "jucesarsilva--html5-game": {
-      "id": "jucesarsilva--html5-game",
-      "url": "https://jucesarsilva.github.io/html5-game/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 50.7% of the frame (under the 60% bar) and the page showed no text"
-      ],
-      "coverage": 0.507,
-      "visible": false,
-      "consoleErrors": [
-        "Failed to load resource: the server responded with a status of 404 ()"
-      ],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://jucesarsilva.github.io/html5-game/",
-      "title": "html5",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 50.7% of the frame (under the 60% bar) and the page showed no text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.501,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/jucesarsilva-html5-game.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 50.7% of the frame (under the 60% bar) and the page showed no text"
-        ]
-      }
-    },
-    "dbwjd5864--Sweets": {
-      "id": "dbwjd5864--Sweets",
-      "url": "https://sweetday.netlify.app/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 56.7% of the frame (under the 60% bar) and the page showed no text"
-      ],
-      "coverage": 0.567,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://sweetday.netlify.app/",
-      "title": "Sweets",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 56.7% of the frame (under the 60% bar) and the page showed no text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.527,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/dbwjd5864-sweets.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 56.7% of the frame (under the 60% bar) and the page showed no text"
         ]
       }
     },
@@ -184241,49 +181492,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: page did not settle inside 60s (runaway script or endless loading)"
-        ]
-      }
-    },
-    "picosonic--js13k-2021-mobile": {
-      "id": "picosonic--js13k-2021-mobile",
-      "url": "https://picosonic.github.io/js13k-2021-mobile/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 32.5% of the frame (under the 60% bar) and the page showed no text"
-      ],
-      "coverage": 0.325,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://picosonic.github.io/js13k-2021-mobile/",
-      "title": "Js13k 2021 Mobile",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 32.5% of the frame (under the 60% bar) and the page showed no text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.316,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/picosonic-js13k-2021-mobile.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 32.5% of the frame (under the 60% bar) and the page showed no text"
         ]
       }
     },
@@ -189397,49 +186605,6 @@
         ]
       }
     },
-    "Zemanzo--gaggle": {
-      "id": "Zemanzo--gaggle",
-      "url": "https://zemanzo.nl/gaggle/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: error or download page, not a game: \"Gaggle\""
-      ],
-      "coverage": 0.362,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://zemanzo.nl/gaggle/",
-      "title": "Gaggle",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "error or download page, not a game: \"Gaggle\"",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.005,
-        "text_len": 182,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/zemanzo-gaggle.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: error or download page, not a game: \"Gaggle\""
-        ]
-      }
-    },
     "levaitamas--webtonic": {
       "id": "levaitamas--webtonic",
       "url": "https://levaitamas.github.io/webtonic/",
@@ -191222,49 +188387,6 @@
         ]
       }
     },
-    "alfredang--signal-shift": {
-      "id": "alfredang--signal-shift",
-      "url": "https://alfredang.github.io/signal-shift/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: nothing game-like drawn (no canvas, no text)"
-      ],
-      "coverage": 0.83,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://alfredang.github.io/signal-shift/",
-      "title": "Signal Shift",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "nothing game-like drawn (no canvas, no text)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/alfredang-signal-shift.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: nothing game-like drawn (no canvas, no text)"
-        ]
-      }
-    },
     "renegadecitizen--stillgrid": {
       "id": "renegadecitizen--stillgrid",
       "url": "https://stillgrid.app",
@@ -191305,92 +188427,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: text page, no game drawn (no canvas, 3.6% of pixels drawn)"
-        ]
-      }
-    },
-    "HamzaEnesBaloglu--peg-solitaire": {
-      "id": "HamzaEnesBaloglu--peg-solitaire",
-      "url": "https://hamzaenesbaloglu.github.io/peg-solitaire/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: text page, no game drawn (no canvas, 1.5% of pixels drawn)"
-      ],
-      "coverage": 0.017,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://hamzaenesbaloglu.github.io/peg-solitaire/",
-      "title": "Peg Solitaire",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "text page, no game drawn (no canvas, 1.5% of pixels drawn)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.017,
-        "text_len": 135578,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/hamzaenesbaloglu-peg-solitaire.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: text page, no game drawn (no canvas, 1.5% of pixels drawn)"
-        ]
-      }
-    },
-    "HamzaEnesBaloglu--minesweeper": {
-      "id": "HamzaEnesBaloglu--minesweeper",
-      "url": "https://hamzaenesbaloglu.github.io/minesweeper/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: text page, no game drawn (no canvas, 1.5% of pixels drawn)"
-      ],
-      "coverage": 0.017,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://hamzaenesbaloglu.github.io/minesweeper/",
-      "title": "Minesweeper — HamzaEnesBaloglu",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "text page, no game drawn (no canvas, 1.5% of pixels drawn)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.017,
-        "text_len": 116758,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/hamzaenesbaloglu-minesweeper.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: text page, no game drawn (no canvas, 1.5% of pixels drawn)"
         ]
       }
     },
@@ -191436,49 +188472,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: not a game: nothing moved (0.00% changed in one second, 0.00% after input, no canvas reaction)"
-        ]
-      }
-    },
-    "TheRealAlexxx--slipway": {
-      "id": "TheRealAlexxx--slipway",
-      "url": "https://therealalexxx.github.io/slipway/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: text page, no game drawn (no canvas, 8.6% of pixels drawn)"
-      ],
-      "coverage": 0.271,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://therealalexxx.github.io/slipway/",
-      "title": "Slipway",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "text page, no game drawn (no canvas, 8.6% of pixels drawn)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0,
-        "text_len": 699,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/therealalexxx-slipway.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: text page, no game drawn (no canvas, 8.6% of pixels drawn)"
         ]
       }
     },
@@ -192011,49 +189004,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: text page, no game drawn (no canvas, 7.2% of pixels drawn)"
-        ]
-      }
-    },
-    "CharCoding--Chomp": {
-      "id": "CharCoding--Chomp",
-      "url": "https://charcoding.github.io/Chomp/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 26.2% of the frame (under the 60% bar) and the page showed no text"
-      ],
-      "coverage": 0.262,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://charcoding.github.io/Chomp/",
-      "title": "Chomp",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 26.2% of the frame (under the 60% bar) and the page showed no text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/charcoding-chomp.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 26.2% of the frame (under the 60% bar) and the page showed no text"
         ]
       }
     },
@@ -192734,51 +189684,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: not a game: static page (no canvas, nothing moved, no reaction to input)"
-        ]
-      }
-    },
-    "neyenhousep--sugarmayhem-haven": {
-      "id": "neyenhousep--sugarmayhem-haven",
-      "url": "https://neyenhousep.github.io/sugarmayhem-haven/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: text page, no game drawn (no canvas, 5.4% of pixels drawn)"
-      ],
-      "coverage": 0.122,
-      "visible": false,
-      "consoleErrors": [
-        "Error\nThe following features required to run Godot projects on the Web are missing:\nSecure Context - Check web server configuration (use HTTPS)"
-      ],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://neyenhousep.github.io/sugarmayhem-haven/",
-      "title": "Sugarmayhem Haven",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "text page, no game drawn (no canvas, 5.4% of pixels drawn)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.049,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/neyenhousep-sugarmayhem-haven.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: text page, no game drawn (no canvas, 5.4% of pixels drawn)"
         ]
       }
     },
@@ -193988,49 +190893,6 @@
         ]
       }
     },
-    "jatt47508--f1-racer": {
-      "id": "jatt47508--f1-racer",
-      "url": "https://jatt47508.github.io/f1-racer/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: not a game: nothing moved (0.00% changed in one second, 0.00% after input, no canvas reaction)"
-      ],
-      "coverage": 1.0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://jatt47508.github.io/f1-racer/",
-      "title": "F1 Racer",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "not a game: nothing moved (0.00% changed in one second, 0.00% after input, no canvas reaction)",
-        "framing": "allowed",
-        "canvas": 1,
-        "canvas_ratio": 1,
-        "text_len": 787,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/jatt47508-f1-racer.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: not a game: nothing moved (0.00% changed in one second, 0.00% after input, no canvas reaction)"
-        ]
-      }
-    },
     "cubicobelus--trickshot_sandbox": {
       "id": "cubicobelus--trickshot_sandbox",
       "url": "https://cubicobelus.github.io/trickshot_sandbox/",
@@ -194293,92 +191155,6 @@
         ]
       }
     },
-    "sixpencecn--neon-snake": {
-      "id": "sixpencecn--neon-snake",
-      "url": "https://sixpencecn.github.io/neon-snake/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 50.2% of the frame (under the 60% bar) and the page showed no text"
-      ],
-      "coverage": 0.502,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://sixpencecn.github.io/neon-snake/",
-      "title": "Neon Snake — sixpencecn",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 50.2% of the frame (under the 60% bar) and the page showed no text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.499,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/sixpencecn-neon-snake.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 50.2% of the frame (under the 60% bar) and the page showed no text"
-        ]
-      }
-    },
-    "brepre109--marble-machine": {
-      "id": "brepre109--marble-machine",
-      "url": "https://brepre109.github.io/marble-machine/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 43.3% of the frame (under the 60% bar)"
-      ],
-      "coverage": 0.433,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://brepre109.github.io/marble-machine/",
-      "title": "Marble Machine",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 43.3% of the frame (under the 60% bar)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.025,
-        "text_len": 467,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/brepre109-marble-machine.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 43.3% of the frame (under the 60% bar)"
-        ]
-      }
-    },
     "brepre109--jamblob-sandbox": {
       "id": "brepre109--jamblob-sandbox",
       "url": "https://brepre109.github.io/jamblob-sandbox/",
@@ -194560,92 +191336,6 @@
         ]
       }
     },
-    "ChennyZEN--catch-the-coin-": {
-      "id": "ChennyZEN--catch-the-coin-",
-      "url": "https://chennyzen.github.io/catch-the-coin-/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: not a game: nothing moved (0.00% changed in one second, 0.00% after input, no canvas reaction)"
-      ],
-      "coverage": 1.0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://chennyzen.github.io/catch-the-coin-/",
-      "title": "Catch The Coin",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "not a game: nothing moved (0.00% changed in one second, 0.00% after input, no canvas reaction)",
-        "framing": "allowed",
-        "canvas": 2,
-        "canvas_ratio": 1,
-        "text_len": 2298,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/chennyzen-catch-the-coin.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: not a game: nothing moved (0.00% changed in one second, 0.00% after input, no canvas reaction)"
-        ]
-      }
-    },
-    "medicationforall--JewelGame": {
-      "id": "medicationforall--JewelGame",
-      "url": "https://medicationforall.github.io/JewelGame/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: text page, no game drawn (no canvas, 7.9% of pixels drawn)"
-      ],
-      "coverage": 0.232,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://medicationforall.github.io/JewelGame/",
-      "title": "JewelGame",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "text page, no game drawn (no canvas, 7.9% of pixels drawn)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.001,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/medicationforall-jewelgame.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: text page, no game drawn (no canvas, 7.9% of pixels drawn)"
-        ]
-      }
-    },
     "BuyMyBeard--dice-arithmetics": {
       "id": "BuyMyBeard--dice-arithmetics",
       "url": "https://raw.githack.com/BuyMyBeard/dice-arithmetics/master/index.html",
@@ -194783,52 +191473,6 @@
         ]
       }
     },
-    "DareDev256--match-3-bubble-game": {
-      "id": "DareDev256--match-3-bubble-game",
-      "url": "https://passion-pop.vercel.app",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 37.3% of the frame (under the 60% bar) and the page showed no text"
-      ],
-      "coverage": 0.373,
-      "visible": false,
-      "consoleErrors": [
-        "The Content Security Policy directive 'frame-ancestors' is ignored when delivered via a <meta> element.",
-        "X-Frame-Options may only be set via an HTTP header sent along with a document. It may not be set inside <meta>."
-      ],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://passion-pop.vercel.app",
-      "title": "Match 3 Bubble",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 37.3% of the frame (under the 60% bar) and the page showed no text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.373,
-        "text_len": 0,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/daredev256-match-3-bubble-game.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 37.3% of the frame (under the 60% bar) and the page showed no text"
-        ]
-      }
-    },
     "DhBarboza--tic-tac-toe": {
       "id": "DhBarboza--tic-tac-toe",
       "url": "https://raw.githack.com/DhBarboza/tic-tac-toe/main/app/index.html",
@@ -194916,49 +191560,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: frame could not be read: Error: frame.evaluate: Target crashed "
-        ]
-      }
-    },
-    "Shantodotdev--TicTo": {
-      "id": "Shantodotdev--TicTo",
-      "url": "https://ticto.vercel.app/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: text page, no game drawn (no canvas, 7.3% of pixels drawn)"
-      ],
-      "coverage": 0.578,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://ticto.vercel.app/",
-      "title": "TicTo",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "text page, no game drawn (no canvas, 7.3% of pixels drawn)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0,
-        "text_len": 248,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/shantodotdev-ticto.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: text page, no game drawn (no canvas, 7.3% of pixels drawn)"
         ]
       }
     },
@@ -196105,49 +192706,6 @@
         ]
       }
     },
-    "jdooley-clt--flappy-copilot": {
-      "id": "jdooley-clt--flappy-copilot",
-      "url": "https://jdooley-clt.github.io/flappy-copilot/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 36.6% of the frame (under the 60% bar) and the page showed little text"
-      ],
-      "coverage": 0.366,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://jdooley-clt.github.io/flappy-copilot/",
-      "title": "Flappy Copilot",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 36.6% of the frame (under the 60% bar) and the page showed little text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.327,
-        "text_len": 116,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/jdooley-clt-flappy-copilot.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 36.6% of the frame (under the 60% bar) and the page showed little text"
-        ]
-      }
-    },
     "markjspivey-xwisee--planet-eden": {
       "id": "markjspivey-xwisee--planet-eden",
       "url": "https://markjspivey-xwisee.github.io/planet-eden/",
@@ -196365,49 +192923,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: not a game: static page (no canvas, nothing moved, no reaction to input)"
-        ]
-      }
-    },
-    "shubhransh-gupta--hogwarts-harry-potter": {
-      "id": "shubhransh-gupta--hogwarts-harry-potter",
-      "url": "https://shubhransh-gupta.github.io/hogwarts-harry-potter/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: not a game: no new game, restart, start or undo control"
-      ],
-      "coverage": 0.04,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://shubhransh-gupta.github.io/hogwarts-harry-potter/",
-      "title": "Hogwarts Harry Potter",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "not a game: no new game, restart, start or undo control",
-        "framing": "allowed",
-        "canvas": 0,
-        "canvas_ratio": 0,
-        "text_len": 4000,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/shubhransh-gupta-hogwarts-harry-potter.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 7.9% of the frame (under the 40% bar)"
         ]
       }
     },
@@ -197163,49 +193678,6 @@
         ]
       }
     },
-    "HimanshuYadxx--snake-game": {
-      "id": "HimanshuYadxx--snake-game",
-      "url": "https://himanshuyadxx.github.io/snake-game/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: page did not settle inside 60s (runaway script or endless loading)"
-      ],
-      "coverage": 0.0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://himanshuyadxx.github.io/snake-game/",
-      "title": "Snake — HimanshuYadxx",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "page did not settle inside 60s (runaway script or endless loading)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": null,
-        "text_len": null,
-        "checked_at": "2026-12-12",
-        "screenshot": null
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: page did not settle inside 60s (runaway script or endless loading)"
-        ]
-      }
-    },
     "gamestudio42--ascii-racing": {
       "id": "gamestudio42--ascii-racing",
       "url": "https://gamestudio42.github.io/ascii-racing/",
@@ -197867,49 +194339,6 @@
         ]
       }
     },
-    "qwerrrtttyyy--minecraft-web-replica": {
-      "id": "qwerrrtttyyy--minecraft-web-replica",
-      "url": "https://qwerrrtttyyy.github.io/minecraft-web-replica/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: not a game: a tool, panel or other software"
-      ],
-      "coverage": 1.0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://qwerrrtttyyy.github.io/minecraft-web-replica/",
-      "title": "Minecraft Web Replica",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "not a game: a tool, panel or other software",
-        "framing": "allowed",
-        "canvas": 1,
-        "canvas_ratio": 1,
-        "text_len": 326,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/qwerrrtttyyy-minecraft-web-replica.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: not a game: a tool, panel or other software"
-        ]
-      }
-    },
     "gamestudio42--neo-urbe": {
       "id": "gamestudio42--neo-urbe",
       "url": "https://gamestudio42.github.io/neo-urbe/",
@@ -198061,49 +194490,6 @@
       "httpStatus": 200,
       "finalUrl": "https://caleb-guyer.github.io/recoil-foundry/",
       "title": "Recoil Foundry",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "page did not settle inside 60s (runaway script or endless loading)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": null,
-        "text_len": null,
-        "checked_at": "2026-12-12",
-        "screenshot": null
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: page did not settle inside 60s (runaway script or endless loading)"
-        ]
-      }
-    },
-    "gamestudio42--dead-sector": {
-      "id": "gamestudio42--dead-sector",
-      "url": "https://gamestudio42.github.io/dead-sector/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: page did not settle inside 60s (runaway script or endless loading)"
-      ],
-      "coverage": 0.0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://gamestudio42.github.io/dead-sector/",
-      "title": "Dead Sector",
       "loadMs": null,
       "stable": true,
       "screenshot": null,
@@ -199006,49 +195392,6 @@
         ]
       }
     },
-    "vkopitsa--browser-shooter": {
-      "id": "vkopitsa--browser-shooter",
-      "url": "https://vkopitsa.github.io/browser-shooter/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: page did not settle inside 60s (runaway script or endless loading)"
-      ],
-      "coverage": 0.0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://vkopitsa.github.io/browser-shooter/",
-      "title": "Browser Shooter",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "page did not settle inside 60s (runaway script or endless loading)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": null,
-        "text_len": null,
-        "checked_at": "2026-12-12",
-        "screenshot": null
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: page did not settle inside 60s (runaway script or endless loading)"
-        ]
-      }
-    },
     "soham2008xyz--cs2-clone": {
       "id": "soham2008xyz--cs2-clone",
       "url": "https://soham2008xyz.github.io/cs2-clone/",
@@ -199833,49 +196176,6 @@
         ]
       }
     },
-    "rdpharr--wordfront": {
-      "id": "rdpharr--wordfront",
-      "url": "https://rdpharr.github.io/wordfront/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 32.5% of the frame (under the 60% bar) and the page showed little text"
-      ],
-      "coverage": 0.325,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://rdpharr.github.io/wordfront/",
-      "title": "Wordfront",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 32.5% of the frame (under the 60% bar) and the page showed little text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.316,
-        "text_len": 219,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/rdpharr-wordfront.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 32.5% of the frame (under the 60% bar) and the page showed little text"
-        ]
-      }
-    },
     "Veatec22--best-wipe": {
       "id": "Veatec22--best-wipe",
       "url": "https://veatec22.github.io/best-wipe/",
@@ -200092,51 +196392,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: frame could not be read: Error: frame.evaluate: Target crashed "
-        ]
-      }
-    },
-    "LuisEduardoGE--backrooms-game": {
-      "id": "LuisEduardoGE--backrooms-game",
-      "url": "https://luiseduardoge.github.io/backrooms-game/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: frame could not be read: Error: timeout dom read"
-      ],
-      "coverage": 0.0,
-      "visible": false,
-      "consoleErrors": [
-        "screenshot: Error: timeout screenshot"
-      ],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://luiseduardoge.github.io/backrooms-game/",
-      "title": "Backrooms — LuisEduardoGE",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "frame could not be read: Error: timeout dom read",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": null,
-        "text_len": null,
-        "checked_at": "2026-12-12",
-        "screenshot": null
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: frame could not be read: Error: timeout dom read"
         ]
       }
     },
@@ -201149,54 +197404,6 @@
         ]
       }
     },
-    "WilsonNet--golpe": {
-      "id": "WilsonNet--golpe",
-      "url": "https://golpe.quest/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: not a game: no score, turn, player, lives or moves label before the click"
-      ],
-      "coverage": 0.998,
-      "visible": false,
-      "consoleErrors": [
-        "Failed to load resource: net::ERR_CONNECTION_REFUSED",
-        "Failed to load resource: net::ERR_CONNECTION_REFUSED",
-        "Failed to load resource: net::ERR_CONNECTION_REFUSED",
-        "Failed to load resource: net::ERR_CONNECTION_REFUSED"
-      ],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://golpe.quest/",
-      "title": "Golpe",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "not a game: no score, turn, player, lives or moves label before the click",
-        "framing": "allowed",
-        "canvas": 0,
-        "canvas_ratio": 0,
-        "text_len": 4000,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/wilsonnet-golpe.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 23.8% of the frame (under the 40% bar)"
-        ]
-      }
-    },
     "607011--tracer": {
       "id": "607011--tracer",
       "url": "https://607011.github.io/tracer/",
@@ -202114,49 +198321,6 @@
         ]
       }
     },
-    "hammadshakeelai--pacman": {
-      "id": "hammadshakeelai--pacman",
-      "url": "https://hammadshakeelai.github.io/pacman/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: content covered 27.5% of the frame (under the 60% bar) and the page showed little text"
-      ],
-      "coverage": 0.275,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://hammadshakeelai.github.io/pacman/",
-      "title": "Pacman — hammadshakeelai",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "content covered 27.5% of the frame (under the 60% bar) and the page showed little text",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": 0.275,
-        "text_len": 186,
-        "checked_at": "2026-12-12",
-        "screenshot": "data/shots/hammadshakeelai-pacman.jpg"
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: content covered 27.5% of the frame (under the 60% bar) and the page showed little text"
-        ]
-      }
-    },
     "YasirAwan4831--star-game-arcade-pro": {
       "id": "YasirAwan4831--star-game-arcade-pro",
       "url": "https://star-game-arcade-pro.vercel.app",
@@ -202285,49 +198449,6 @@
         "pass": false,
         "reasons": [
           "hunt gate: text page, no game drawn (no canvas, 2.1% of pixels drawn)"
-        ]
-      }
-    },
-    "xnt--luna-adventures": {
-      "id": "xnt--luna-adventures",
-      "url": "https://xnt.github.io/luna-adventures/",
-      "viewport": "1280x720",
-      "checked": "2026-12-12",
-      "pass": false,
-      "reasons": [
-        "hunt gate: page did not settle inside 60s (runaway script or endless loading)"
-      ],
-      "coverage": 0.0,
-      "visible": false,
-      "consoleErrors": [],
-      "frameEscape": false,
-      "needsScroll": false,
-      "pluginPrompt": false,
-      "errorPage": false,
-      "download": false,
-      "httpStatus": 200,
-      "finalUrl": "https://xnt.github.io/luna-adventures/",
-      "title": "Luna Adventures",
-      "loadMs": null,
-      "stable": true,
-      "screenshot": null,
-      "score": 0,
-      "parts": {},
-      "source": "hunt4",
-      "hunt": {
-        "status": "rejected",
-        "reason": "page did not settle inside 60s (runaway script or endless loading)",
-        "framing": "allowed",
-        "canvas": null,
-        "canvas_ratio": null,
-        "text_len": null,
-        "checked_at": "2026-12-12",
-        "screenshot": null
-      },
-      "previous": {
-        "pass": false,
-        "reasons": [
-          "hunt gate: page did not settle inside 60s (runaway script or endless loading)"
         ]
       }
     },
