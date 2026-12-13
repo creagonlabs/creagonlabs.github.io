@@ -151295,15 +151295,24 @@
     "stars": 39,
     "play": {
       "url": "https://jgpaiva.github.io/minesweeper/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://jgpaiva.github.io/minesweeper/"
+        "checked": "2026-12-13",
+        "final_url": "https://jgpaiva.github.io/minesweeper/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.4861,
+          "idle_motion": 0,
+          "input_motion": 0.2463,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "monscriser/UFC3MONS",
@@ -152972,15 +152981,24 @@
     "stars": 36,
     "play": {
       "url": "https://dommmel.github.io/coffee-snake/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://dommmel.github.io/coffee-snake/"
+        "checked": "2026-12-13",
+        "final_url": "https://dommmel.github.io/coffee-snake/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0,
+          "idle_motion": 0,
+          "input_motion": 0.0047,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "brianyu28/tenacity",
@@ -153791,15 +153809,24 @@
     "stars": 34,
     "play": {
       "url": "https://ubershmekel.github.io/nihongo-shooter/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://ubershmekel.github.io/nihongo-shooter/"
+        "checked": "2026-12-13",
+        "final_url": "https://ubershmekel.github.io/nihongo-shooter/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.3611,
+          "idle_motion": 0,
+          "input_motion": 0.0287,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "WiIIiam278/BCSDS",
@@ -154298,15 +154325,24 @@
     "stars": 33,
     "play": {
       "url": "https://victorribeiro.com/carGamePerceptron/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://victorribeiro.com/carGamePerceptron/"
+        "checked": "2026-12-13",
+        "final_url": "https://victorribeiro.com/carGamePerceptron/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.625,
+          "idle_motion": 0.0266,
+          "input_motion": 0.0057,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "ictrobot/Cubes",
@@ -154493,15 +154529,24 @@
     "stars": 33,
     "play": {
       "url": "https://fhtr.org/runfield/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://fhtr.org/runfield/"
+        "checked": "2026-12-13",
+        "final_url": "https://fhtr.org/runfield/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.6806,
+          "idle_motion": 0.5114,
+          "input_motion": 0.3083,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "DaanVanYperen/odb-naturally-selected-2d",
@@ -154610,15 +154655,24 @@
     "stars": 32,
     "play": {
       "url": "https://ziap.github.io/2048-ai/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://ziap.github.io/2048-ai/"
+        "checked": "2026-12-13",
+        "final_url": "https://ziap.github.io/2048-ai/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.3958,
+          "idle_motion": 0,
+          "input_motion": 0.2206,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "AdamWhiteHat/Roguelike-Procedual-Cave-Generator",
@@ -155195,15 +155249,24 @@
     "stars": 31,
     "play": {
       "url": "https://semibran.github.io/tactics/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://semibran.github.io/tactics/"
+        "checked": "2026-12-13",
+        "final_url": "https://semibran.github.io/tactics/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.2986,
+          "idle_motion": 0.0135,
+          "input_motion": 0.0173,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "nekocode/neko-island",
@@ -155546,15 +155609,24 @@
     "stars": 30,
     "play": {
       "url": "https://shtange.github.io/bushed-bricks/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://shtange.github.io/bushed-bricks/"
+        "checked": "2026-12-13",
+        "final_url": "https://shtange.github.io/bushed-bricks/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.1389,
+          "idle_motion": 0,
+          "input_motion": 0.062,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "TMBilalTM/passwordgame",
@@ -157378,16 +157450,25 @@
     "origin": "hunt4",
     "stars": 28,
     "play": {
-      "url": "https://rpsgame-amirallami.vercel.app",
-      "embed": true,
-      "mode": "embed",
+      "url": "https://rpsgame-amirallami.vercel.app/",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://rpsgame-amirallami.vercel.app"
+        "checked": "2026-12-13",
+        "final_url": "https://rpsgame-amirallami.vercel.app/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.1875,
+          "idle_motion": 0,
+          "input_motion": 0.0946,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "toprak1224/Toprak-Steam-Cracker",
@@ -157691,15 +157772,24 @@
     "stars": 27,
     "play": {
       "url": "https://oleksandryehorov.github.io/minesweeper/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://oleksandryehorov.github.io/minesweeper/"
+        "checked": "2026-12-13",
+        "final_url": "https://oleksandryehorov.github.io/minesweeper/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.1389,
+          "idle_motion": 0,
+          "input_motion": 0.0188,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "maxmahlke/rocks",
@@ -158978,15 +159068,24 @@
     "stars": 26,
     "play": {
       "url": "https://calanthe.github.io/mastermind/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://calanthe.github.io/mastermind/"
+        "checked": "2026-12-13",
+        "final_url": "https://calanthe.github.io/mastermind/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.0278,
+          "idle_motion": 0,
+          "input_motion": 0.0172,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "fvtt-fria-ligan/twilight2000-foundry-vtt",
@@ -159641,15 +159740,24 @@
     "stars": 25,
     "play": {
       "url": "https://leeyiyuan.github.io/2048ai/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
         "checked": "2026-12-13",
-        "final_url": "https://leeyiyuan.github.io/2048ai/"
+        "final_url": "https://leeyiyuan.github.io/2048ai/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.3403,
+          "idle_motion": 0,
+          "input_motion": 0.2519,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "U7P4L-IN/TIC-TAC-TOE",
@@ -162175,16 +162283,25 @@
     "origin": "hunt4",
     "stars": 21,
     "play": {
-      "url": "https://android-xiangqi-offline.netlify.app/",
-      "embed": true,
-      "mode": "embed",
+      "url": "https://dffge552.github.io/xiangqi-pwa-offline/",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://android-xiangqi-offline.netlify.app/"
+        "checked": "2026-12-13",
+        "final_url": "https://dffge552.github.io/xiangqi-pwa-offline/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.3681,
+          "idle_motion": 0,
+          "input_motion": 0.009,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "cxong/Beatrix",
@@ -164282,15 +164399,24 @@
     "stars": 19,
     "play": {
       "url": "https://iamchrismiller.github.io/responsive-snake/example/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://iamchrismiller.github.io/responsive-snake/example/"
+        "checked": "2026-12-13",
+        "final_url": "https://iamchrismiller.github.io/responsive-snake/example/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.8194,
+          "idle_motion": 0.0017,
+          "input_motion": 0.0041,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "softvar/save-the-forest",
@@ -164594,15 +164720,24 @@
     "stars": 19,
     "play": {
       "url": "https://picreact.vercel.app/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://picreact.vercel.app/"
+        "checked": "2026-12-13",
+        "final_url": "https://picreact.vercel.app/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.2639,
+          "idle_motion": 0,
+          "input_motion": 0.0334,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "LunarTides/Hearthstone.js",
@@ -166232,15 +166367,24 @@
     "stars": 18,
     "play": {
       "url": "https://nabeelshar.github.io/Retro-Brick-Game/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://nabeelshar.github.io/Retro-Brick-Game/"
+        "checked": "2026-12-13",
+        "final_url": "https://nabeelshar.github.io/Retro-Brick-Game/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.4583,
+          "idle_motion": 0.0001,
+          "input_motion": 0.0495,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "bridge-mind/voxelcraft",
@@ -167519,15 +167663,24 @@
     "stars": 16,
     "play": {
       "url": "https://nibble-4bits.github.io/Sudoku-Solver-Visualizer/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
         "checked": "2026-12-13",
-        "final_url": "https://nibble-4bits.github.io/Sudoku-Solver-Visualizer/"
+        "final_url": "https://nibble-4bits.github.io/Sudoku-Solver-Visualizer/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.1528,
+          "idle_motion": 0,
+          "input_motion": 0.0508,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "atisharma/chasm",
@@ -168923,15 +169076,24 @@
     "stars": 15,
     "play": {
       "url": "https://attogram.github.io/EightQueens/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://attogram.github.io/EightQueens/"
+        "checked": "2026-12-13",
+        "final_url": "https://attogram.github.io/EightQueens/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.2917,
+          "idle_motion": 0,
+          "input_motion": 0.0063,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "BBarisKilic/One-Dungeon",
@@ -169430,15 +169592,24 @@
     "stars": 15,
     "play": {
       "url": "https://ludo.avinashv.dev/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://ludo.avinashv.dev/"
+        "checked": "2026-12-13",
+        "final_url": "https://ludo.avinashv.dev/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.4444,
+          "idle_motion": 0,
+          "input_motion": 0.1524,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "stur86/nine-patch-react",
@@ -169624,16 +169795,25 @@
     "origin": "hunt4",
     "stars": 15,
     "play": {
-      "url": "https://hexawar.io",
-      "embed": true,
-      "mode": "embed",
+      "url": "https://www.hexawar.io/",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://hexawar.io"
+        "checked": "2026-12-13",
+        "final_url": "https://www.hexawar.io/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.7083,
+          "idle_motion": 0,
+          "input_motion": 0.4434,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "dbl8005/repos-and-dungeons",
@@ -169703,15 +169883,24 @@
     "stars": 15,
     "play": {
       "url": "https://martinteevarga.github.io/FlyingDandelion/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://martinteevarga.github.io/FlyingDandelion/"
+        "checked": "2026-12-13",
+        "final_url": "https://martinteevarga.github.io/FlyingDandelion/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.375,
+          "idle_motion": 0,
+          "input_motion": 0.0583,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "maddox05/ruffle-example",
@@ -169781,15 +169970,24 @@
     "stars": 15,
     "play": {
       "url": "https://pranshuparmar.github.io/downhill-mayhem/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://pranshuparmar.github.io/downhill-mayhem/"
+        "checked": "2026-12-13",
+        "final_url": "https://pranshuparmar.github.io/downhill-mayhem/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.5833,
+          "idle_motion": 0.6392,
+          "input_motion": 0.4384,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "adrianmelic/codex-questforge",
@@ -170912,15 +171110,24 @@
     "stars": 14,
     "play": {
       "url": "https://tranhuudat2004.github.io/Caro-Board/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://tranhuudat2004.github.io/Caro-Board/"
+        "checked": "2026-12-13",
+        "final_url": "https://tranhuudat2004.github.io/Caro-Board/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.0278,
+          "idle_motion": 0,
+          "input_motion": 0.0641,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "danaugrs/royal-ur",
@@ -172277,15 +172484,24 @@
     "stars": 13,
     "play": {
       "url": "https://clucle.github.io/omok/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://clucle.github.io/omok/"
+        "checked": "2026-12-13",
+        "final_url": "https://clucle.github.io/omok/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.4444,
+          "idle_motion": 0,
+          "input_motion": 0.0015,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "Amey-Thakur/PONG-GAME",
@@ -173954,15 +174170,24 @@
     "stars": 13,
     "play": {
       "url": "https://space-pixel-shooter.vercel.app/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://space-pixel-shooter.vercel.app/"
+        "checked": "2026-12-13",
+        "final_url": "https://space-pixel-shooter.vercel.app/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0,
+          "idle_motion": 0.024,
+          "input_motion": 0.1175,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "JettTech/holochain-games-ui",
@@ -174110,15 +174335,24 @@
     "stars": 13,
     "play": {
       "url": "https://samyvera.github.io/bonoeil-game/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://samyvera.github.io/bonoeil-game/"
+        "checked": "2026-12-13",
+        "final_url": "https://samyvera.github.io/bonoeil-game/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.875,
+          "idle_motion": 0.2038,
+          "input_motion": 0.0768,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "Fast0n/HamsterKombatMiniGame",
@@ -174383,15 +174617,24 @@
     "stars": 13,
     "play": {
       "url": "https://rock-paper-scissors-frontend.netlify.app/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://rock-paper-scissors-frontend.netlify.app/"
+        "checked": "2026-12-13",
+        "final_url": "https://rock-paper-scissors-frontend.netlify.app/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.2569,
+          "idle_motion": 0,
+          "input_motion": 0.181,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "sgaumin/LD53",
@@ -174578,15 +174821,24 @@
     "stars": 12,
     "play": {
       "url": "https://phduarte.github.io/tetris/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://phduarte.github.io/tetris/"
+        "checked": "2026-12-13",
+        "final_url": "https://phduarte.github.io/tetris/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.2153,
+          "idle_motion": 0,
+          "input_motion": 0.2305,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "AbdallahHemdan/SpaceTrippers",
@@ -175202,15 +175454,24 @@
     "stars": 12,
     "play": {
       "url": "https://konradlinkowski.github.io/Stack/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://konradlinkowski.github.io/Stack/"
+        "checked": "2026-12-13",
+        "final_url": "https://konradlinkowski.github.io/Stack/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.1389,
+          "idle_motion": 0.0603,
+          "input_motion": 0.0394,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "jasoncabot/fallen",
@@ -175319,15 +175580,24 @@
     "stars": 12,
     "play": {
       "url": "https://mine-sweeper-git-main-gaoxiaoduan.vercel.app/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://mine-sweeper-git-main-gaoxiaoduan.vercel.app/"
+        "checked": "2026-12-13",
+        "final_url": "https://mine-sweeper-git-main-gaoxiaoduan.vercel.app/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.6181,
+          "idle_motion": 0,
+          "input_motion": 0.0044,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "OpenQuester/OpenQuester",
@@ -176021,15 +176291,24 @@
     "stars": 12,
     "play": {
       "url": "https://quekaihua.github.io/brick-game/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://quekaihua.github.io/brick-game/"
+        "checked": "2026-12-13",
+        "final_url": "https://quekaihua.github.io/brick-game/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.4583,
+          "idle_motion": 0.0001,
+          "input_motion": 0.0495,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "pegasus-1998/horrible-game",
@@ -176684,15 +176963,24 @@
     "stars": 11,
     "play": {
       "url": "https://joomy.korkutblech.com/rocqsweeper/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://joomy.korkutblech.com/rocqsweeper/"
+        "checked": "2026-12-13",
+        "final_url": "https://joomy.korkutblech.com/rocqsweeper/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.2917,
+          "idle_motion": 0,
+          "input_motion": 0.0025,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "Noah2610/pong-cli",
@@ -178360,16 +178648,25 @@
     "origin": "hunt4",
     "stars": 11,
     "play": {
-      "url": "https://alvinwan.github.io/lightful/",
-      "embed": true,
-      "mode": "embed",
+      "url": "https://lightful.alvinwan.com/",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://alvinwan.github.io/lightful/"
+        "checked": "2026-12-13",
+        "final_url": "https://lightful.alvinwan.com/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.1389,
+          "idle_motion": 0.168,
+          "input_motion": 0.0544,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "bocaletto-luca/Videogames-Database",
@@ -179141,15 +179438,24 @@
     "stars": 10,
     "play": {
       "url": "https://nhahan.github.io/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://nhahan.github.io/"
+        "checked": "2026-12-13",
+        "final_url": "https://nhahan.github.io/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.625,
+          "idle_motion": 0.0052,
+          "input_motion": 0.0816,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "dasheck0/robots",
@@ -179297,15 +179603,24 @@
     "stars": 10,
     "play": {
       "url": "https://bocaletto-luca.github.io/Backgammon/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://bocaletto-luca.github.io/Backgammon/"
+        "checked": "2026-12-13",
+        "final_url": "https://bocaletto-luca.github.io/Backgammon/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.25,
+          "idle_motion": 0,
+          "input_motion": 0.0055,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "bocaletto-luca/Domino",
@@ -179843,15 +180158,24 @@
     "stars": 10,
     "play": {
       "url": "https://huacnlee.github.io/mahjong/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://huacnlee.github.io/mahjong/"
+        "checked": "2026-12-13",
+        "final_url": "https://huacnlee.github.io/mahjong/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.5208,
+          "idle_motion": 0.2829,
+          "input_motion": 0.0198,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "StarKnightt/island",
@@ -179960,15 +180284,24 @@
     "stars": 10,
     "play": {
       "url": "https://retris.world/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://retris.world/"
+        "checked": "2026-12-13",
+        "final_url": "https://retris.world/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.0764,
+          "idle_motion": 0.0005,
+          "input_motion": 0.1833,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "siggame/Cerveau",
@@ -181013,15 +181346,24 @@
     "stars": 9,
     "play": {
       "url": "https://bocaletto-luca.github.io/Mahjong-Solitaire/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://bocaletto-luca.github.io/Mahjong-Solitaire/"
+        "checked": "2026-12-13",
+        "final_url": "https://bocaletto-luca.github.io/Mahjong-Solitaire/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.7917,
+          "idle_motion": 0,
+          "input_motion": 0.1216,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "bocaletto-luca/Roulette",
@@ -181052,15 +181394,24 @@
     "stars": 9,
     "play": {
       "url": "https://bocaletto-luca.github.io/Roulette/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://bocaletto-luca.github.io/Roulette/"
+        "checked": "2026-12-13",
+        "final_url": "https://bocaletto-luca.github.io/Roulette/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.25,
+          "idle_motion": 0,
+          "input_motion": 0.2207,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "bocaletto-luca/Connect-Four-Two-Player",
@@ -181441,16 +181792,25 @@
     "origin": "hunt4",
     "stars": 9,
     "play": {
-      "url": "https://infinite-go.com",
-      "embed": true,
-      "mode": "embed",
+      "url": "https://infinite-go.com/",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://infinite-go.com"
+        "checked": "2026-12-13",
+        "final_url": "https://infinite-go.com/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.5,
+          "idle_motion": 0,
+          "input_motion": 0.3498,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "ankitkanojia/jigsaw-puzzle",
@@ -181871,15 +182231,24 @@
     "stars": 9,
     "play": {
       "url": "https://quantuminformation.github.io/youtube-space-invaders/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://quantuminformation.github.io/youtube-space-invaders/"
+        "checked": "2026-12-13",
+        "final_url": "https://quantuminformation.github.io/youtube-space-invaders/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.0417,
+          "idle_motion": 0.0028,
+          "input_motion": 0.0032,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "Vermouth1995/MatchThreeGame",
@@ -182222,15 +182591,24 @@
     "stars": 9,
     "play": {
       "url": "https://ljy969.github.io/DEAL-OR-NO-DEAL/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://ljy969.github.io/DEAL-OR-NO-DEAL/"
+        "checked": "2026-12-13",
+        "final_url": "https://ljy969.github.io/DEAL-OR-NO-DEAL/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.2778,
+          "idle_motion": 0.0003,
+          "input_motion": 0.0103,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "wanikhawar/ferris-forge",
@@ -183626,15 +184004,24 @@
     "stars": 8,
     "play": {
       "url": "https://devtony101.github.io/gasteroids/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://devtony101.github.io/gasteroids/"
+        "checked": "2026-12-13",
+        "final_url": "https://devtony101.github.io/gasteroids/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.0139,
+          "idle_motion": 0.0029,
+          "input_motion": 0.007,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "tenpaMk2/excalibur-examples",
@@ -183899,15 +184286,24 @@
     "stars": 8,
     "play": {
       "url": "https://bocaletto-luca.github.io/Labyrinth/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://bocaletto-luca.github.io/Labyrinth/"
+        "checked": "2026-12-13",
+        "final_url": "https://bocaletto-luca.github.io/Labyrinth/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.1319,
+          "idle_motion": 0.0047,
+          "input_motion": 0.0172,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "bocaletto-luca/Bomberman",
@@ -183938,15 +184334,24 @@
     "stars": 8,
     "play": {
       "url": "https://bocaletto-luca.github.io/Bomberman/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://bocaletto-luca.github.io/Bomberman/"
+        "checked": "2026-12-13",
+        "final_url": "https://bocaletto-luca.github.io/Bomberman/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0,
+          "idle_motion": 0,
+          "input_motion": 0.1982,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "Privex-chat/audyn",
@@ -184717,16 +185122,25 @@
     "origin": "hunt4",
     "stars": 8,
     "play": {
-      "url": "https://dofusjs.onrender.com",
-      "embed": true,
-      "mode": "embed",
+      "url": "https://dofusjs.onrender.com/",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://dofusjs.onrender.com"
+        "checked": "2026-12-13",
+        "final_url": "https://dofusjs.onrender.com/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.0833,
+          "idle_motion": 0.0007,
+          "input_motion": 0.0022,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "amoreo140/cinderbelt",
@@ -184757,15 +185171,24 @@
     "stars": 8,
     "play": {
       "url": "https://amoreo140.github.io/cinderbelt/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://amoreo140.github.io/cinderbelt/"
+        "checked": "2026-12-13",
+        "final_url": "https://amoreo140.github.io/cinderbelt/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.5625,
+          "idle_motion": 0.0019,
+          "input_motion": 0.1125,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "infidel-/parasite",
@@ -185459,15 +185882,24 @@
     "stars": 7,
     "play": {
       "url": "https://mingli1.github.io/Symbol/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://mingli1.github.io/Symbol/"
+        "checked": "2026-12-13",
+        "final_url": "https://mingli1.github.io/Symbol/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.4236,
+          "idle_motion": 0.1509,
+          "input_motion": 0.1537,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "SnoringCatGames/inner-tube-climber",
@@ -185888,15 +186320,24 @@
     "stars": 7,
     "play": {
       "url": "https://takosenpai2687.github.io/doodle-jump/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://takosenpai2687.github.io/doodle-jump/"
+        "checked": "2026-12-13",
+        "final_url": "https://takosenpai2687.github.io/doodle-jump/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.375,
+          "idle_motion": 0.0103,
+          "input_motion": 0.1006,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "diteix/lil-square-of-eight",
@@ -186550,16 +186991,25 @@
     "origin": "hunt4",
     "stars": 7,
     "play": {
-      "url": "https://okey-card-game.netlify.app",
-      "embed": true,
-      "mode": "embed",
+      "url": "https://okey-card-game.netlify.app/",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://okey-card-game.netlify.app"
+        "checked": "2026-12-13",
+        "final_url": "https://okey-card-game.netlify.app/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.0972,
+          "idle_motion": 0,
+          "input_motion": 0.0619,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "8tp/Coup",
@@ -187642,16 +188092,25 @@
     "origin": "hunt4",
     "stars": 7,
     "play": {
-      "url": "https://travessia-game.vercel.app",
-      "embed": true,
-      "mode": "embed",
+      "url": "https://travessia-game.vercel.app/",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://travessia-game.vercel.app"
+        "checked": "2026-12-13",
+        "final_url": "https://travessia-game.vercel.app/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.2431,
+          "idle_motion": 0.0223,
+          "input_motion": 0.0223,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "bihanviranga/tetris-minimal-js",
@@ -187681,16 +188140,25 @@
     "origin": "hunt4",
     "stars": 7,
     "play": {
-      "url": "https://bihanviranga.github.io/tetris-minimal-js/",
-      "embed": true,
-      "mode": "embed",
+      "url": "https://bihan.lk/tetris-minimal-js/",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://bihanviranga.github.io/tetris-minimal-js/"
+        "checked": "2026-12-13",
+        "final_url": "https://bihan.lk/tetris-minimal-js/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.375,
+          "idle_motion": 0.0072,
+          "input_motion": 0.0072,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "pmd-fan-web/pmd-fan-web.github.io",
@@ -189593,15 +190061,24 @@
     "stars": 6,
     "play": {
       "url": "https://sagnikghoshcr7.github.io/Covid-Fighters/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://sagnikghoshcr7.github.io/Covid-Fighters/"
+        "checked": "2026-12-13",
+        "final_url": "https://sagnikghoshcr7.github.io/Covid-Fighters/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.375,
+          "idle_motion": 0.0146,
+          "input_motion": 0.0152,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "sinc0115/colouring-book",
@@ -191114,15 +191591,24 @@
     "stars": 6,
     "play": {
       "url": "https://manual-brick-breaker.netlify.app/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://manual-brick-breaker.netlify.app/"
+        "checked": "2026-12-13",
+        "final_url": "https://manual-brick-breaker.netlify.app/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.0694,
+          "idle_motion": 0,
+          "input_motion": 0.3094,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "appleweiping/overdrive-city",
@@ -191231,15 +191717,24 @@
     "stars": 6,
     "play": {
       "url": "https://zeikar.dev/cimulity/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://zeikar.dev/cimulity/"
+        "checked": "2026-12-13",
+        "final_url": "https://zeikar.dev/cimulity/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 1,
+          "idle_motion": 0,
+          "input_motion": 0.0074,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "religa/stepfever",
@@ -192362,15 +192857,24 @@
     "stars": 5,
     "play": {
       "url": "https://kanagrou.github.io/flappy-bird/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://kanagrou.github.io/flappy-bird/"
+        "checked": "2026-12-13",
+        "final_url": "https://kanagrou.github.io/flappy-bird/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.1944,
+          "idle_motion": 0.0007,
+          "input_motion": 0.0079,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "narraeon/narraeon",
@@ -192518,15 +193022,24 @@
     "stars": 5,
     "play": {
       "url": "https://import-this.github.io/xor/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://import-this.github.io/xor/"
+        "checked": "2026-12-13",
+        "final_url": "https://import-this.github.io/xor/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.4444,
+          "idle_motion": 0.0294,
+          "input_motion": 0.3494,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "luizbizzio/scandeck",
@@ -193610,15 +194123,24 @@
     "stars": 5,
     "play": {
       "url": "https://mewmewdevart.github.io/SnakeGame/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://mewmewdevart.github.io/SnakeGame/"
+        "checked": "2026-12-13",
+        "final_url": "https://mewmewdevart.github.io/SnakeGame/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.1875,
+          "idle_motion": 0.0022,
+          "input_motion": 0.0022,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "alextselegidis-games/spaceguard",
@@ -195209,15 +195731,24 @@
     "stars": 5,
     "play": {
       "url": "https://piecioshka.github.io/game-snooker/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://piecioshka.github.io/game-snooker/"
+        "checked": "2026-12-13",
+        "final_url": "https://piecioshka.github.io/game-snooker/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.4167,
+          "idle_motion": 0.0031,
+          "input_motion": 0.0064,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "ptpt/SlidingPuzzle",
@@ -195247,16 +195778,25 @@
     "origin": "hunt4",
     "stars": 5,
     "play": {
-      "url": "https://ptpt.github.io/SlidingPuzzle/",
-      "embed": true,
-      "mode": "embed",
+      "url": "http://taopeng.me/SlidingPuzzle/",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://ptpt.github.io/SlidingPuzzle/"
+        "checked": "2026-12-13",
+        "final_url": "http://taopeng.me/SlidingPuzzle/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.0347,
+          "idle_motion": 0,
+          "input_motion": 0.0543,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "rajchandra3/color-game",
@@ -195793,16 +196333,25 @@
     "origin": "hunt4",
     "stars": 5,
     "play": {
-      "url": "https://motorcycle-game.vercel.app",
-      "embed": true,
-      "mode": "embed",
+      "url": "https://motorcycle-game.vercel.app/",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://motorcycle-game.vercel.app"
+        "checked": "2026-12-13",
+        "final_url": "https://motorcycle-game.vercel.app/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.2431,
+          "idle_motion": 0.0119,
+          "input_motion": 0.012,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "goncy/bottle-flip-game",
@@ -195911,15 +196460,24 @@
     "stars": 5,
     "play": {
       "url": "https://firefoxos-gamedev.github.io/foxnoid-html5-game/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://firefoxos-gamedev.github.io/foxnoid-html5-game/"
+        "checked": "2026-12-13",
+        "final_url": "https://firefoxos-gamedev.github.io/foxnoid-html5-game/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.1667,
+          "idle_motion": 0.0006,
+          "input_motion": 0.0014,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "FoamyGuy/Javascript-Text-Based-Adventure-Game-Builder",
@@ -196535,15 +197093,24 @@
     "stars": 4,
     "play": {
       "url": "https://ptprashanttripathi.github.io/PuzzleGame/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://ptprashanttripathi.github.io/PuzzleGame/"
+        "checked": "2026-12-13",
+        "final_url": "https://ptprashanttripathi.github.io/PuzzleGame/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.2083,
+          "idle_motion": 0,
+          "input_motion": 0.0124,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "zby-zy/nostalgic-snake-game",
@@ -196613,15 +197180,24 @@
     "stars": 4,
     "play": {
       "url": "https://alliterhorst.github.io/ember-game/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://alliterhorst.github.io/ember-game/"
+        "checked": "2026-12-13",
+        "final_url": "https://alliterhorst.github.io/ember-game/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.0139,
+          "idle_motion": 0.0015,
+          "input_motion": 0.0247,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "technicalnihilist-lgtm/Voxel-Racing",
@@ -196769,15 +197345,24 @@
     "stars": 4,
     "play": {
       "url": "https://qianwinner.github.io/Tank-battle/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://qianwinner.github.io/Tank-battle/"
+        "checked": "2026-12-13",
+        "final_url": "https://qianwinner.github.io/Tank-battle/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.0347,
+          "idle_motion": 0,
+          "input_motion": 0.4449,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "pixel-fabian/are-you",
@@ -197470,16 +198055,25 @@
     "origin": "hunt4",
     "stars": 4,
     "play": {
-      "url": "https://vector-storm.vercel.app",
-      "embed": true,
-      "mode": "embed",
+      "url": "https://vector-storm.vercel.app/",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://vector-storm.vercel.app"
+        "checked": "2026-12-13",
+        "final_url": "https://vector-storm.vercel.app/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0,
+          "idle_motion": 0.0181,
+          "input_motion": 0.0268,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "johnnyawesome/ConnectedParticles",
@@ -197627,15 +198221,24 @@
     "stars": 4,
     "play": {
       "url": "https://jvidaln.github.io/brick-game-car-racing/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://jvidaln.github.io/brick-game-car-racing/"
+        "checked": "2026-12-13",
+        "final_url": "https://jvidaln.github.io/brick-game-car-racing/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.1875,
+          "idle_motion": 0.0044,
+          "input_motion": 0.0046,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "Zabrafax/adhd-trap",
@@ -197860,16 +198463,25 @@
     "origin": "hunt4",
     "stars": 4,
     "play": {
-      "url": "https://snake-game-sepia.vercel.app",
-      "embed": true,
-      "mode": "embed",
+      "url": "https://snake-game-sepia.vercel.app/",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://snake-game-sepia.vercel.app"
+        "checked": "2026-12-13",
+        "final_url": "https://snake-game-sepia.vercel.app/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.3889,
+          "idle_motion": 0.0022,
+          "input_motion": 0.0022,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "Abhiguy/MBPUWeb",
