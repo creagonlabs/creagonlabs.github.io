@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T07:39:17+00:00",
+ "generated": "2026-12-13T08:27:57+00:00",
  "viewport": "1280x720",
  "rule": "see data/recover-queue.json",
  "recovered": [
@@ -1344,6 +1344,822 @@
     "shot": ".quality/recover/1379475267-svg-string-blade.png",
     "title": "String Blade",
     "checked": "2026-12-13T07:32:57.675Z"
+   }
+  },
+  {
+   "id": "iliagrigorevdev-tangram",
+   "play_url": "https://iliagrigorevdev.github.io/tangram/",
+   "evidence": {
+    "coverage": 0.2292,
+    "idle": 0,
+    "input": 0.3652,
+    "shot": ".quality/recover/iliagrigorevdev-tangram.png",
+    "title": "Tangram",
+    "checked": "2026-12-13T07:41:11.405Z"
+   }
+  },
+  {
+   "id": "spixs-tinybubbles",
+   "play_url": "https://spixs.github.io/TinyBubbles/",
+   "evidence": {
+    "coverage": 0.0139,
+    "idle": 0,
+    "input": 0.1911,
+    "shot": ".quality/recover/spixs-tinybubbles.png",
+    "title": "TinyBubbles \u00b7 play the 4 KB C64 bubble shooter in your browser",
+    "checked": "2026-12-13T07:41:16.695Z"
+   }
+  },
+  {
+   "id": "amitdas4321-bubble-shooter",
+   "play_url": "https://amitdas4321.github.io/Bubble-Shooter/",
+   "evidence": {
+    "coverage": 0.4375,
+    "idle": 0,
+    "input": 0.0191,
+    "shot": ".quality/recover/amitdas4321-bubble-shooter.png",
+    "title": "Bubble Shooter",
+    "checked": "2026-12-13T07:41:25.674Z"
+   }
+  },
+  {
+   "id": "joelq-ecosystem",
+   "play_url": "https://elm-ecosystem.netlify.app/",
+   "evidence": {
+    "coverage": 0.2917,
+    "idle": 0,
+    "input": 0.2187,
+    "shot": ".quality/recover/joelq-ecosystem.png",
+    "title": "Ecosystem",
+    "checked": "2026-12-13T07:41:33.420Z"
+   }
+  },
+  {
+   "id": "singh-17-rummy",
+   "play_url": "https://singh-17.github.io/Rummy/",
+   "evidence": {
+    "coverage": 0.3333,
+    "idle": 0,
+    "input": 0.2309,
+    "shot": ".quality/recover/singh-17-rummy.png",
+    "title": "Play Rummy Online",
+    "checked": "2026-12-13T07:43:18.365Z"
+   }
+  },
+  {
+   "id": "elixonus-wormgame",
+   "play_url": "https://elixonus.github.io/wormgame/",
+   "evidence": {
+    "coverage": 0,
+    "idle": 0.1041,
+    "input": 0.1096,
+    "shot": ".quality/recover/elixonus-wormgame.png",
+    "title": "Worm Game",
+    "checked": "2026-12-13T07:43:20.637Z"
+   }
+  },
+  {
+   "id": "shubhambawner-chess-up",
+   "play_url": "https://chess-up.netlify.app/",
+   "evidence": {
+    "coverage": 0.6042,
+    "idle": 0,
+    "input": 0.0054,
+    "shot": ".quality/recover/shubhambawner-chess-up.png",
+    "title": "Chess-up!",
+    "checked": "2026-12-13T07:43:52.268Z"
+   }
+  },
+  {
+   "id": "sithumsankajith-civil-war-web-game",
+   "play_url": "https://sithumsankajith.github.io/civil-war-web-game/",
+   "evidence": {
+    "coverage": 0.7292,
+    "idle": 0,
+    "input": 0.0237,
+    "shot": ".quality/recover/sithumsankajith-civil-war-web-game.png",
+    "title": "civil war",
+    "checked": "2026-12-13T07:43:53.975Z"
+   }
+  },
+  {
+   "id": "jonesde-ghigs-tdg",
+   "play_url": "https://jonesde.github.io/ghigs-tdg/",
+   "evidence": {
+    "coverage": 0.0903,
+    "idle": 0,
+    "input": 0.1331,
+    "shot": ".quality/recover/jonesde-ghigs-tdg.png",
+    "title": "Ground Held is Ground Stood",
+    "checked": "2026-12-13T07:44:15.064Z"
+   }
+  },
+  {
+   "id": "markusfisch-humwinanddarbold",
+   "play_url": "https://hhsw.de/sites/humwin/",
+   "evidence": {
+    "coverage": 0.3611,
+    "idle": 0.0011,
+    "input": 0.0018,
+    "shot": ".quality/recover/markusfisch-humwinanddarbold.png",
+    "title": "Humwin & Darbold",
+    "checked": "2026-12-13T07:44:41.347Z"
+   }
+  },
+  {
+   "id": "ai-2070-net-fps",
+   "play_url": "https://net-fps.vercel.app/",
+   "evidence": {
+    "coverage": 0.5903,
+    "idle": 0.0093,
+    "input": 0.0174,
+    "shot": ".quality/recover/ai-2070-net-fps.png",
+    "title": "Net Shooter: a browser FPS with peer-to-peer co-op",
+    "checked": "2026-12-13T07:45:12.816Z"
+   }
+  },
+  {
+   "id": "tasm-devil-onitama",
+   "play_url": "https://tasm-devil.github.io/Onitama/",
+   "evidence": {
+    "coverage": 0.2569,
+    "idle": 0,
+    "input": 0.0658,
+    "shot": ".quality/recover/tasm-devil-onitama.png",
+    "title": "Onitama",
+    "checked": "2026-12-13T07:45:50.201Z"
+   }
+  },
+  {
+   "id": "tyfvf-pig-clicker",
+   "play_url": "https://tyfvf.github.io/pig-clicker/",
+   "evidence": {
+    "coverage": 0.2917,
+    "idle": 0,
+    "input": 0.0183,
+    "shot": ".quality/recover/tyfvf-pig-clicker.png",
+    "title": "0 bacons - Pig Clicker",
+    "checked": "2026-12-13T07:45:21.091Z"
+   }
+  },
+  {
+   "id": "v-songbird-promptly-dead",
+   "play_url": "https://v-songbird.github.io/promptly-dead/",
+   "evidence": {
+    "coverage": 0.0069,
+    "idle": 0.001,
+    "input": 0.3206,
+    "shot": ".quality/recover/v-songbird-promptly-dead.png",
+    "title": "Promptly Dead \u2014 a dungeon that reads your prompt literally",
+    "checked": "2026-12-13T07:45:37.626Z"
+   }
+  },
+  {
+   "id": "heysanzu-sanzudrive",
+   "play_url": "https://heysanzu.github.io/sanzuDrive/",
+   "evidence": {
+    "coverage": 0.6111,
+    "idle": 0.0157,
+    "input": 0.0149,
+    "shot": ".quality/recover/heysanzu-sanzudrive.png",
+    "title": "Drive",
+    "checked": "2026-12-13T07:46:40.594Z"
+   }
+  },
+  {
+   "id": "lukelavan-sd-d-teamidle",
+   "play_url": "https://lukelavan.github.io/SD-D-TeamIdle/",
+   "evidence": {
+    "coverage": 0.4236,
+    "idle": 0,
+    "input": 0.0266,
+    "shot": ".quality/recover/lukelavan-sd-d-teamidle.png",
+    "title": "bee game",
+    "checked": "2026-12-13T07:45:52.603Z"
+   }
+  },
+  {
+   "id": "elliotthiebaut-space-explorer",
+   "play_url": "https://elliotthiebaut.github.io/space-explorer/",
+   "evidence": {
+    "coverage": 0.0833,
+    "idle": 0.032,
+    "input": 0.0293,
+    "shot": ".quality/recover/elliotthiebaut-space-explorer.png",
+    "title": "Space Explorer",
+    "checked": "2026-12-13T07:47:07.540Z"
+   }
+  },
+  {
+   "id": "mpetrovich-tileslide",
+   "play_url": "https://tileslide.surge.sh/",
+   "evidence": {
+    "coverage": 0.4167,
+    "idle": 0,
+    "input": 0.3729,
+    "shot": ".quality/recover/mpetrovich-tileslide.png",
+    "title": "Tileslide",
+    "checked": "2026-12-13T07:47:42.188Z"
+   }
+  },
+  {
+   "id": "furic-bubble-2048",
+   "play_url": "https://furic.github.io/bubble-2048/",
+   "evidence": {
+    "coverage": 0.5486,
+    "idle": 0.0004,
+    "input": 0.008,
+    "shot": ".quality/recover/furic-bubble-2048.png",
+    "title": "Bubble 2048 - Merge & Rise!",
+    "checked": "2026-12-13T07:48:04.559Z"
+   }
+  },
+  {
+   "id": "tolgab35-cuphead-memory-cards",
+   "play_url": "https://tolgab35.github.io/cuphead-memory-cards/",
+   "evidence": {
+    "coverage": 0.7917,
+    "idle": 0,
+    "input": 0.0161,
+    "shot": ".quality/recover/tolgab35-cuphead-memory-cards.png",
+    "title": "Cuphead Memory Cards",
+    "checked": "2026-12-13T07:48:14.210Z"
+   }
+  },
+  {
+   "id": "jeiel85-frost-fortress-30days",
+   "play_url": "https://jeiel85.github.io/frost-fortress-30days/",
+   "evidence": {
+    "coverage": 0.1389,
+    "idle": 0.0134,
+    "input": 0.0257,
+    "shot": ".quality/recover/jeiel85-frost-fortress-30days.png",
+    "title": "\ud639\ud55c\uae30 \uc694\uc0c8: 30\uc77c\uc758 \uc0dd\uc874 (Frost Fortress: 30 Days)",
+    "checked": "2026-12-13T07:49:27.352Z"
+   }
+  },
+  {
+   "id": "alexanderluo666-neon-drift",
+   "play_url": "https://neon-drift.alexanderluo.com/",
+   "evidence": {
+    "coverage": 0.0486,
+    "idle": 0,
+    "input": 0.0272,
+    "shot": ".quality/recover/alexanderluo666-neon-drift.png",
+    "title": "Neon Drift",
+    "checked": "2026-12-13T07:49:56.504Z"
+   }
+  },
+  {
+   "id": "felixpalingan-slop-dungeon",
+   "play_url": "https://slop-dungeon.vercel.app/",
+   "evidence": {
+    "coverage": 0.1111,
+    "idle": 0.008,
+    "input": 0.0102,
+    "shot": ".quality/recover/felixpalingan-slop-dungeon.png",
+    "title": "Slop Dungeon \u2014 Co-op Roguelike Browser Game | Cross-Play Multiplayer",
+    "checked": "2026-12-13T07:50:25.385Z"
+   }
+  },
+  {
+   "id": "s3-d1-beltline-panic",
+   "play_url": "https://s3-d1.github.io/beltline-panic/",
+   "evidence": {
+    "coverage": 0.3333,
+    "idle": 0,
+    "input": 0.3053,
+    "shot": ".quality/recover/s3-d1-beltline-panic.png",
+    "title": "Beltline Panic",
+    "checked": "2026-12-13T07:51:19.470Z"
+   }
+  },
+  {
+   "id": "dkozhukhar-cat-shooter",
+   "play_url": "https://cat-shooter.vercel.app/",
+   "evidence": {
+    "coverage": 0.7014,
+    "idle": 0.0306,
+    "input": 0.0312,
+    "shot": ".quality/recover/dkozhukhar-cat-shooter.png",
+    "title": "Cat Shooter Ritual Catacombs \u2014 Director's Cut Version 05.10.2025",
+    "checked": "2026-12-13T07:51:32.616Z"
+   }
+  },
+  {
+   "id": "jeiel85-crying-suns",
+   "play_url": "https://jeiel85.github.io/crying-suns/",
+   "evidence": {
+    "coverage": 0.0764,
+    "idle": 0,
+    "input": 0.0005,
+    "shot": ".quality/recover/jeiel85-crying-suns.png",
+    "title": "Void Strider: The Last Bastion | \uc6b0\uc8fc\uc120 \ub85c\uadf8\ub77c\uc774\ud06c",
+    "checked": "2026-12-13T07:52:31.770Z"
+   }
+  },
+  {
+   "id": "markusfisch-gingerman",
+   "play_url": "https://gingerman.markusfisch.de/",
+   "evidence": {
+    "coverage": 0.1667,
+    "idle": 0.0018,
+    "input": 0.0018,
+    "shot": ".quality/recover/markusfisch-gingerman.png",
+    "title": "Gingerman",
+    "checked": "2026-12-13T07:52:10.977Z"
+   }
+  },
+  {
+   "id": "gigayama-gobblet",
+   "play_url": "https://gobblet.giga-school.com/",
+   "evidence": {
+    "coverage": 0.7708,
+    "idle": 0,
+    "input": 0.0311,
+    "shot": ".quality/recover/gigayama-gobblet.png",
+    "title": "\u30d1\u30af\u30d1\u30af\u30b4\u30d6\u30ec\u30c3\u30c8",
+    "checked": "2026-12-13T07:53:08.091Z"
+   }
+  },
+  {
+   "id": "omercanbasboga-hollowmere-vigil",
+   "play_url": "https://omercanbasboga.github.io/hollowmere-vigil/",
+   "evidence": {
+    "coverage": 0.1458,
+    "idle": 0.006,
+    "input": 0.0572,
+    "shot": ".quality/recover/omercanbasboga-hollowmere-vigil.png",
+    "title": "Hollowmere: The Vigil",
+    "checked": "2026-12-13T07:52:32.025Z"
+   }
+  },
+  {
+   "id": "w0rldwid3vib3s-hollowpath",
+   "play_url": "https://w0rldwid3vib3s.github.io/hollowpath/",
+   "evidence": {
+    "coverage": 0.0208,
+    "idle": 0,
+    "input": 0.0963,
+    "shot": ".quality/recover/w0rldwid3vib3s-hollowpath.png",
+    "title": "Hollowpath \u2014 Hold the road.",
+    "checked": "2026-12-13T07:53:17.155Z"
+   }
+  },
+  {
+   "id": "reece-bennett-js13k2023",
+   "play_url": "https://reece-bennett.github.io/js13k2023/",
+   "evidence": {
+    "coverage": 0.625,
+    "idle": 0,
+    "input": 0.0394,
+    "shot": ".quality/recover/reece-bennett-js13k2023.png",
+    "title": "The Mongol Horde",
+    "checked": "2026-12-13T07:53:44.684Z"
+   }
+  },
+  {
+   "id": "markusfisch-musasquest",
+   "play_url": "https://hhsw.de/sites/proto/js13k2023/",
+   "evidence": {
+    "coverage": 0.7083,
+    "idle": 0,
+    "input": 0.0009,
+    "shot": ".quality/recover/markusfisch-musasquest.png",
+    "title": "Musa's Quest",
+    "checked": "2026-12-13T07:54:12.898Z"
+   }
+  },
+  {
+   "id": "markusfisch-ninelives",
+   "play_url": "https://hhsw.de/sites/proto/NineLives/",
+   "evidence": {
+    "coverage": 0.1736,
+    "idle": 0,
+    "input": 0.0057,
+    "shot": ".quality/recover/markusfisch-ninelives.png",
+    "title": "9 lives",
+    "checked": "2026-12-13T07:54:18.741Z"
+   }
+  },
+  {
+   "id": "mehmetbozkir-pixijs-space-game",
+   "play_url": "https://pixijs-space-game.vercel.app/",
+   "evidence": {
+    "coverage": 0.3056,
+    "idle": 0,
+    "input": 0.0267,
+    "shot": ".quality/recover/mehmetbozkir-pixijs-space-game.png",
+    "title": "Space Shooter Game",
+    "checked": "2026-12-13T07:54:42.103Z"
+   }
+  },
+  {
+   "id": "itscacauinpt-sakura-memorygame",
+   "play_url": "https://sakura-memory-game.vercel.app/",
+   "evidence": {
+    "coverage": 0.9931,
+    "idle": 0,
+    "input": 0.3851,
+    "shot": ".quality/recover/itscacauinpt-sakura-memorygame.png",
+    "title": "Memory Game",
+    "checked": "2026-12-13T07:54:34.258Z"
+   }
+  },
+  {
+   "id": "spacechakra-signal-defense-2600-lite",
+   "play_url": "https://spacechakra.github.io/signal-defense-2600-lite/",
+   "evidence": {
+    "coverage": 0,
+    "idle": 0,
+    "input": 0.1044,
+    "shot": ".quality/recover/spacechakra-signal-defense-2600-lite.png",
+    "title": "Signal Defense 2600 \u2014 Lite",
+    "checked": "2026-12-13T07:55:30.618Z"
+   }
+  },
+  {
+   "id": "lukelawlor-soupdl",
+   "play_url": "https://lukelawlor.codeberg.page/software/soupdl/index.html",
+   "evidence": {
+    "coverage": 0.7361,
+    "idle": 0.0805,
+    "input": 0.077,
+    "shot": ".quality/recover/lukelawlor-soupdl.png",
+    "title": "SoupDL 06",
+    "checked": "2026-12-13T07:55:41.531Z"
+   }
+  },
+  {
+   "id": "lizihao449-tank-battle",
+   "play_url": "https://lizihao449.github.io/tank-battle/",
+   "evidence": {
+    "coverage": 0.2222,
+    "idle": 0.0006,
+    "input": 0.0021,
+    "shot": ".quality/recover/lizihao449-tank-battle.png",
+    "title": "\u5766\u514b\u5927\u6218 \u00b7 TANK BATTLE",
+    "checked": "2026-12-13T07:55:20.072Z"
+   }
+  },
+  {
+   "id": "antfu--handle",
+   "play_url": "https://handle.antfu.me/",
+   "evidence": {
+    "coverage": 0.0833,
+    "idle": 0.0012,
+    "input": 0.0515,
+    "shot": ".quality/recover/antfu--handle.png",
+    "title": "\u6c49\u515c - \u6c49\u5b57 Wordle",
+    "checked": "2026-12-13T07:57:23.867Z"
+   }
+  },
+  {
+   "id": "mitallast--diablo-js",
+   "play_url": "https://mitallast.github.io/diablo-js/",
+   "evidence": {
+    "coverage": 0.6944,
+    "idle": 0.0064,
+    "input": 0.0099,
+    "shot": ".quality/recover/mitallast--diablo-js.png",
+    "title": "",
+    "checked": "2026-12-13T07:58:07.655Z"
+   }
+  },
+  {
+   "id": "alexjlockwood--compose-multiplatform-2048",
+   "play_url": "https://alexjlockwood.github.io/compose-multiplatform-2048/",
+   "evidence": {
+    "coverage": 0.4444,
+    "idle": 0,
+    "input": 0.0838,
+    "shot": ".quality/recover/alexjlockwood--compose-multiplatform-2048.png",
+    "title": "2048",
+    "checked": "2026-12-13T08:01:29.552Z"
+   }
+  },
+  {
+   "id": "octokatherine--word-master",
+   "play_url": "https://octokatherine.github.io/word-master/",
+   "evidence": {
+    "coverage": 0.0208,
+    "idle": 0,
+    "input": 0.0541,
+    "shot": ".quality/recover/octokatherine--word-master.png",
+    "title": "Word Master",
+    "checked": "2026-12-13T08:01:41.096Z"
+   }
+  },
+  {
+   "id": "yangyunhe369--h5-game-blockBreaker",
+   "play_url": "https://yangyunhe369.github.io/h5-game-blockBreaker/",
+   "evidence": {
+    "coverage": 0.6806,
+    "idle": 0,
+    "input": 0.0017,
+    "shot": ".quality/recover/yangyunhe369--h5-game-blockBreaker.png",
+    "title": "\u6253\u7816\u5757v1.1",
+    "checked": "2026-12-13T08:02:57.013Z"
+   }
+  },
+  {
+   "id": "TomaszRewak--ML-games",
+   "play_url": "https://ml-games.tomasz-rewak.com/",
+   "evidence": {
+    "coverage": 0.5417,
+    "idle": 0.251,
+    "input": 0.0085,
+    "shot": ".quality/recover/TomaszRewak--ML-games.png",
+    "title": "ML games",
+    "checked": "2026-12-13T08:02:59.341Z"
+   }
+  },
+  {
+   "id": "PacktPublishing--Game-Development-with-Rust-and-WebAssembly",
+   "play_url": "https://packtpublishing.github.io/Game-Development-with-Rust-and-WebAssembly/",
+   "evidence": {
+    "coverage": 0.4375,
+    "idle": 0.0028,
+    "input": 0.134,
+    "shot": ".quality/recover/PacktPublishing--Game-Development-with-Rust-and-WebAssembly.png",
+    "title": "My Rust + Webpack project!",
+    "checked": "2026-12-13T08:04:24.725Z"
+   }
+  },
+  {
+   "id": "luciopanepinto--pacman",
+   "play_url": "https://pacman-e281c.firebaseapp.com/",
+   "evidence": {
+    "coverage": 0.0556,
+    "idle": 0.0008,
+    "input": 0.0612,
+    "shot": ".quality/recover/luciopanepinto--pacman.png",
+    "title": "Lucio PANEPINTO - Pac-Man",
+    "checked": "2026-12-13T08:05:42.221Z"
+   }
+  },
+  {
+   "id": "ruben3d--retroflightsim",
+   "play_url": "https://ruben3d.github.io/retroflightsim/dist/",
+   "evidence": {
+    "coverage": 0.625,
+    "idle": 0,
+    "input": 0.1855,
+    "shot": ".quality/recover/ruben3d--retroflightsim.png",
+    "title": "Retro Flight Sim",
+    "checked": "2026-12-13T08:09:01.686Z"
+   }
+  },
+  {
+   "id": "flynngao--FlappyTube",
+   "play_url": "https://flynngao.github.io/FlappyTube/",
+   "evidence": {
+    "coverage": 0.4306,
+    "idle": 0,
+    "input": 0.0412,
+    "shot": ".quality/recover/flynngao--FlappyTube.png",
+    "title": "Flappy Tube",
+    "checked": "2026-12-13T08:08:10.147Z"
+   }
+  },
+  {
+   "id": "skx--lighthouse-of-doom",
+   "play_url": "https://steve.fi/software/lighthouse/",
+   "evidence": {
+    "coverage": 0.4236,
+    "idle": 0.0189,
+    "input": 0.2152,
+    "shot": ".quality/recover/skx--lighthouse-of-doom.png",
+    "title": "Lighthouse of Doom!",
+    "checked": "2026-12-13T08:11:29.021Z"
+   }
+  },
+  {
+   "id": "andrewMacmurray--seeds-game",
+   "play_url": "https://seedsgame.com/",
+   "evidence": {
+    "coverage": 0.0417,
+    "idle": 0.0173,
+    "input": 0.0184,
+    "shot": ".quality/recover/andrewMacmurray--seeds-game.png",
+    "title": "Seeds",
+    "checked": "2026-12-13T08:10:52.175Z"
+   }
+  },
+  {
+   "id": "endlessm--moddable-platformer",
+   "play_url": "https://endlessm.github.io/moddable-platformer/",
+   "evidence": {
+    "coverage": 0.6944,
+    "idle": 0.0075,
+    "input": 0.0283,
+    "shot": ".quality/recover/endlessm--moddable-platformer.png",
+    "title": "Moddable Platformer",
+    "checked": "2026-12-13T08:13:38.716Z"
+   }
+  },
+  {
+   "id": "woutdp--geoquest",
+   "play_url": "https://geoquest.gg/",
+   "evidence": {
+    "coverage": 0.4375,
+    "idle": 0.2768,
+    "input": 0.0052,
+    "shot": ".quality/recover/woutdp--geoquest.png",
+    "title": "GeoQuest",
+    "checked": "2026-12-13T08:14:47.744Z"
+   }
+  },
+  {
+   "id": "anubisthejackle--2048-Deep-Learning",
+   "play_url": "https://anubisthejackle.github.io/2048-Deep-Learning/",
+   "evidence": {
+    "coverage": 0.2361,
+    "idle": 0,
+    "input": 0.0297,
+    "shot": ".quality/recover/anubisthejackle--2048-Deep-Learning.png",
+    "title": "2048",
+    "checked": "2026-12-13T08:14:43.571Z"
+   }
+  },
+  {
+   "id": "legends2k--2d-fov",
+   "play_url": "https://legends2k.github.io/2d-fov/",
+   "evidence": {
+    "coverage": 0.0556,
+    "idle": 0,
+    "input": 0.0225,
+    "shot": ".quality/recover/legends2k--2d-fov.png",
+    "title": "Field of View and Line of Sight in 2D",
+    "checked": "2026-12-13T08:14:47.608Z"
+   }
+  },
+  {
+   "id": "sadanandpai--sudoku-solver",
+   "play_url": "https://sadanandpai.github.io/sudoku-solver/dist/",
+   "evidence": {
+    "coverage": 0.1042,
+    "idle": 0,
+    "input": 0.001,
+    "shot": ".quality/recover/sadanandpai--sudoku-solver.png",
+    "title": "Sudoku Solver",
+    "checked": "2026-12-13T08:16:02.969Z"
+   }
+  },
+  {
+   "id": "aj-r--2048-AI",
+   "play_url": "https://aj-r.github.io/2048-AI/",
+   "evidence": {
+    "coverage": 0.4375,
+    "idle": 0.1128,
+    "input": 0.1144,
+    "shot": ".quality/recover/aj-r--2048-AI.png",
+    "title": "2048 AI",
+    "checked": "2026-12-13T08:16:09.822Z"
+   }
+  },
+  {
+   "id": "faithleysath--FingerDancer",
+   "play_url": "https://finger-dancer.vercel.app/",
+   "evidence": {
+    "coverage": 0.0556,
+    "idle": 0,
+    "input": 0.2175,
+    "shot": ".quality/recover/faithleysath--FingerDancer.png",
+    "title": "Finger Dancer",
+    "checked": "2026-12-13T08:16:14.343Z"
+   }
+  },
+  {
+   "id": "MurhafSousli--runman",
+   "play_url": "https://murhafsousli.github.io/runman/",
+   "evidence": {
+    "coverage": 0.8611,
+    "idle": 0.0029,
+    "input": 0.0103,
+    "shot": ".quality/recover/MurhafSousli--runman.png",
+    "title": "Runman Game",
+    "checked": "2026-12-13T08:17:19.508Z"
+   }
+  },
+  {
+   "id": "ChloeLiang--rhythm-game",
+   "play_url": "https://chloeliang.github.io/rhythm-game/",
+   "evidence": {
+    "coverage": 0.4097,
+    "idle": 0,
+    "input": 0.0145,
+    "shot": ".quality/recover/ChloeLiang--rhythm-game.png",
+    "title": "Game",
+    "checked": "2026-12-13T08:18:59.763Z"
+   }
+  },
+  {
+   "id": "sjbrown--togetherness",
+   "play_url": "https://sjbrown.github.io/togetherness/",
+   "evidence": {
+    "coverage": 0.0556,
+    "idle": 0,
+    "input": 0.0155,
+    "shot": ".quality/recover/sjbrown--togetherness.png",
+    "title": "Togetherness Table",
+    "checked": "2026-12-13T08:19:04.669Z"
+   }
+  },
+  {
+   "id": "knightyun--maze-game",
+   "play_url": "https://knightyun.github.io/maze-game/",
+   "evidence": {
+    "coverage": 0.4722,
+    "idle": 0,
+    "input": 0.2203,
+    "shot": ".quality/recover/knightyun--maze-game.png",
+    "title": "\u5728\u7ebf\u8d70\u8ff7\u5bab\u6e38\u620f",
+    "checked": "2026-12-13T08:19:03.870Z"
+   }
+  },
+  {
+   "id": "statico--godot-roguelike-example",
+   "play_url": "https://roguelike.statico.io/",
+   "evidence": {
+    "coverage": 0.1111,
+    "idle": 0,
+    "input": 0.1542,
+    "shot": ".quality/recover/statico--godot-roguelike-example.png",
+    "title": "Godot Roguelike Example (DEBUG)",
+    "checked": "2026-12-13T08:19:54.711Z"
+   }
+  },
+  {
+   "id": "vinicius73--vue-pokemon-memory-game",
+   "play_url": "https://vue-pokemon-memory-game.vinicius73.dev/",
+   "evidence": {
+    "coverage": 0.0347,
+    "idle": 0,
+    "input": 0.0417,
+    "shot": ".quality/recover/vinicius73--vue-pokemon-memory-game.png",
+    "title": "Pok\u00e9mon - Memory Game",
+    "checked": "2026-12-13T08:20:28.389Z"
+   }
+  },
+  {
+   "id": "irh--asteroids",
+   "play_url": "https://irh.github.io/asteroids/",
+   "evidence": {
+    "coverage": 0,
+    "idle": 0.0115,
+    "input": 0.0113,
+    "shot": ".quality/recover/irh--asteroids.png",
+    "title": "Asteroids",
+    "checked": "2026-12-13T08:21:39.120Z"
+   }
+  },
+  {
+   "id": "getify--dwordly-game",
+   "play_url": "https://dwordly.fun/",
+   "evidence": {
+    "coverage": 0.2083,
+    "idle": 0,
+    "input": 0.1733,
+    "shot": ".quality/recover/getify--dwordly-game.png",
+    "title": "Dwordly",
+    "checked": "2026-12-13T08:21:48.691Z"
+   }
+  },
+  {
+   "id": "MathsFans--Tchisla",
+   "play_url": "https://mathsfans.github.io/Tchisla/",
+   "evidence": {
+    "coverage": 0.3889,
+    "idle": 0,
+    "input": 0.1157,
+    "shot": ".quality/recover/MathsFans--Tchisla.png",
+    "title": "Tchisla \u89e3\u9898\u53c2\u8003 by Math-Fans",
+    "checked": "2026-12-13T08:23:15.635Z"
+   }
+  },
+  {
+   "id": "theajack--piano",
+   "play_url": "https://theajack.github.io/piano/",
+   "evidence": {
+    "coverage": 0,
+    "idle": 0,
+    "input": 0.0006,
+    "shot": ".quality/recover/theajack--piano.png",
+    "title": "\u6253\u5b57\u4e5f\u80fd\u5f39\u94a2\u7434~",
+    "checked": "2026-12-13T08:24:29.921Z"
+   }
+  },
+  {
+   "id": "jwyce--gungi.io",
+   "play_url": "https://www.gungi.io/",
+   "evidence": {
+    "coverage": 0.0625,
+    "idle": 0.0011,
+    "input": 0.3397,
+    "shot": ".quality/recover/jwyce--gungi.io.png",
+    "title": "Gungi.io",
+    "checked": "2026-12-13T08:24:50.643Z"
    }
   }
  ],
@@ -4069,9 +4885,54 @@
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 2 x text page: mostly text and links)"
   },
   {
+   "id": "whouare-dot-xiantu",
+   "last_tried": "https://whouare-dot.github.io/xiantu/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "dlinacre-afterglow",
+   "last_tried": "https://dlinacre.github.io/afterglow/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "kopylash-algorithmics-project",
+   "last_tried": "https://kopylash.github.io/algorithmics-project/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "justbipin-baghchal",
+   "last_tried": "https://bagh-chal.onrender.com/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "captainstack-chromattis",
+   "last_tried": "https://captainstack.github.io/chromattis/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
    "id": "tsjensen-civbuddy",
    "last_tried": "https://civbuddy.org/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 3 x text page: mostly text and links)"
+  },
+  {
+   "id": "migius-claim-randomizer",
+   "last_tried": "https://migius.github.io/claim-randomizer/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "kesiev-dragfall",
+   "last_tried": "https://www.kesiev.com/dragfall/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "adamdicarlo-elm-tangly",
+   "last_tried": "https://adamdicarlo.com/elm-tangly/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "excalibur-osu-evozen",
+   "last_tried": "https://evozen.online/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
   },
   {
    "id": "chaitu43-farmswecha",
@@ -4079,9 +4940,94 @@
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
   },
   {
+   "id": "platane-flour-oh-flour",
+   "last_tried": "https://platane.github.io/flour-oh-flour/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "albertlast-gamelifecounter",
+   "last_tried": "https://albertlast.github.io/GameLifeCounter/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "keithadler-heartgrid",
+   "last_tried": "https://keithadler.github.io/heartgrid/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "semi-confituriers-hedgeclog",
+   "last_tried": "https://semi-confituriers.github.io/HedgeClog/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "alexvoedi-idle-game",
+   "last_tried": "https://alexvoedi.github.io/idle-game/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "luigiscofano-intuicao",
+   "last_tried": "https://luigiscofano.github.io/intuicao/",
+   "fail_reason": "test failed: Protocol error (Page.captureScreenshot): Internal error"
+  },
+  {
+   "id": "lunavael-studios-ionfall",
+   "last_tried": "https://lunavael-studios.github.io/IONFALL/play/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "cursedprograms-killerstardust",
+   "last_tried": "https://cursedprograms.github.io/KillerStardust/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "mahakammoonlightstudio-beep-kreml-1991",
+   "last_tried": "https://mahakammoonlightstudio-beep.github.io/kreml-1991/play/index.html",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "benley-kye",
+   "last_tried": "https://games.moria.org.uk/kye/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "joeseesun-mastermind-3d",
+   "last_tried": "https://mastermind.qiaomu.ai",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "gromgull-mathsmina",
+   "last_tried": "https://gromgull.github.io/mathsmina/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "tomokimiyauci-matryoshka",
+   "last_tried": "https://tomokimiyauci.github.io/matryoshka/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
    "id": "zees-games-mg-wipeout",
    "last_tried": "https://zeesgames.com/wipeout/",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "ascenmmo-multiplayer-game-servers",
+   "last_tried": "https://ascenmmo.com",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "carlosrafaelgn-neon",
+   "last_tried": "https://carlosrafaelgn.github.io/neon/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "dustinstacy-nexus-dawn",
+   "last_tried": "https://nexus-dawn.vercel.app",
+   "fail_reason": "test failed: Protocol error (Page.captureScreenshot): Internal error"
+  },
+  {
+   "id": "sw897-one-tap-skyline",
+   "last_tried": "https://sw897.github.io/one-tap-skyline/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
   },
   {
    "id": "goodtrailer-paper",
@@ -4089,14 +5035,44 @@
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 1 x text page: no canvas, no script)"
   },
   {
+   "id": "vianpyro-parcello",
+   "last_tried": "https://vianpyro.github.io/Parcello/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "herrei-phantomhunt",
+   "last_tried": "https://herrei.github.io/PhantomHunt/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "bharathkumarravichandran-pocket-tanks",
+   "last_tried": "https://bharathkumarravichandran.github.io/pocket-tanks/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
    "id": "qingtian1927-rune-race",
    "last_tried": "https://rune-race.onrender.com",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
   },
   {
+   "id": "thatfrostyy-silicondreams",
+   "last_tried": "https://silicon-dreams.vercel.app",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "ghmeundong-sketchybook",
+   "last_tried": "https://ghmeundong.github.io/sketchybook/",
+   "fail_reason": "text page, not a game"
+  },
+  {
    "id": "vincentlauriat-solitaire",
    "last_tried": "https://vincentlauriat.github.io/Solitaire/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "julianosirtori-space-invaders-js",
+   "last_tried": "https://julianosirtori.github.io/space-invaders-js/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
   },
   {
    "id": "spacecvtdevelopets-spacecvt",
@@ -4109,9 +5085,39 @@
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
   },
   {
+   "id": "frederikp-tanky-mc-tankface",
+   "last_tried": "https://js13kgames.com/entries/tanky-mctankface/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "dsdmark-tictactoe",
+   "last_tried": "https://dsdmark.github.io/TicTacToe/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "serhiichogames-tower-defense",
+   "last_tried": "https://serhiichogames.github.io/tower-defense/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
    "id": "ghimireplan-web-based-games",
    "last_tried": "https://games.plan.com.np/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 3 x text page: mostly text and links)"
+  },
+  {
+   "id": "basemax-webmolegame",
+   "last_tried": "https://basemax.github.io/WebMoleGame/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "oyavri-woodball",
+   "last_tried": "https://oyavri.github.io/woodball/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "catachresis-colloquium-688-attack-hub",
+   "last_tried": "https://catachresis-colloquium.github.io/688-Attack-Hub/",
+   "fail_reason": "text page, not a game"
   },
   {
    "id": "rig-c-adapters",
@@ -4124,9 +5130,49 @@
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
   },
   {
+   "id": "synapse2001-artefact",
+   "last_tried": "https://artefact-zeta.vercel.app",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "outlawandy-asteroids",
+   "last_tried": "https://outlawandy.github.io/asteroids/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "makeclassicgames-boingkat",
+   "last_tried": "https://js13kgames.com/2025/games/boing-kat/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
    "id": "alexmelenchon-bouncyslime-xmatsigma",
    "last_tried": "https://alexmelenchon.github.io/BouncySlime-XMatSigma/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "schandu7-car-controller-getx-flutter",
+   "last_tried": "https://artificialpetdrone.web.app/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "ctsrc-cardgame",
+   "last_tried": "https://ctsrc.github.io/cardgame/docs/index.html",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "ncchen99-child-card-game",
+   "last_tried": "https://child-adventure.netlify.app/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "ruszkipista-cims02-enuk",
+   "last_tried": "https://ruszkipista.github.io/cims02-enuk/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "hannahro15-classical-music-themed-escape-room",
+   "last_tried": "https://hannahro15.github.io/classical-music-themed-escape-room/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
   },
   {
    "id": "ninpl-codingame",
@@ -4134,9 +5180,34 @@
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 5 x text page: no canvas, no script, 2 x text page: mostly text and links)"
   },
   {
+   "id": "mustafadalga-dortleme",
+   "last_tried": "https://dortleme.firebaseapp.com",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "fellowship-of-the-bus-draconia-unity",
+   "last_tried": "https://fellowship-of-the-bus.github.io/Draconia-Unity/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "vidushisen-elemental-tower-defence",
+   "last_tried": "https://vidushisen.github.io/Elemental-Tower-Defence/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "malannino-leonardo-eu-puzzle",
+   "last_tried": "https://eu-puzzle.netlify.app/",
+   "fail_reason": "text page, not a game"
+  },
+  {
    "id": "oleg-vasilyev-foolproof",
    "last_tried": "https://oleg-vasilyev.github.io/FoolProof/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "talon-studios-frogwars",
+   "last_tried": "https://talon-studios.github.io/frogWars/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
   },
   {
    "id": "lukeslp-game-star-trek-1971",
@@ -4144,9 +5215,49 @@
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
   },
   {
+   "id": "court-jus-getsomepuzzle",
+   "last_tried": "https://court-jus.github.io/getsomepuzzle/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "kesiev-goldscrolls",
+   "last_tried": "https://www.kesiev.com/goldscrolls/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "gungwang-home-game",
+   "last_tried": "https://gungwang.com",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "rbrahul-hunting-angry-bird-game",
+   "last_tried": "https://rbrahul.github.io/hunting-angry-bird-game/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "xls101-innerself-daily-3d-mind-maze",
+   "last_tried": "https://xls101.github.io/innerself-daily-3d-mind-maze/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
    "id": "macarronesc-invade-io",
    "last_tried": "https://macarronesc.github.io/invade.io/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 4 x text page: mostly text and links, 4 x HTTP 404)"
+  },
+  {
+   "id": "shahank42-jumpy-platformer",
+   "last_tried": "https://shahank42.github.io/Jumpy-Platformer/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "richelbilderbeek-k3-op-een-rij",
+   "last_tried": "https://richelbilderbeek.github.io/k3_op_een_rij/play/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "dhmmasson-lilyfrogs",
+   "last_tried": "https://dhmmasson.github.io/lilyFrogs/",
+   "fail_reason": "text page, not a game"
   },
   {
    "id": "obiwac-lln-gamejam-2022",
@@ -4154,9 +5265,39 @@
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
   },
   {
+   "id": "m72900024-los-flight-simulator",
+   "last_tried": "https://m72900024.github.io/LOS-Flight-Simulator/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "sinc0115-magic-8-ball",
+   "last_tried": "https://sinc0115.github.io/magic-8-ball/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
    "id": "zees-games-mg-dangerous-delivery",
    "last_tried": "https://zeesgames.com/dangerous-delivery/",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "vidushisen-my-virtual-doraemon",
+   "last_tried": "https://vidushisen.github.io/My-Virtual-Doraemon-/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "blunderchips-myris",
+   "last_tried": "https://blunderchips.github.io/myris/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "kol-mm-naiwa",
+   "last_tried": "https://kol-mm.github.io/naiwa/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "avs1508-perpetual-crusades",
+   "last_tried": "https://www.adityavsingh.com/perpetual-crusades/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
   },
   {
    "id": "catancats-petopia",
@@ -4164,9 +5305,79 @@
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 1 x text page: long text, no game script)"
   },
   {
+   "id": "gtoxlili-phantom-cipher",
+   "last_tried": "https://cipher.gtio.work/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "carlosrafaelgn-pixel",
+   "last_tried": "https://carlosrafaelgn.github.io/pixel/",
+   "fail_reason": "test failed: Protocol error (Page.captureScreenshot): Internal error"
+  },
+  {
+   "id": "spetterman66-plant-watering-game",
+   "last_tried": "https://plant-watering-game.vercel.app",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "erongreco-pnp-do-eron",
+   "last_tried": "https://pnp.eron.dev.br/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "troxi54-points-progression",
+   "last_tried": "https://troxi54.github.io/Points-Progression/",
+   "fail_reason": "test failed: Protocol error (Page.captureScreenshot): Internal error"
+  },
+  {
+   "id": "tahashieenavaz-pong",
+   "last_tried": "https://tahashieenavaz.github.io/pong/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "fexd-puzzle-chess",
+   "last_tried": "https://puzzlechess.ca/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
    "id": "bethropolis-rockpaperscissorsjs",
    "last_tried": "https://bethropolis.github.io/rockPaperScissorsjs/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "mitallast-roguelike-dungeon",
+   "last_tried": "https://mitallast.github.io/roguelike-dungeon/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "jjrh92-rps",
+   "last_tried": "https://jjrh92.github.io/RPS/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "cpiemontese-run-sparty-run",
+   "last_tried": "https://cpiemontese.github.io/run-sparty-run/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "eutro-semantic-construct",
+   "last_tried": "https://eutro.github.io/semantic-construct/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "8bitstoinfinity-shape-jam-ii-demo",
+   "last_tried": "https://8bitstoinfinity.com/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "josenoriegaa-simon-game-js",
+   "last_tried": "https://josenoriegaa.github.io/simon-game-js/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "abhijeetsaini832-blip-simon-says-game",
+   "last_tried": "https://abhijeetsaini832-blip.github.io/Simon-Says-Game/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
   },
   {
    "id": "lililayer-sitopode",
@@ -4174,9 +5385,139 @@
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 1 x text page: no canvas, no script)"
   },
   {
+   "id": "zhuyiming0208-skilluno",
+   "last_tried": "https://zhuyiming0208.github.io/SkillUNO/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "kapilkashyap-snake",
+   "last_tried": "https://kapilkashyap.github.io/snake/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "addiebart-snake",
+   "last_tried": "https://addiebart.net/snake/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "jaikarans-snake-xenzia",
+   "last_tried": "https://jaikarans.github.io/snake-xenzia/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "amuhaimin02-solitaire",
+   "last_tried": "https://amuhaimin02.github.io/solitaire/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "koustabk2006-sort-the-numbers",
+   "last_tried": "https://koustabk2006.github.io/Sort-the-Numbers/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "thekakkun-speed-snek",
+   "last_tried": "https://thekakkun.github.io/speed-snek/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "zhuanght-1201-starlit-haven",
+   "last_tried": "https://zhuanght-1201.github.io/starlit-haven/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "tanattha-starship-troopers-frontend",
+   "last_tried": "https://tanattha.github.io/starship-troopers-frontend/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
    "id": "fgetcat-supermariojava",
    "last_tried": "https://fgetcat.github.io/SuperMarioJava/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 1 x text page: no canvas, no script)"
+  },
+  {
+   "id": "statico-the-archive-public",
+   "last_tried": "https://langworth.com/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "djpav-threejs-tower-defense",
+   "last_tried": "https://djpav.github.io/threejs-tower-defense/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "josheche-tokengolf",
+   "last_tried": "https://josheche.github.io/tokengolf/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "arthurlumertz-tree-simulator",
+   "last_tried": "https://arthurlumertz.github.io/tree-simulator/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "stephanecot-typing-of-the-dev",
+   "last_tried": "https://stephanecot.github.io/typing-of-the-dev/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "emir97-xo-game-javascript",
+   "last_tried": "https://emir97.github.io/XO-Game-JavaScript/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "joyrider3774-znax-funkey",
+   "last_tried": "https://joyrider3774.github.io/znax_funkey/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "thebooleanjulian-3dp-tycoon",
+   "last_tried": "https://3dp-tycoon.thebooleanjulian.dev/",
+   "fail_reason": "test failed: Protocol error (Page.captureScreenshot): Internal error"
+  },
+  {
+   "id": "zhuanght-1201-aether-front",
+   "last_tried": "https://zhuanght-1201.github.io/aether-front/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "jeremehancock-ai-game-collection",
+   "last_tried": "https://aigamecollection.com",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "ricardopera-animal-strike",
+   "last_tried": "https://ricardopera.github.io/animal-strike/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "arashtad-arashtad-3d-runtime",
+   "last_tried": "https://arashtad.com",
+   "fail_reason": "HTTP 403"
+  },
+  {
+   "id": "tvdboom-augustus",
+   "last_tried": "https://tvdboom.github.io/augustus/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "rednebula100-axiom-incremental",
+   "last_tried": "https://rednebula100.github.io/axiom-incremental/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "siimer-b-mission",
+   "last_tried": "https://siimer.github.io/b-mission/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "erlangga-azhar-bintoro-io",
+   "last_tried": "https://bintoro-io.vercel.app",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "kkjdaniel-bittrip-js13kgame",
+   "last_tried": "https://2018.js13kgames.com/entries/bittrip/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
   },
   {
    "id": "joyrider3774-blips-playdate",
@@ -4184,9 +5525,29 @@
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 2 x text page: mostly text and links)"
   },
   {
+   "id": "leisure-cat-brass-birmingham-helper",
+   "last_tried": "https://bham.leisurecat.cloud",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "lewdev-burger-builder",
+   "last_tried": "https://lewdev.github.io/apps/burger-builder/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "bhagatsaurabh-catana-adventures",
+   "last_tried": "https://catana-adventures.saurabhagat.dev",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
    "id": "nexyroth-clicker-game",
    "last_tried": "https://nexyroth.github.io/clicker-game/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 1 x text page: no canvas, no script)"
+  },
+  {
+   "id": "jcfieldsdev-columns",
+   "last_tried": "https://jcfieldsdev.github.io/columns/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
   },
   {
    "id": "wwwweb-crmod",
@@ -4199,9 +5560,74 @@
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 2 x text page: mostly text and links)"
   },
   {
+   "id": "lqszhsp-dangpu",
+   "last_tried": "https://lqszhsp.github.io/dangpu/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "mlaude545-deathtrap-dungeon",
+   "last_tried": "https://reubenparfrey.wixsite.com/deathtrapdungeon/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "zombie-kaiser-delver-web",
+   "last_tried": "https://zombie-kaiser.github.io/delver-web/html/webapp/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "fanquanpp-destijl-platformer",
+   "last_tried": "https://fanquanpp.github.io/destijl-platformer/",
+   "fail_reason": "the page is still loading, not playing"
+  },
+  {
+   "id": "yzbx1379-echo-tower",
+   "last_tried": "https://yzbx1379.github.io/ECHO-TOWER/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
    "id": "netmobster-elsewhere-idle-cc",
    "last_tried": "https://netmobster.github.io/elsewhere-idle-cc/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "ripred-euclid",
+   "last_tried": "https://ripred.github.io/Euclid/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "jsericksk-fibi-shot",
+   "last_tried": "https://jsericksk.github.io/Fibi-Shot/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "jonckjunior-find-the-door",
+   "last_tried": "https://jonck.dev/projects/find-the-door/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "omerkel-finucci",
+   "last_tried": "https://omerkel.github.io/Finucci/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "codotronix-flip-flap",
+   "last_tried": "https://codotronix.github.io/flip-flap/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "ritikthakur22-game",
+   "last_tried": "https://ritikthakur22.github.io/game/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "xg4-game-arkanoid",
+   "last_tried": "https://xg4.github.io/game-arkanoid/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "mrffr-game-of-life-canvas",
+   "last_tried": "https://mrffr.github.io/game_of_life_canvas/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
   },
   {
    "id": "zees-games-game-prop-hunt",
@@ -4209,9 +5635,69 @@
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
   },
   {
+   "id": "mokrosi-gravity-goose-browser-games",
+   "last_tried": "https://mokrosi.github.io/Gravity-Goose-Browser-Games/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "edward-012-greedy-trap",
+   "last_tried": "https://greedy-trap.edward7780.com/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "ubayouski-grimsheet",
+   "last_tried": "https://grimsheet.onrender.com",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "dermotte-gsejam17",
+   "last_tried": "https://dermotte.github.io/gsejam17/",
+   "fail_reason": "text page, not a game"
+  },
+  {
    "id": "kochj23-gtnw",
    "last_tried": "https://kochj23.github.io/GTNW/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 1 x text page: no canvas, no script)"
+  },
+  {
+   "id": "ysherbo-highmixed",
+   "last_tried": "https://ysherbo.github.io/HighMixed/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "moriletech000-idle-capitalist-game",
+   "last_tried": "https://idle-capitalist-game.vercel.app",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "brunothesatellite-idle-step-rpg",
+   "last_tried": "https://brunothesatellite.github.io/idle-step-rpg/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "larsbergqvist-image-puzzle",
+   "last_tried": "https://larsbergqvist.github.io/image-puzzle/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "giovannieliasdarosa-image-puzzle",
+   "last_tried": "https://giovannieliasdarosa.github.io/Image-Puzzle/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "arrrtema1-investogame",
+   "last_tried": "https://investoga.me",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "loledproski-invincible-ipl-simulator",
+   "last_tried": "https://invincible-ipl-simulator.vercel.app/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "michael-f-bryan-io-callisto",
+   "last_tried": "https://michael-f-bryan.github.io/io-callisto/dist/index.html",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
   },
   {
    "id": "trollou-iter-arcanum",
@@ -4219,9 +5705,74 @@
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 2 x text page: mostly text and links)"
   },
   {
+   "id": "cclemon30830-jigsaw-puzzle",
+   "last_tried": "https://cclemon30830.github.io/Jigsaw-puzzle/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "lcapps-luke-js13k-death",
+   "last_tried": "https://js13kgames.com/entries/death-game/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "gabboraron-js13k2022",
+   "last_tried": "https://js13kgames.com/entries/mitternacht/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "1amthis-kingdomino-3d",
+   "last_tried": "https://1amthis.github.io/kingdomino-3d/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "kucingkode-laundry-in-debt",
+   "last_tried": "https://dev.js13kgames.com/2024/games/laundry-in-debt/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "linolv-linolv-github-io",
+   "last_tried": "https://lino.is-cool.dev",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "chandu-collab-mahjong",
+   "last_tried": "https://mahjong-u.netlify.app/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "obiot-mario-2d-jumps-box2dcore-melonjs",
+   "last_tried": "https://obiot.github.io/mario-2d-jumps-box2dcore-melonjs/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "abhrankan-chakrabarti-mass",
+   "last_tried": "https://abhrankan-chakrabarti.github.io/mass/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
    "id": "ed-marsh-meshtoys",
    "last_tried": "https://ed-marsh.github.io/meshtoys/",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "marcozorn-metronomicon",
+   "last_tried": "https://marcozorn.github.io/Metronomicon/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "philipposk-minigames",
+   "last_tried": "https://philipposk.github.io/MiniGames/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "matin-mohebi-ninja-arashi-2-apk",
+   "last_tried": "https://matin-mohebi.github.io/ninja-arashi-2-apk/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "p4th4k-notyouraveragesnake",
+   "last_tried": "https://p4th4k.github.io/NotYourAverageSnake/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
   },
   {
    "id": "vakesz-opentravian",
@@ -4229,9 +5780,79 @@
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 2 x text page: mostly text and links)"
   },
   {
+   "id": "qiansunbage-pause-water",
+   "last_tried": "https://qiansunbage.github.io/pause-water/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "kaushalmeena-pocket-ctf",
+   "last_tried": "https://pocket-ctf.vercel.app",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "krishyaa06-prism-hackathon-timer",
+   "last_tried": "https://krishyaa06.github.io/prism-hackathon-timer/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "erickweil-project4d",
+   "last_tried": "https://erickweil.github.io/project4D/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "stmn-ramnevercomes",
+   "last_tried": "https://ramnevercomes.com/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "ctbot000-rhythm-game",
+   "last_tried": "https://ctbot000.github.io/rhythm-game/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "jessetg-rosie",
+   "last_tried": "https://jessetg.github.io/Rosie/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "omerkel-schnapsen",
+   "last_tried": "https://omerkel.github.io/schnapsen/javascript/html5/src/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "jaking-studios-slimefall-td",
+   "last_tried": "https://jaking-studios.github.io/slimefall-td/play/index.html",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "m0nkeyroger-space-invadersjs",
+   "last_tried": "https://m0nkeyroger.github.io/Space-InvadersJS/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "tessecrack-spaceinvaders",
+   "last_tried": "https://tessecrack.github.io/SpaceInvaders/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "lecrapouille-speedway",
+   "last_tried": "https://lecrapouille.github.io/speedway-fr.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
    "id": "shahabrdz-stupid-cucumber",
    "last_tried": "https://shahabrdz.github.io/stupid-cucumber/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "nao1215-succubus-live",
+   "last_tried": "https://nao1215.github.io/succubus-live/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "hemanth759-survival-shooter",
+   "last_tried": "https://hemanth759.github.io/Survival-Shooter/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
   },
   {
    "id": "esrrhs-themandate",
@@ -4239,9 +5860,49 @@
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 1 x text page: no canvas, no script)"
   },
   {
+   "id": "karl5252-toolio",
+   "last_tried": "https://karl5252.github.io/Toolio/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "techluddite-universal-ai",
+   "last_tried": "https://paperclips.opsvibe.systems/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "ceccode-varano-239",
+   "last_tried": "https://ceccode.github.io/varano-239/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "christopherwk210-virtual-pet-jam-container-2018",
+   "last_tried": "https://christopherwk210.github.io/virtual-pet-jam-container-2018/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "rexmhall09-wordla",
+   "last_tried": "https://rexmhall09.github.io/Wordla/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
    "id": "yayass3r-world-conqueror-strategy",
    "last_tried": "https://yayass3r.github.io/World-Conqueror-Strategy/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 1 x text page: no canvas, no script)"
+  },
+  {
+   "id": "mamba261-zhenxue-palace-survival",
+   "last_tried": "https://mamba261.github.io/zhenxue-palace-survival/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "aribradshaw-1976",
+   "last_tried": "https://aribradshaw.github.io/1976/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "eviltester-3dspacegame",
+   "last_tried": "https://eviltester.github.io/3dspacegame/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
   },
   {
    "id": "bmad4ever-a-wedding-game",
@@ -4249,9 +5910,104 @@
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 1 x text page: no canvas, no script)"
   },
   {
+   "id": "03jiho-angaegwan",
+   "last_tried": "https://03jiho.github.io/angaegwan/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "js13kgames-at-journeys-end",
+   "last_tried": "https://js13kgames.com/2017/games/at-journeys-end/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "koljapluemer-basic-egyptian-sentences",
+   "last_tried": "https://arz.koljasam.com/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "kevin-robb-beeclicker-remaster",
+   "last_tried": "https://kevin-robb.github.io/beeclicker-remaster/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "numaek-canvas-warp-flight-with-shooting-game",
+   "last_tried": "https://www.numaek.de/downloads/Demo_nWarp.html",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "cbhead-deep-field-td",
+   "last_tried": "https://cbhead.github.io/deep-field-td/",
+   "fail_reason": "test failed: Protocol error (Page.captureScreenshot): Internal error"
+  },
+  {
+   "id": "dotimothy-defendcovid",
+   "last_tried": "https://dotimothy.github.io/DefendCOVID/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "js13kgames-dungeon-something",
+   "last_tried": "https://js13kgames.com/2017/games/dungeon-something/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "leereilly-f1nal-l3vel",
+   "last_tried": "https://js13kgames.com/games/f1nal-l3vel/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "rivendale-farshore",
+   "last_tried": "https://rivendale.github.io/farshore/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "keng0nion-fifteen-day-frontline",
+   "last_tried": "https://keng0nion.github.io/fifteen-day-frontline/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "ghluka-first-unity-game",
+   "last_tried": "https://ghluka.github.io/First-Unity-Game/",
+   "fail_reason": "HTTP 403"
+  },
+  {
+   "id": "raidopert-foodstorator",
+   "last_tried": "https://www.raidopert.ru/foodstorator/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "liu11-21-frost-survival-defense",
+   "last_tried": "https://liu11-21.github.io/frost-survival-defense/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
    "id": "aawadall-game-off-2018",
    "last_tried": "https://aawadall.github.io/Game-Off-2018/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 5 x HTTP 404, 2 x text page: no canvas, no script)"
+  },
+  {
+   "id": "kauamoreno-gameteca",
+   "last_tried": "https://kauamoreno.github.io/gameteca/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "saschb2b-groundhold",
+   "last_tried": "https://saschb2b.github.io/Groundhold/play/index.html",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "richie-rich90454-hackathon-game",
+   "last_tried": "https://richie-rich90454.github.io/hackathon-game/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "catlinman-in-the-dark",
+   "last_tried": "https://catlinman.github.io/in-the-dark/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "yciabaud-inkventure",
+   "last_tried": "https://yciabaud.github.io/inkventure/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
   },
   {
    "id": "lukascs-jam-board",
@@ -4259,9 +6015,129 @@
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 1 x text page: no canvas, no script)"
   },
   {
+   "id": "sebadorn-js13k-2018-offline",
+   "last_tried": "https://sebadorn.github.io/js13k-2018-offline/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "sebadorn-js13k-2023-13th-century",
+   "last_tried": "https://sebadorn.github.io/js13k-2023-13th-century/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "wiserim-js13k-2023-petty-kingdoms",
+   "last_tried": "https://js13kgames.com/entries/petty-kingdoms/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "wiserim-js13k-2024-13",
+   "last_tried": "https://dev.js13kgames.com/2024/games/thirteen/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "sebadorn-js13k-2024-triskaidekaphobia",
+   "last_tried": "https://sebadorn.github.io/js13k-2024-triskaidekaphobia/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "gjeck-js13k-lost",
+   "last_tried": "https://greg.jeckell.com/js13k-lost/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "gabboraron-js13k2019",
+   "last_tried": "https://js13kgames.com/entries/back-to-the-earth/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "tom1milman-keep-it-alive",
+   "last_tried": "https://tom1milman.github.io/Keep-It-Alive/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "ofriv-kingdoms-last-stand",
+   "last_tried": "https://kingdoms-last-stand.vercel.app",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "ozgursagiroglu-last-bastion",
+   "last_tried": "https://ozgursagiroglu.github.io/last-bastion/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "carlmartus-ld36-ancienttech",
+   "last_tried": "https://ludumdare.com/compo/ludum-dare-36/?action=preview&uid=31158/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "reidrun-ld38",
+   "last_tried": "https://dangerbarber.com/ld38/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "tianqifu42-loss-landscape-golf",
+   "last_tried": "https://tianqifu42.github.io/loss-landscape-golf/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "aggrathon-ludumdare34",
+   "last_tried": "https://aggrathon.github.io/LudumDare34/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "aggrathon-ludumdare35",
+   "last_tried": "https://aggrathon.github.io/LudumDare35/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "aggrathon-ludumdare36",
+   "last_tried": "https://aggrathon.github.io/LudumDare36/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "aggrathon-ludumdare43",
+   "last_tried": "https://aggrathon.github.io/LudumDare43/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "aggrathon-ludumdare56",
+   "last_tried": "https://aggrathon.github.io/LudumDare56/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "coteh-minesweeperclone",
+   "last_tried": "https://coteh.github.io/MinesweeperClone/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "neomorrison-mow-money",
+   "last_tried": "https://neomorrison.github.io/mow-money/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "coins5-mucking-around",
+   "last_tried": "https://coins5.github.io/mucking-around/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "roam-cmd-nine-wards",
+   "last_tried": "https://ninewards.duckdns.org",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "rhayne1488-one-piece-rpg",
+   "last_tried": "https://rhayne1488.github.io/one-piece-rpg/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
    "id": "opennml-opennml",
    "last_tried": "https://opennml.net",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "svijaykoushik-outbreak",
+   "last_tried": "https://svijaykoushik.github.io/outbreak/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
   },
   {
    "id": "abelarduu-py2d-game-jam-website",
@@ -4269,9 +6145,109 @@
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 1 x text page: no canvas, no script)"
   },
   {
+   "id": "clemix37-raining-sky",
+   "last_tried": "https://clemix37.github.io/raining-sky/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "prounebit-relaxing-3d-game",
+   "last_tried": "https://clicker-3d-game.netlify.app",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "theavinash02-scotland-yard",
+   "last_tried": "https://theavinash02.github.io/Scotland-Yard/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "nervouna-shanhe",
+   "last_tried": "https://nervouna.github.io/shanhe/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "hoatv2211-share004-galaxiga",
+   "last_tried": "https://hoatv2211.github.io/Share004_Galaxiga/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "izzygld-shift-tab",
+   "last_tried": "https://izzygld.github.io/shift-tab/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "nylki-shifted-dimensions",
+   "last_tried": "https://js13kgames.com/entries/shifted-dimensions/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "alimdkax2-droid-signal-07-the-lumen-mystery",
+   "last_tried": "https://alimdkax2-droid.github.io/signal-07-the-lumen-mystery/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "jonniek-slimegame",
+   "last_tried": "https://jonniek.github.io/one-week-of-game-development/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "vinay94185-snake-game",
+   "last_tried": "https://vinay94185.github.io/Snake-Game/",
+   "fail_reason": "a Play or Start button is still on screen: the game did not start"
+  },
+  {
+   "id": "dylanguedes-somtd",
+   "last_tried": "https://dylanguedes.github.io/SoMTD/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "remarkablegames-spa-day",
+   "last_tried": "https://remarkablegames.github.io/spa-day/",
+   "fail_reason": "HTTP 403"
+  },
+  {
+   "id": "xinian5216-sunline-defense",
+   "last_tried": "https://xinian5216.github.io/sunline-defense/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
    "id": "fellowship-of-the-bus-tdtd",
    "last_tried": "https://fellowship-of-the-bus.github.io/tdtd/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "praveenjuge-tea-kadai",
+   "last_tried": "https://tea-kadai.praveenjuge.com",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "stolsky-the-smoking-mirror",
+   "last_tried": "https://stolsky.github.io/the-smoking-mirror/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "markusfisch-thesunshinepolicy",
+   "last_tried": "https://hhsw.de/sites/proto/js13k2026/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "js13kgames-tide-of-the-templars",
+   "last_tried": "https://js13kgames.com/2023/games/tide-of-the-templars/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "fortraan-tiles",
+   "last_tried": "https://fortraan.github.io/tiles/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "kikeme98-tower-defense",
+   "last_tried": "https://tower-defense-two.vercel.app",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "ilyasmirnov03-unlucky-street",
+   "last_tried": "https://js13kgames.com/2025/games/unlucky-street/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
   },
   {
    "id": "rwv--chinese-dos-games",
@@ -4282,6 +6258,21 @@
    "id": "agones-dev--agones",
    "last_tried": "https://agones.dev",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "wesnoth--wesnoth",
+   "last_tried": "https://www.wesnoth.org/",
+   "fail_reason": "error page"
+  },
+  {
+   "id": "dialogic-godot--dialogic",
+   "last_tried": "https://dialogic.pro",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "carp-lang--Carp",
+   "last_tried": "https://carp-lang.github.io/Carp/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
   },
   {
    "id": "The-Powder-Toy--The-Powder-Toy",
@@ -4304,6 +6295,16 @@
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
   },
   {
+   "id": "ramokz--phantom-camera",
+   "last_tried": "https://phantom-camera.dev",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "googleforgames--open-match",
+   "last_tried": "https://open-match.dev",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
    "id": "git-game--git-game",
    "last_tried": "https://www.git-game.com",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
@@ -4312,6 +6313,11 @@
    "id": "lxgr-linux--pokete",
    "last_tried": "https://lxgr-linux.github.io/pokete/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "widelands--widelands",
+   "last_tried": "https://www.widelands.org/",
+   "fail_reason": "error page"
   },
   {
    "id": "yimengfan--BDFramework.Core",
@@ -4329,14 +6335,29 @@
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 3 x text page: mostly text and links)"
   },
   {
+   "id": "zachlatta--sshtron",
+   "last_tried": "https://raw.githack.com/zachlatta/sshtron/master/static/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
    "id": "chocolate-doom--chocolate-doom",
    "last_tried": "https://www.chocolate-doom.org/",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
   },
   {
+   "id": "games-on-whales--wolf",
+   "last_tried": "https://games-on-whales.github.io/wolf/stable/",
+   "fail_reason": "did not load: Navigation timeout of 12000 ms exceeded"
+  },
+  {
    "id": "wasmi-labs--wasmi",
    "last_tried": "https://wasmi-labs.github.io/wasmi/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 1 x text page: no canvas, no script)"
+  },
+  {
+   "id": "JasonXuDeveloper--JEngine",
+   "last_tried": "https://jengine.xgamedev.net/",
+   "fail_reason": "text page, not a game"
   },
   {
    "id": "Stephane-D--SGDK",
@@ -4354,6 +6375,31 @@
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 1 x text page: no canvas, no script)"
   },
   {
+   "id": "tgstation--tgstation",
+   "last_tried": "https://tgstation13.org/",
+   "fail_reason": "HTTP 403"
+  },
+  {
+   "id": "FreezingMoon--AncientBeast",
+   "last_tried": "https://AncientBeast.com",
+   "fail_reason": "HTTP 403"
+  },
+  {
+   "id": "kmonkeyhead--MORT",
+   "last_tried": "https://blog.naver.com/killkimno/70179867557/",
+   "fail_reason": "test failed: Protocol error (Page.captureScreenshot): Internal error"
+  },
+  {
+   "id": "ssusnic--Machine-Learning-Flappy-Bird",
+   "last_tried": "https://www.askforgametask.com/tutorial/machine-learning-algorithm-flappy-bird/",
+   "fail_reason": "did not load: Navigation timeout of 12000 ms exceeded"
+  },
+  {
+   "id": "BKcore--HexGL",
+   "last_tried": "https://hexgl.bkcore.com",
+   "fail_reason": "text page, not a game"
+  },
+  {
    "id": "RainBowLuoCS--Gamer",
    "last_tried": "https://mihoyo-gamer.github.io/",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
@@ -4364,9 +6410,34 @@
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 5 x request failed: The read operation timed out, 3 x text page: mostly text and links)"
   },
   {
+   "id": "bwapi--bwapi",
+   "last_tried": "https://bwapi.github.io/",
+   "fail_reason": "text page, not a game"
+  },
+  {
    "id": "Uriopass--Egregoria",
    "last_tried": "https://douady.paris/blog/",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
+  },
+  {
+   "id": "sbondCo--Watcharr",
+   "last_tried": "https://watcharr.app",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "autonomous-ai--openharness",
+   "last_tried": "https://www.autonomous.ai/harness/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "zpl-c--librg",
+   "last_tried": "https://zpl-c.github.io/librg/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "RafaelBarbosatec--bonfire",
+   "last_tried": "https://rafaelbarbosatec.github.io/bonfire/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
   },
   {
    "id": "cemu-project--cemu_graphic_packs",
@@ -4389,14 +6460,39 @@
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 5 x request failed: The read operation timed out, 2 x text page: no canvas, no script)"
   },
   {
+   "id": "Jaysmito101--TerraForge3D",
+   "last_tried": "https://jaysmito101.github.io/TerraForge3D/",
+   "fail_reason": "HTTP 403"
+  },
+  {
+   "id": "colobot--colobot",
+   "last_tried": "https://colobot.info/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
    "id": "NeymarL--ChineseChess-AlphaZero",
    "last_tried": "https://cczero.org",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
   },
   {
+   "id": "thomas-mauran--chess-tui",
+   "last_tried": "https://thomas-mauran.github.io/chess-tui/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
    "id": "danicat--pacgo",
    "last_tried": "https://danicat.dev",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "haiyong-dev--moyu",
+   "last_tried": "https://haiyong-dev.github.io/moyu/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "Ralex91--Razzia",
+   "last_tried": "https://razzia.app",
+   "fail_reason": "did not answer in 18s"
   },
   {
    "id": "lucky-sideburn--kubeinvaders",
@@ -4407,6 +6503,16 @@
    "id": "Trilarion--opensourcegames",
    "last_tried": "https://trilarion.github.io/opensourcegames/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "cxong--cdogs-sdl",
+   "last_tried": "https://cxong.github.io/cdogs-sdl/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "digitsensitive--phaser3-typescript",
+   "last_tried": "https://raw.githack.com/digitsensitive/phaser3-typescript/master/src/boilerplates/parcel-boilerplate/index.html",
+   "fail_reason": "text page, not a game"
   },
   {
    "id": "utopia-rise--godot-jvm",
@@ -4429,6 +6535,11 @@
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
   },
   {
+   "id": "czl9707--gh-space-shooter",
+   "last_tried": "https://gh-space-shooter.kiyo-n-zane.com",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
    "id": "icebreaker--floppybird",
    "last_tried": "https://mihail.co/floppybird/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 2 x text page: no canvas, no script)"
@@ -4439,14 +6550,74 @@
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 2 x text page: mostly text and links)"
   },
   {
+   "id": "raysan5--raylib-games",
+   "last_tried": "https://www.raylib.com/games.html",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "KilledByAPixel--ZzFX",
+   "last_tried": "https://zzfx.3d2k.com",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "pychess--pychess",
+   "last_tried": "https://pychess.github.io/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "gbdev--pandocs",
+   "last_tried": "https://gbdev.io/pandocs/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "farice--ARShooter",
+   "last_tried": "https://farice.github.io",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
    "id": "anlingyi--xechat-idea",
    "last_tried": "https://xeblog.cn/?tag=xechat-idea/",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 1 x request failed: timed out)"
   },
   {
+   "id": "smcameron--space-nerds-in-space",
+   "last_tried": "https://smcameron.github.io/space-nerds-in-space/",
+   "fail_reason": "text page, not a game"
+  },
+  {
    "id": "thebcd69--bcd-games",
    "last_tried": "https://thebcd69.github.io/bcd-games/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 1 x text page: no canvas, no script)"
+  },
+  {
+   "id": "GameFrameX--GameFrameX",
+   "last_tried": "https://gameframex.doc.alianblank.com",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "glinscott--leela-chess",
+   "last_tried": "https://lczero.org",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "games-on-whales--gow",
+   "last_tried": "https://games-on-whales.github.io/wildlife/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "ClassicUO--ClassicUO",
+   "last_tried": "https://www.classicuo.eu",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "Nieobie--game-icon-pack",
+   "last_tried": "https://nieobie.github.io/game-icon-pack/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "turesnake--tprPix",
+   "last_tried": "https://raw.githack.com/turesnake/tprPix/master/deps/fmt-6.1.2/doc/html/index.html",
+   "fail_reason": "did not load: Navigation timeout of 12000 ms exceeded"
   },
   {
    "id": "Hopson97--open-builder",
@@ -4464,9 +6635,19 @@
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
   },
   {
+   "id": "dgkanatsios--AngryBirdsStyleGame",
+   "last_tried": "https://dgkanatsios.com/2014/07/28/angry-birds-clone-in-unity-3d-source-code-included-3/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
    "id": "sotetsuk--pgx",
    "last_tried": "https://sotets.uk/pgx/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 3 x text page: mostly text and links)"
+  },
+  {
+   "id": "OpenWebGAL--WebGAL_Terre",
+   "last_tried": "https://openwebgal.com",
+   "fail_reason": "did not answer in 18s"
   },
   {
    "id": "chickensoft-games--GameDemo",
@@ -4479,9 +6660,59 @@
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 1 x text page: no canvas, no script)"
   },
   {
+   "id": "Hyperparticle--nodulus",
+   "last_tried": "https://hyperparticle.github.io/nodulus/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
    "id": "OpenFodder--openfodder",
    "last_tried": "https://openfodder.com",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 3 x text page: mostly text and links)"
+  },
+  {
+   "id": "gloomyson--SC_Js",
+   "last_tried": "https://raw.githack.com/gloomyson/SC_Js/master/index.html",
+   "fail_reason": "did not load: Navigation timeout of 12000 ms exceeded"
+  },
+  {
+   "id": "damian-pastorini--reldens",
+   "last_tried": "https://demo.reldens.com/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "sromku--memory-game",
+   "last_tried": "https://sromku.github.io/memory-game/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "dontpanic92--OpenPAL3",
+   "last_tried": "https://3.openpal.io/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "sightread--sightread",
+   "last_tried": "https://sightread.dev",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "anobaka--Bakabase",
+   "last_tried": "https://raw.githack.com/anobaka/Bakabase/main/src/web/index.html",
+   "fail_reason": "did not load: Navigation timeout of 12000 ms exceeded"
+  },
+  {
+   "id": "Elucidation--tensorflow_chessbot",
+   "last_tried": "https://elucidation.github.io/tensorflow_chessbot/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "Dreamtowards--Ethertum",
+   "last_tried": "https://ethertia.com",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "IceCreamYou--MainLoop.js",
+   "last_tried": "https://icecreamyou.github.io/MainLoop.js/demo/index.html",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
   },
   {
    "id": "Triky313--AlbionOnline-StatisticsAnalysis",
@@ -4489,9 +6720,24 @@
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 1 x text page: long text, no game script)"
   },
   {
+   "id": "LittleBigBug--QuickBMS",
+   "last_tried": "https://quickbms.com",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "pengfeiw--rubiks-cube",
+   "last_tried": "https://pengfeiw.github.io/rubiks-cube/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
    "id": "huailiang--knead_proj",
    "last_tried": "https://huailiang.github.io/",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
+  },
+  {
+   "id": "mmazzarolo--ordinary-puzzles-app",
+   "last_tried": "https://www.ordinarypuzzles.com/",
+   "fail_reason": "did not answer in 18s"
   },
   {
    "id": "omf2097--openomf",
@@ -4504,9 +6750,44 @@
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
   },
   {
+   "id": "Patryk27--kartoffels",
+   "last_tried": "https://kartoffels.pwy.io",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "gameautoresearch--gameautoresearch.github.io",
+   "last_tried": "https://gameautoresearch.github.io/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "xenia-project--game-compatibility",
+   "last_tried": "https://xenia.jp",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "Lattyware--massivedecks",
+   "last_tried": "https://md.rereadgames.com/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "kvark--vange-rs",
+   "last_tried": "https://kvark.github.io/vange-rs/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
    "id": "kotcity--kotcity",
    "last_tried": "https://raw.githack.com/kotcity/kotcity/master/docs/kotcity4/index.html",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
+  },
+  {
+   "id": "domeengine--dome",
+   "last_tried": "https://www.domeengine.com",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "OpenVicProject--OpenVic",
+   "last_tried": "https://openvic.com",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
   },
   {
    "id": "UnterrainerInformatik--GameDevelopmentLinks",
@@ -4514,9 +6795,29 @@
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 2 x text page: mostly text and links)"
   },
   {
+   "id": "quasilyte--roboden-game",
+   "last_tried": "https://raw.githack.com/quasilyte/roboden-game/master/_web/index.html",
+   "fail_reason": "did not load: Navigation timeout of 12000 ms exceeded"
+  },
+  {
    "id": "mintdotgg--mint-playground",
    "last_tried": "https://play.mint.gg/?ref=github-playground/",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "Cledersonbc--tic-tac-toe-minimax",
+   "last_tried": "https://cledersonbc.github.io/tic-tac-toe-minimax/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "intrepidcoder--monopoly",
+   "last_tried": "https://intrepidcoder.github.io/monopoly/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "dreamer--boxtron",
+   "last_tried": "https://luxtorpeda.gitlab.io/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
   },
   {
    "id": "dungeons-of-moria--umoria",
@@ -4539,9 +6840,34 @@
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 2 x text page: mostly text and links)"
   },
   {
+   "id": "byebyebruce--lockstepserver",
+   "last_tried": "https://raw.githack.com/byebyebruce/lockstepserver/master/cmd/example_server/api/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "indentlabs--notebook",
+   "last_tried": "https://raw.githack.com/indentlabs/notebook/master/public/reader/index.html",
+   "fail_reason": "did not load: Navigation timeout of 12000 ms exceeded"
+  },
+  {
    "id": "Kjuly--iPokeMon",
    "last_tried": "https://dev.kjuly.com/iPokeMon/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 3 x text page: mostly text and links)"
+  },
+  {
+   "id": "Saramanda9988--LunaBox",
+   "last_tried": "https://box.lunarain.top",
+   "fail_reason": "HTTP 403"
+  },
+  {
+   "id": "indiv0--colonize",
+   "last_tried": "https://raw.githack.com/indiv0/colonize/master/publish/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "sibartlett--colonizers",
+   "last_tried": "https://sibartlett.github.io/colonizers/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
   },
   {
    "id": "WandererXII--lishogi",
@@ -4552,6 +6878,16 @@
    "id": "OpenSWE1R--openswe1r",
    "last_tried": "https://openswe1r.github.io/",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
+  },
+  {
+   "id": "danilw--godot-utils-and-other",
+   "last_tried": "https://danilw.github.io/godot-utils-and-other/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "rayliverified--FlutterGames",
+   "last_tried": "https://raw.githack.com/rayliverified/FlutterGames/master/web/index.html",
+   "fail_reason": "text page, not a game"
   },
   {
    "id": "rust-alert--ra2.exe",
@@ -4569,6 +6905,41 @@
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 2 x text page: mostly text and links)"
   },
   {
+   "id": "kesiev--rewtro",
+   "last_tried": "https://raw.githack.com/kesiev/rewtro/master/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "peterarsentev--games_oop_javafx",
+   "last_tried": "https://job4j.ru",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "jzyong--GameServer4j",
+   "last_tried": "https://jzyong.github.io/GameServer4j/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "MinaPecheux--godot-tutorials",
+   "last_tried": "https://minapecheux.com",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "wattostudios--GameExtractor",
+   "last_tried": "https://www.watto.org",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "maxwellito--breaklock",
+   "last_tried": "https://maxwellito.github.io/breaklock/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "jeromeetienne--threex",
+   "last_tried": "https://www.threejsgames.com/extensions/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
    "id": "AquariaOSE--Aquaria",
    "last_tried": "https://raw.githack.com/AquariaOSE/Aquaria/master/ExternalLibs/freetype2/builds/win32/vc2005/index.html",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
@@ -4579,9 +6950,69 @@
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
   },
   {
+   "id": "StarKnightt--jungle-trail",
+   "last_tried": "https://starknightt.github.io/jungle-trail/",
+   "fail_reason": "did not load: Navigation timeout of 12000 ms exceeded"
+  },
+  {
+   "id": "xwjdsh--2048-ai",
+   "last_tried": "https://raw.githack.com/xwjdsh/2048-ai/master/2048/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "rimulu030--gamewiki",
+   "last_tried": "https://www.gamewiki.app",
+   "fail_reason": "text page, not a game"
+  },
+  {
    "id": "divVerent--aaaaxy",
    "last_tried": "https://divverent.github.io/aaaaxy/",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 5 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "nicechunk--game",
+   "last_tried": "https://nicechunk.com/play/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "odamex--odamex",
+   "last_tried": "https://odamex.github.io/odamex/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "MathsFans--Euclidea",
+   "last_tried": "https://mathsfans.github.io/Euclidea/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "Mantan21--Genshin-Impact-Wish-Simulator",
+   "last_tried": "https://wishsimulator.app",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "SlayHorizon--godot-tiny-mmo",
+   "last_tried": "https://slayhorizon.github.io/godot-tiny-mmo/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "sidhant947--Puzzle",
+   "last_tried": "https://puzzle.fossgames.online/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "Sisyphe42--ReignsAgent",
+   "last_tried": "https://reigns-agent-creator-web.vercel.app/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "henryzt--Rhythm-Plus-Music-Game",
+   "last_tried": "https://rhythm-plus.com",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "metowolf--JumpJumpHelper",
+   "last_tried": "https://i-meto.com/wechat-jump-game/",
+   "fail_reason": "HTTP 403"
   },
   {
    "id": "janbodnar--Java-Snake-Game",
@@ -4589,9 +7020,44 @@
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
   },
   {
+   "id": "tannerkrewson--drawphone",
+   "last_tried": "https://drawphone.tannerkrewson.com/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "MikeMaximus--gbm",
+   "last_tried": "https://mikemaximus.github.io/gbm-web/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "WohlSoft--Moondust-Project",
+   "last_tried": "https://wohlsoft.ru/projects/Moondust/",
+   "fail_reason": "error page"
+  },
+  {
    "id": "brenns10--tetris",
    "last_tried": "https://brennan.io/2015/06/12/tetris-reimplementation/",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
+  },
+  {
+   "id": "PortalNetwork--nifty-game",
+   "last_tried": "https://raw.githack.com/PortalNetwork/nifty-game/develop/dapp/public/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "google-research--falken",
+   "last_tried": "https://raw.githack.com/google-research/falken/main/dashboard/dist/index.html",
+   "fail_reason": "did not load: Navigation timeout of 12000 ms exceeded"
+  },
+  {
+   "id": "yl1033669613--game_with_cocosCreater",
+   "last_tried": "https://yl1033669613.github.io/game_with_cocosCreater/",
+   "fail_reason": "the page is still loading, not playing"
+  },
+  {
+   "id": "jsnli--Samira",
+   "last_tried": "https://raw.githack.com/jsnli/Samira/master/index.html",
+   "fail_reason": "did not load: Navigation timeout of 12000 ms exceeded"
   },
   {
    "id": "kitswas--VirtualGamePad",
@@ -4599,14 +7065,64 @@
    "fail_reason": "Pass A: no address is a game page (9 x HTTP 404, 3 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
   },
   {
+   "id": "jjant--runty8",
+   "last_tried": "https://jjant.github.io/runty8/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "nroutasuo--level13",
+   "last_tried": "https://nroutasuo.github.io/level13/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "mkeeter--pont",
+   "last_tried": "https://mattkeeter.com/projects/pont/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "GF007--game-rebuild-kit",
+   "last_tried": "https://remielle-motion-study.pages.dev/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "DIVGAMES--DIV-Games-Studio",
+   "last_tried": "https://divgames.github.io/DIV-Games-Studio/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
    "id": "gamejolt--gamejolt",
    "last_tried": "https://raw.githack.com/gamejolt/gamejolt/main/src/index.html",
    "fail_reason": "Pass A: no address is a game page (12 x HTTP 404, 1 x text page: no canvas, no script, 1 x text page: mostly text and links)"
   },
   {
+   "id": "skatiyar--pacman",
+   "last_tried": "https://skatiyar.github.io/pacman/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "GregorBiswanger--rxjs-fruits",
+   "last_tried": "https://www.rxjs-fruits.com",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
    "id": "nicho92--MtgDesktopCompanion",
    "last_tried": "https://www.mtgcompanion.org/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 2 x text page: long text, no game script)"
+  },
+  {
+   "id": "pa-research--deep-rts",
+   "last_tried": "https://pa-research.github.io/deep-rts/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "pkalogiros--css3d-game",
+   "last_tried": "https://raw.githack.com/pkalogiros/css3d-game/master/index.html",
+   "fail_reason": "did not load: Navigation timeout of 12000 ms exceeded"
+  },
+  {
+   "id": "AChep--15puzzle",
+   "last_tried": "https://achep.github.io/15puzzle/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
   },
   {
    "id": "xqbase--xqwlight",
@@ -4619,9 +7135,34 @@
    "fail_reason": "Pass A: no address is a game page (9 x HTTP 404, 3 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
   },
   {
+   "id": "deepnight--gamefeel",
+   "last_tried": "https://deepnight.net/games/game-feel/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "ecklf--flutters",
+   "last_tried": "https://raw.githack.com/ecklf/flutters/main/web/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "shtange--catch-the-egg",
+   "last_tried": "https://shtange.github.io/catch-the-egg/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "BochilGaming--games-wabot",
+   "last_tried": "https://raw.githack.com/BochilGaming/games-wabot/main/views/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
    "id": "AllureOfTheStars--Allure",
    "last_tried": "https://allureofthestars.com",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "Alan-Cha--silhouette-card-maker",
+   "last_tried": "https://alan-cha.github.io/silhouette-card-maker/",
+   "fail_reason": "did not answer in 18s"
   },
   {
    "id": "HashLips--nft_game",
@@ -4634,14 +7175,49 @@
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 1 x HTTP 401)"
   },
   {
+   "id": "nalinbhardwaj--zordle",
+   "last_tried": "https://zordle.xyz",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "sy-records--game-ddz",
+   "last_tried": "https://raw.githack.com/sy-records/game-ddz/master/storage/view/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
    "id": "ho-dev--HattrickOrganizer",
    "last_tried": "https://ho-dev.github.io/HattrickOrganizer/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 1 x text page: no canvas, no script)"
   },
   {
+   "id": "joebinns--stylised-character-controller",
+   "last_tried": "https://joebinns.com",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "DosX-dev--TinySnake-game",
+   "last_tried": "https://dosx.su",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "arturkot--the-house-game",
+   "last_tried": "https://arturkot.github.io/the-house-game/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
    "id": "undecuple--project-helghast",
    "last_tried": "https://undecuple.github.io/project-helghast/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 1 x text page: no canvas, no script)"
+  },
+  {
+   "id": "meikpiep--gauguin",
+   "last_tried": "https://gauguin.app/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "dgkanatsios--2048",
+   "last_tried": "https://dgkanatsios.com/2016/01/23/building-the-2048-game-in-unity-via-c-and-visual-studio/",
+   "fail_reason": "did not answer in 18s"
   },
   {
    "id": "nooga--xsofy",
@@ -4664,9 +7240,29 @@
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 1 x text page: no canvas, no script)"
   },
   {
+   "id": "victorb--dogoap",
+   "last_tried": "https://victorb.github.io/dogoap/",
+   "fail_reason": "text page, not a game"
+  },
+  {
    "id": "merrier--mobile-games",
    "last_tried": "https://merrier.github.io/mobile-games/",
    "fail_reason": "Pass A: no address is a game page (10 x HTTP 404, 2 x text page: mostly text and links, 2 x request failed: The read operation timed out)"
+  },
+  {
+   "id": "Psyyke--A.C.A.S",
+   "last_tried": "https://acaschess.com",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "Vanilagy--MarbleBlast",
+   "last_tried": "https://marbleblast.vaniverse.io",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "dastergon--wheel-of-misfortune",
+   "last_tried": "https://dastergon.github.io/wheel-of-misfortune/",
+   "fail_reason": "text page, not a game"
   },
   {
    "id": "zhitaie--mini-game-workflow",
@@ -4674,14 +7270,59 @@
    "fail_reason": "Pass A: no address is a game page (12 x HTTP 404, 1 x text page: no canvas, no script, 1 x text page: mostly text and links)"
   },
   {
+   "id": "cyanharlow--purecss-character",
+   "last_tried": "https://cyanharlow.github.io/purecss-character/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "Open-Historia--open-historia",
+   "last_tried": "https://openhistoria.com/",
+   "fail_reason": "HTTP 403"
+  },
+  {
+   "id": "cuttle-cards--cuttle",
+   "last_tried": "https://cuttle-cards.github.io/cuttle/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
    "id": "eried--ArduboyCollection",
    "last_tried": "https://arduboy.ried.cl",
    "fail_reason": "Pass A: no address is a game page (9 x HTTP 404, 3 x request failed: The read operation timed out, 2 x text page: no canvas, no script)"
   },
   {
+   "id": "thetawavegame--thetawave-legacy",
+   "last_tried": "https://thetawavegame.github.io/thetawave-legacy/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "aws-samples--aws-reinvent-trivia-game",
+   "last_tried": "https://raw.githack.com/aws-samples/aws-reinvent-trivia-game/master/static-site/app/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "miloyip--gamextech",
+   "last_tried": "https://raw.githack.com/miloyip/gamextech/main/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "taulazer--tau",
+   "last_tried": "https://taulazer.github.io/",
+   "fail_reason": "test failed: Protocol error (Page.captureScreenshot): Internal error"
+  },
+  {
+   "id": "Hertzole--gold-player",
+   "last_tried": "https://hertzole.github.io/gold-player/play/index.html",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
    "id": "tltneon--lgsl",
    "last_tried": "https://tltneon.github.io/lgsl/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "SomiaWhiteRing--game-grid",
+   "last_tried": "https://gamegrid.shatranj.space",
+   "fail_reason": "did not answer in 18s"
   },
   {
    "id": "robhawkes--rawkets",
@@ -4714,9 +7355,34 @@
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
   },
   {
+   "id": "cykod--AlienInvasion",
+   "last_tried": "https://cykod.github.io/AlienInvasion/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "johnridesabike--coronate",
+   "last_tried": "https://johnridesabike.github.io/coronate/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "opensuspect--opensuspect-legacy",
+   "last_tried": "https://opensuspect.com",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
    "id": "reviactyl--panel",
    "last_tried": "https://reviactyl.app",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "DavidNHill--JSMinesweeper",
+   "last_tried": "https://davidnhill.github.io/JSMinesweeper/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "rfaile313--draw_game",
+   "last_tried": "https://draw.rudyfaile.com/",
+   "fail_reason": "did not answer in 18s"
   },
   {
    "id": "HanSolo--SpaceFX",
@@ -4729,6 +7395,26 @@
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 2 x text page: mostly text and links)"
   },
   {
+   "id": "gfandada--gserver",
+   "last_tried": "https://gfandada.github.io/gserver/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "cmss13-devs--cmss13",
+   "last_tried": "https://cm-ss13.com",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "seansegal--tincisnotcatan",
+   "last_tried": "https://raw.githack.com/seansegal/tincisnotcatan/master/src/main/resources/public/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "cwang22--buy-all-steam-games",
+   "last_tried": "https://steam.seewang.me",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
    "id": "A-Soul-Database--A-Soul-Database",
    "last_tried": "https://raw.githack.com/A-Soul-Database/A-Soul-Database/main/index.html",
    "fail_reason": "Pass A: no address is a game page (7 x request failed: [Errno -2] Name or service not known, 6 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
@@ -4737,6 +7423,21 @@
    "id": "FronkonGames--Steam-Games-Scraper",
    "last_tried": "https://fronkongames.github.io/",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "JohnGlassmyer--UltimaHacks",
+   "last_tried": "https://johnglassmyer.github.io/UltimaHacks/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "HenryBao912--WikiSpeedrun",
+   "last_tried": "https://raw.githack.com/HenryBao912/WikiSpeedrun/main/index.html",
+   "fail_reason": "did not load: Navigation timeout of 12000 ms exceeded"
+  },
+  {
+   "id": "itzrealraja-lang--lovelier-live-reloader",
+   "last_tried": "https://itzrealraja-lang.github.io/lovelier-live-reloader/",
+   "fail_reason": "text page, not a game"
   },
   {
    "id": "ChurchTao--Daoyou",
@@ -4749,9 +7450,124 @@
    "fail_reason": "Pass A: no address is a game page (8 x HTTP 404, 5 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
   },
   {
+   "id": "thlorenz--batufo",
+   "last_tried": "https://thlorenz.github.io/batufo/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "siceloheaven-bit--mintmousse-console",
+   "last_tried": "https://siceloheaven-bit.github.io/mintmousse-console/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "navieeshaa--game-asset-extraction-tool",
+   "last_tried": "https://navieeshaa.github.io/game-asset-extraction-tool/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "sheiksams--delivery-job",
+   "last_tried": "https://sheiksams.github.io/delivery-job/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "avijieetturjo--bhop-browser-game",
+   "last_tried": "https://avijieetturjo.github.io/bhop-browser-game/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "samuelfolorunsho834-boop--fps-boost-games-optimizer",
+   "last_tried": "https://samuelfolorunsho834-boop.github.io/fps-boost-games-optimizer/",
+   "fail_reason": "text page, not a game"
+  },
+  {
    "id": "daltonbr--Undercooked",
    "last_tried": "https://daltonlima.com",
    "fail_reason": "Pass A: no address is a game page (8 x HTTP 404, 5 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "MarechJ--hll_rcon_tool",
+   "last_tried": "https://raw.githack.com/MarechJ/hll_rcon_tool/master/rcongui/index.html",
+   "fail_reason": "did not load: Navigation timeout of 12000 ms exceeded"
+  },
+  {
+   "id": "adil192--ricochlime",
+   "last_tried": "https://ricochlime.adil.hanney.org",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "aliamor1899-maker--bike-for-egg-enhancer",
+   "last_tried": "https://aliamor1899-maker.github.io/bike-for-egg-enhancer/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "dhaneshk2008-boop--fps-tweaker",
+   "last_tried": "https://dhaneshk2008-boop.github.io/fps-tweaker/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "anukansha04-png--eft-dma-radar",
+   "last_tried": "https://anukansha04-png.github.io/eft-dma-radar/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "payaltariya89-alt--vli-tarot-arg",
+   "last_tried": "https://payaltariya89-alt.github.io/vli-tarot-arg/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "snuffyDev--Wolfensvelte-3D",
+   "last_tried": "https://wolfensvelte-3d.vercel.app/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "Aurorastation--Aurora.3",
+   "last_tried": "https://aurorastation.org/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "warrior20136--beamng-drive-trainer",
+   "last_tried": "https://warrior20136.github.io/beamng-drive-trainer/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "bilaldev23--piggy-mod-menu",
+   "last_tried": "https://bilaldev23.github.io/piggy-mod-menu/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "Hristofor06--forza-horizon-6-trainer",
+   "last_tried": "https://hristofor06.github.io/forza-horizon-6-trainer/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "Flowtter--crispy",
+   "last_tried": "https://crispy.gyroskan.com/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "unew5050--practical-basketball-mod-menu",
+   "last_tried": "https://unew5050.github.io/practical-basketball-mod-menu/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "hakihakii--bibibobo",
+   "last_tried": "https://hakihakii.github.io/bibibobo/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "TN1ck--super-sudoku",
+   "last_tried": "https://supersudoku.org",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "LucasHazardous--OpenSourceCasino",
+   "last_tried": "https://lucashazardous.github.io/OpenSourceCasino/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "WFCD--warframe-drop-data",
+   "last_tried": "https://drops.warframestat.us",
+   "fail_reason": "did not answer in 18s"
   },
   {
    "id": "twem007--p1",
@@ -4759,9 +7575,19 @@
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
   },
   {
+   "id": "Mashpoe--favicon-dino-game",
+   "last_tried": "https://mashpoe.github.io/favicon-dino-game/",
+   "fail_reason": "text page, not a game"
+  },
+  {
    "id": "Tazinho--snakecase",
    "last_tried": "https://tazinho.github.io/snakecase/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "Megasu--jimao-3a-game",
+   "last_tried": "https://megasu.github.io/jimao-3a-game/",
+   "fail_reason": "did not answer in 18s"
   },
   {
    "id": "Investigamer--Proxyshop",
@@ -4784,9 +7610,34 @@
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 2 x text page: mostly text and links)"
   },
   {
+   "id": "pojol--gobot",
+   "last_tried": "https://pojol.github.io/gobot/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "aqeelanwar--Tic-Tac-Toe",
+   "last_tried": "https://aqeelanwar.github.io/Tic-Tac-Toe/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "sharkdp--quizzity",
+   "last_tried": "https://david-peter.de/quizzity/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "nikkorn--mistreevous",
+   "last_tried": "https://nikkorn.github.io/mistreevous/",
+   "fail_reason": "did not load: Navigation timeout of 12000 ms exceeded"
+  },
+  {
    "id": "wonkey-coders--wonkey",
    "last_tried": "https://wonkey-coders.github.io/",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "patricktrainer--duckdb-doom",
+   "last_tried": "https://patricktrainer.github.io/duckdb-doom/",
+   "fail_reason": "text page, not a game"
   },
   {
    "id": "kiedtl--roguelike",
@@ -4799,6 +7650,16 @@
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
   },
   {
+   "id": "joshzcold--Friendly-Feud",
+   "last_tried": "https://famf.app",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "MiguelMJ--Candle",
+   "last_tried": "https://miguelmj.github.io/Candle/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
    "id": "kiwijuice56--sand-slide",
    "last_tried": "https://kiwijuice56.github.io/sand-slide/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 1 x text page: no canvas, no script)"
@@ -4809,9 +7670,54 @@
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
   },
   {
+   "id": "qierkang--yang-game",
+   "last_tried": "https://raw.githack.com/qierkang/yang-game/master/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "gamer2810--steam-miniprofile",
+   "last_tried": "https://gamer2810.github.io/steam-miniprofile/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "geckosio--phaser3-multiplayer-game-example",
+   "last_tried": "https://raw.githack.com/geckosio/phaser3-multiplayer-game-example/master/index.html",
+   "fail_reason": "did not load: Navigation timeout of 12000 ms exceeded"
+  },
+  {
+   "id": "winchxyz--moon-rover",
+   "last_tried": "https://winchxyz.github.io/moon-rover/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "Summer-Neko--NekoGame",
+   "last_tried": "https://raw.githack.com/Summer-Neko/NekoGame/master/src/index.html",
+   "fail_reason": "did not load: Navigation timeout of 12000 ms exceeded"
+  },
+  {
    "id": "PYmili--MyFlowingFireflyWife",
    "last_tried": "https://pymili.dpdns.org/MyFlowingFireflyWife/",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "NetroScript--Graveyard-Keeper-Savefile-Editor",
+   "last_tried": "https://raw.githack.com/NetroScript/Graveyard-Keeper-Savefile-Editor/master/data/html/index.html",
+   "fail_reason": "did not load: Navigation timeout of 12000 ms exceeded"
+  },
+  {
+   "id": "anprogrammer--OpenRoads",
+   "last_tried": "https://raw.githack.com/anprogrammer/OpenRoads/master/OpenRoads/index.html",
+   "fail_reason": "did not load: Navigation timeout of 12000 ms exceeded"
+  },
+  {
+   "id": "InventiveRhythm--fluXis",
+   "last_tried": "https://fluxis.flux.moe",
+   "fail_reason": "HTTP 403"
+  },
+  {
+   "id": "thkhxm--tgf",
+   "last_tried": "https://thkhxm.github.io/tgf_writerside/starter-topic.html",
+   "fail_reason": "the click opened a menu or a new page, not a game"
   },
   {
    "id": "Casmo--tower-defense",
@@ -4819,14 +7725,74 @@
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
   },
   {
+   "id": "STFC-Mod--mod",
+   "last_tried": "https://home.startrekfleetcommand.com",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "5DPLAY-Game-Studio--BleachVsNaruto",
+   "last_tried": "https://5dplay-game-studio.github.io/BleachVsNaruto_Website/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "gilmore606--ure",
+   "last_tried": "https://gilmore606.github.io/ure/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "dgkanatsios--PuzzleGameUnity",
+   "last_tried": "https://dgkanatsios.com/2014/07/01/simple-puzzle-game-in-unity-source-code-provided-3/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "ModdingLinked--Viva-New-Vegas",
+   "last_tried": "https://vivanewvegas.moddinglinked.com",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
    "id": "rickypeng99--yugioh_web",
    "last_tried": "https://raw.githack.com/rickypeng99/yugioh_web/master/public/index.html",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
   },
   {
+   "id": "taniarascia--memory",
+   "last_tried": "https://taniarascia.github.io/memory/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "buxx--OpenCombat",
+   "last_tried": "https://opencombat.bux.fr/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "fragglet--sdl-sopwith",
+   "last_tried": "https://fragglet.github.io/sdl-sopwith/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "GreatX3--Playable-Game-Generation",
+   "last_tried": "https://raw.githack.com/GreatX3/Playable-Game-Generation/main/templates/index.html",
+   "fail_reason": "did not load: Navigation timeout of 12000 ms exceeded"
+  },
+  {
+   "id": "manekinekko--minecraft-openai",
+   "last_tried": "https://slides.com/wassimchegham/playing-minecraft-artificial-intelligence-open-ai-gpt-3-javascript/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
    "id": "knewjade--solution-finder",
    "last_tried": "https://solution-finder.readthedocs.io",
    "fail_reason": "Pass A: no address is a game page (9 x HTTP 404, 4 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "jason-chao--wordle-solver",
+   "last_tried": "https://solvewordle.games/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "victorqribeiro--jokenpo",
+   "last_tried": "https://victorqribeiro.github.io/jokenpo/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
   },
   {
    "id": "fabd--diablo2",
@@ -4844,6 +7810,26 @@
    "fail_reason": "Pass A: no address is a game page (8 x HTTP 404, 4 x request failed: The read operation timed out, 3 x text page: mostly text and links)"
   },
   {
+   "id": "ertugrulcetin--wizard-masters",
+   "last_tried": "https://raw.githack.com/ertugrulcetin/wizard-masters/master/resources/public/index.html",
+   "fail_reason": "did not load: Navigation timeout of 12000 ms exceeded"
+  },
+  {
+   "id": "raffka9876--discord-quest-helper",
+   "last_tried": "https://raffka9876.github.io/discord-quest-helper/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "sile--mineplacer",
+   "last_tried": "https://sile.github.io/mineplacer/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "TyrealGray--HMIYC",
+   "last_tried": "https://tyrealgray.github.io/HMIYC/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
    "id": "leanchess--leanchess",
    "last_tried": "https://leanchess.github.io",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
@@ -4854,9 +7840,34 @@
    "fail_reason": "Pass A: no address is a game page (11 x HTTP 404, 2 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
   },
   {
+   "id": "db0--hypnagonia",
+   "last_tried": "https://dbzer0.com/projects/hypnagonia/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "0dm--DS3DebugFPS",
+   "last_tried": "https://0dm.github.io/DS3DebugFPS/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "Kawwabi--TerabyteTweaker",
+   "last_tried": "https://kawwabi.github.io/TerabyteTweaker/",
+   "fail_reason": "text page, not a game"
+  },
+  {
    "id": "hezhaoyun--chessroad-lite",
    "last_tried": "https://raw.githack.com/hezhaoyun/chessroad-lite/main/app/html/index.html",
    "fail_reason": "Pass A: no address is a game page (8 x HTTP 404, 5 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
+  },
+  {
+   "id": "scoutant--blokish",
+   "last_tried": "https://blokish.scoutant.org",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "hktrpg--TG.line.Discord.Roll.Bot",
+   "last_tried": "https://hktrpg.github.io/TG.line.Discord.Roll.Bot/",
+   "fail_reason": "text page, not a game"
   },
   {
    "id": "borismus--game-asset-loader",
@@ -4864,9 +7875,29 @@
    "fail_reason": "Pass A: no address is a game page (10 x HTTP 404, 3 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
   },
   {
+   "id": "ondras--rri",
+   "last_tried": "https://ondras.github.io/rri/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "Stateford--Display-Lock",
+   "last_tried": "https://stateford.github.io/Display-Lock/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
    "id": "philipborg--CubeShuffle",
    "last_tried": "https://raw.githack.com/philipborg/CubeShuffle/master/cube_shuffle-wasm/index.html",
    "fail_reason": "Pass A: no address is a game page (9 x HTTP 404, 4 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
+  },
+  {
+   "id": "marmikshah--atelier",
+   "last_tried": "https://marmikshah.github.io/atelier/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "garkimasera--gaia-maker",
+   "last_tried": "https://garkimasera.github.io/gaia-maker/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
   },
   {
    "id": "the-butterfly-effect--tbe",
@@ -4879,9 +7910,59 @@
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 3 x text page: mostly text and links)"
   },
   {
+   "id": "koronto11--ludo-npc-ai",
+   "last_tried": "https://raw.githack.com/koronto11/ludo-npc-ai/main/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "WFCD--genesis",
+   "last_tried": "https://genesis.warframestat.us",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "enpitsuLin--tres-the-aviator",
+   "last_tried": "https://raw.githack.com/enpitsuLin/tres-the-aviator/main/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "nullobject--risk",
+   "last_tried": "https://risk.joshbassett.info",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "quasoft--backgammonjs",
+   "last_tried": "https://raw.githack.com/quasoft/backgammonjs/master/docs/backgammon.js-lib/0.0.1/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "loicbourgois--gravitle",
+   "last_tried": "https://loicbourgois.github.io/gravitle/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "ashaku1--spongebob-squarepants-monopoly-board",
+   "last_tried": "https://ashaku1.github.io/spongebob-squarepants-monopoly-board/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "siru4u4u-boop--empire-earth-3-strategy",
+   "last_tried": "https://siru4u4u-boop.github.io/empire-earth-3-strategy/",
+   "fail_reason": "text page, not a game"
+  },
+  {
    "id": "netcan--AnimalChess",
    "last_tried": "https://netcan.github.io/2020/06/07/%E7%94%A8Rust%E5%86%99%E4%B8%80%E4%B8%AA%E6%96%97%E5%85%BD%E6%A3%8B%E6%B8%B8%E6%88%8F/",
    "fail_reason": "Pass A: no address is a game page (9 x HTTP 404, 4 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "SanderMertens--tower_defense",
+   "last_tried": "https://sandermertens.github.io/tower_defense/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "victorqribeiro--bangBang",
+   "last_tried": "https://victorribeiro.com/bangBang/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
   },
   {
    "id": "digitsensitive--astar-typescript",
@@ -4894,6 +7975,11 @@
    "fail_reason": "Pass A: no address is a game page (12 x HTTP 404, 1 x text page: no canvas, no script, 1 x text page: mostly text and links)"
   },
   {
+   "id": "skeeto--webgl-game-of-life",
+   "last_tried": "https://skeeto.github.io/webgl-game-of-life/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
    "id": "foundryvtt-starfinder--foundryvtt-starfinder",
    "last_tried": "https://foundryvtt.com/packages/sfrpg/",
    "fail_reason": "Pass A: no address is a game page (8 x HTTP 404, 5 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
@@ -4904,9 +7990,44 @@
    "fail_reason": "Pass A: no address is a game page (9 x HTTP 404, 3 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
   },
   {
+   "id": "josephmbustamante--phaser3-typescript-starter-kit",
+   "last_tried": "https://raw.githack.com/josephmbustamante/phaser3-typescript-starter-kit/master/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "HullQin--gobang",
+   "last_tried": "https://game.hullqin.cn/wzq/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "ThomasJClark--elden-ring-weapon-calculator",
+   "last_tried": "https://eldenring.tclark.io",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "Mugen87--dive",
+   "last_tried": "https://raw.githack.com/Mugen87/dive/master/app/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "ptitSeb--hydracastlelabyrinth",
+   "last_tried": "https://ptitseb.github.io/hydracastlelabyrinth/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "bradfitz--snake",
+   "last_tried": "https://raw.githack.com/bradfitz/snake/main/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
    "id": "slowkow--snakefiles",
    "last_tried": "https://slowkow.com/notes/snakemake-tutorial/",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "rlafranchi--pong",
+   "last_tried": "https://raw.githack.com/rlafranchi/pong/master/webpack/index.html",
+   "fail_reason": "text page, not a game"
   },
   {
    "id": "sadrasabouri--mafia",
@@ -4914,9 +8035,24 @@
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
   },
   {
+   "id": "memetic-institute--The-Fed",
+   "last_tried": "https://raw.githack.com/memetic-institute/The-Fed/master/public/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "PacktPublishing--Hands-On-Game-Development-with-WebAssembly",
+   "last_tried": "https://raw.githack.com/PacktPublishing/Hands-On-Game-Development-with-WebAssembly/master/Chapter12/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
    "id": "sarveshchavan7--Trivia-Knowledge",
    "last_tried": "https://charetakergames.wordpress.com/author/charetakergames/",
    "fail_reason": "Pass A: no address is a game page (8 x HTTP 404, 5 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "danilolc--pk2",
+   "last_tried": "https://danilolc.github.io/pk2/",
+   "fail_reason": "test failed: Protocol error (Page.captureScreenshot): Internal error"
   },
   {
    "id": "MaximilianHansen--learnomarchy",
@@ -4924,14 +8060,44 @@
    "fail_reason": "Pass A: no address is a game page (10 x HTTP 404, 3 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
   },
   {
+   "id": "mat-sz--pongloader",
+   "last_tried": "https://demo.mat.dev/pongloader/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
    "id": "noonat--intersect",
    "last_tried": "https://noonat.github.io/intersect/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 2 x text page: mostly text and links)"
   },
   {
+   "id": "aucchen--social_democracy_alternate_history",
+   "last_tried": "https://aucchen.github.io/social_democracy_alternate_history/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "geordanr--xwing-miniatures-font",
+   "last_tried": "https://geordanr.github.io/xwing-miniatures-font/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "Mugen87--nier",
+   "last_tried": "https://raw.githack.com/Mugen87/nier/master/app/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "alexdhg--tiktok-printer-live",
+   "last_tried": "https://raw.githack.com/alexdhg/tiktok-printer-live/main/public/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
    "id": "lVlyke--stellar-mod-loader",
    "last_tried": "https://raw.githack.com/lVlyke/stellar-mod-loader/master/src/index.html",
    "fail_reason": "Pass A: no address is a game page (11 x HTTP 404, 2 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
+  },
+  {
+   "id": "FiendsOfTheElements--FF1Randomizer",
+   "last_tried": "https://finalfantasyrandomizer.com",
+   "fail_reason": "did not answer in 18s"
   },
   {
    "id": "hammerill--libfpv",
@@ -4944,9 +8110,49 @@
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
   },
   {
+   "id": "SamirHodzic--ngx-snake",
+   "last_tried": "https://samirhodzic.github.io/ngx-snake/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
    "id": "barhatsor--joycon.js",
    "last_tried": "https://joycon.js.org",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
+  },
+  {
+   "id": "FrankSalad--spot-the-drowning-child",
+   "last_tried": "https://franksalad.github.io/spot-the-drowning-child/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "b3dgs--lionheart-remake",
+   "last_tried": "https://lionheart.b3dgs.com",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "allianceauth--Allianceauth",
+   "last_tried": "https://gitlab.com/allianceauth/allianceauth",
+   "fail_reason": "repository page, not a game page"
+  },
+  {
+   "id": "volotat--ARC-Game",
+   "last_tried": "https://volotat.github.io/ARC-Game/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "ConorSheehan1--spelling-bee",
+   "last_tried": "https://spelling-bee-free.pages.dev",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "joshdon--ProjectSand",
+   "last_tried": "https://www.projectsand.io/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "Dinir--mini-padder",
+   "last_tried": "https://dinir.github.io/mini-padder/",
+   "fail_reason": "did not answer in 18s"
   },
   {
    "id": "RyudoSynbios--game-tools-collection",
@@ -4954,14 +8160,54 @@
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
   },
   {
+   "id": "jackpal--Dandy-Dungeon",
+   "last_tried": "https://jackpal.github.io/Dandy-Dungeon/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "ably-labs--depict-it",
+   "last_tried": "https://depictit.ably.dev/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "yulingtianxia--Spiral",
+   "last_tried": "https://yulingtianxia.github.io/Spiral/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
    "id": "buguang01--bige",
    "last_tried": "https://buguang01.github.io/bige/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 1 x text page: no canvas, no script)"
   },
   {
+   "id": "Planetkaencoder--melvor-idle-2-save-manager",
+   "last_tried": "https://planetkaencoder.github.io/melvor-idle-2-save-manager/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "Hazrat-Ali9--JavaScript-2D-Game",
+   "last_tried": "https://hazrat-ali-javascript-game.vercel.app",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
    "id": "MoHadiShibli--Control4Free",
    "last_tried": "https://raw.githack.com/MoHadiShibli/Control4Free/main/client/index.html",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
+  },
+  {
+   "id": "Seniru--cli-games",
+   "last_tried": "https://seniru.github.io/cli-games/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "arkivanov--Minesweeper",
+   "last_tried": "https://arkivanov.github.io/Minesweeper/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "Hugo-Dz--rust-sandbox",
+   "last_tried": "https://rust-sandbox.vercel.app",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
   },
   {
    "id": "zfdang--chinese-chess-fish-android",
@@ -4974,9 +8220,19 @@
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 2 x text page: mostly text and links)"
   },
   {
+   "id": "serprex--openEtG",
+   "last_tried": "https://etg.dek.im",
+   "fail_reason": "HTTP 403"
+  },
+  {
    "id": "OpenE2140--OpenE2140",
    "last_tried": "https://opene2140.net",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "ssimeonoff--ssimeonoff.github.io",
+   "last_tried": "https://ssimeonoff.github.io/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
   },
   {
    "id": "nickovchinnikov--minesweeper",
@@ -4984,9 +8240,39 @@
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
   },
   {
+   "id": "armanckeser--stard",
+   "last_tried": "https://armanckeser.github.io/stard/",
+   "fail_reason": "HTTP 403"
+  },
+  {
    "id": "nissymori--mahjax",
    "last_tried": "https://nissymori.github.io/mahjax/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "AidanHockey5--YM2151_VGM_STM32",
+   "last_tried": "https://raw.githack.com/AidanHockey5/YM2151_VGM_STM32/master/lib/SdFat/extras/html/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "Kirilllive--Fifteen_puzzle_maker",
+   "last_tried": "https://kirilllive.github.io/Fifteen_puzzle_maker/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "not-elm--bevy_flurx",
+   "last_tried": "https://not-elm.github.io/bevy_flurx/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "ByteTitan-star--GameForge-Copilot",
+   "last_tried": "https://bytetitan-star.github.io/GameForge-Copilot/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "phulin--tower-together",
+   "last_tried": "https://towers.world",
+   "fail_reason": "did not answer in 18s"
   },
   {
    "id": "oidoid--mem",
@@ -4994,9 +8280,44 @@
    "fail_reason": "Pass A: no address is a game page (11 x HTTP 404, 2 x text page: no canvas, no script, 1 x text page: mostly text and links)"
   },
   {
+   "id": "CM2Walki--TF2",
+   "last_tried": "https://CM2.Network",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "Nisheet-Patel--Mini-Projects",
+   "last_tried": "https://nisheet-patel.github.io/Mini-Projects/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "Steve245270533--character-simulator",
+   "last_tried": "https://steve245270533.github.io/character-simulator/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "mikecann--clouds-and-edges",
+   "last_tried": "https://raw.githack.com/mikecann/clouds-and-edges/main/packages/site/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
    "id": "CBGamesdev--chilibowlflash",
    "last_tried": "https://cbgamesdev.github.io/chilibowlflash/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "xzb177--YiMao",
+   "last_tried": "https://raw.githack.com/xzb177/YiMao/master/internal/miniapp/web/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "susam--myrgb",
+   "last_tried": "https://susam.net/myrgb.html",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "Cholopol--Cholopol-Tetris-Inventory-System",
+   "last_tried": "https://cholopol.github.io/Cholopol-Tetris-Inventory-System/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
   },
   {
    "id": "AnimaRain--ShootAR",
@@ -5009,9 +8330,44 @@
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 1 x text page: no canvas, no script)"
   },
   {
+   "id": "nomatteus--conway-game-of-life-js",
+   "last_tried": "https://nomatteus.github.io/conway-game-of-life-js/examples/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "niklasf--syzygy-tables.info",
+   "last_tried": "https://syzygy-tables.info",
+   "fail_reason": "error page"
+  },
+  {
+   "id": "imprity--minesweeper",
+   "last_tried": "https://raw.githack.com/imprity/minesweeper/main/web_build/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "PraxTube--magus-parvus",
+   "last_tried": "https://raw.githack.com/PraxTube/magus-parvus/master/wasm/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "andrewvy--slack-pongbot",
+   "last_tried": "https://raw.githack.com/andrewvy/slack-pongbot/master/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "playhex--playhex",
+   "last_tried": "https://playhex.org",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
    "id": "Folleach--GeometryDashAPI",
    "last_tried": "https://folleach.github.io/GeometryDashAPI/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "iamschulz--attacke",
+   "last_tried": "https://attacke.lol",
+   "fail_reason": "did not answer in 18s"
   },
   {
    "id": "ChristopherDay--Gangster-Legends-V2",
@@ -5022,6 +8378,11 @@
    "id": "ManaPlus--ManaPlus",
    "last_tried": "https://manaplus.org/",
    "fail_reason": "Pass A: no address is a game page (7 x request failed: The read operation timed out, 7 x HTTP 404, 1 x text page: mostly text and links)"
+  },
+  {
+   "id": "euhmeuh--wasm-adventure",
+   "last_tried": "https://euhmeuh.github.io/wasm-adventure/",
+   "fail_reason": "text page, not a game"
   },
   {
    "id": "federicocasares--stratecam",
@@ -5039,14 +8400,29 @@
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 5 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
   },
   {
+   "id": "celso-henrique--dio-dino-game",
+   "last_tried": "https://raw.githack.com/celso-henrique/dio-dino-game/master/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
    "id": "ninegua--reversi",
    "last_tried": "https://ninegua.github.io/reversi/",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 5 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
   },
   {
+   "id": "01010111--zerolib",
+   "last_tried": "https://01010111.github.io/zerolib/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
    "id": "hhaslam11--Text-Fighter",
    "last_tried": "https://hhaslam11.github.io/Text-Fighter/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 1 x text page: no canvas, no script)"
+  },
+  {
+   "id": "tonib--kaichronicles",
+   "last_tried": "https://raw.githack.com/tonib/kaichronicles/master/www/index.html",
+   "fail_reason": "text page, not a game"
   },
   {
    "id": "satellite-game--Satellite",
@@ -5059,14 +8435,34 @@
    "fail_reason": "Pass A: no address is a game page (9 x HTTP 404, 4 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
   },
   {
+   "id": "larpon--DeadAscend",
+   "last_tried": "https://blackgrain.dk/games/deadascend/",
+   "fail_reason": "text page, not a game"
+  },
+  {
    "id": "billthefarmer--gurgle",
    "last_tried": "https://billthefarmer.github.io/gurgle/",
    "fail_reason": "Pass A: no address is a game page (9 x HTTP 404, 3 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
   },
   {
+   "id": "NeilFraser--beaver-games",
+   "last_tried": "https://beaver.games/",
+   "fail_reason": "test failed: Protocol error (Page.captureScreenshot): Internal error"
+  },
+  {
+   "id": "s-macke--Test-Drive-3-Maps",
+   "last_tried": "https://s-macke.github.io/Test-Drive-3-Maps/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
    "id": "Trilarion--freerails",
    "last_tried": "https://trilarion.blogspot.com/search/label/freerails/",
    "fail_reason": "Pass A: no address is a game page (8 x HTTP 404, 5 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "aishimeth2135--Toram_Grimoire",
+   "last_tried": "https://cy-grimoire.netlify.app",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
   },
   {
    "id": "Quantum-Game--quantum-game-2",
@@ -5089,6 +8485,11 @@
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 5 x HTTP 404, 2 x text page: mostly text and links)"
   },
   {
+   "id": "maryrosecook--retro-games",
+   "last_tried": "https://raw.githack.com/maryrosecook/retro-games/master/snake/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
    "id": "DGoldDragon28--Unangband",
    "last_tried": "https://dgolddragon28.github.io/Unangband/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 2 x text page: mostly text and links)"
@@ -5099,9 +8500,24 @@
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
   },
   {
+   "id": "mechero--code-quality-game",
+   "last_tried": "https://raw.githack.com/mechero/code-quality-game/master/web-client/src/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
    "id": "nlarn--nlarn",
    "last_tried": "https://nlarn.github.io/",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
+  },
+  {
+   "id": "MillenniumEarl--YAM",
+   "last_tried": "https://raw.githack.com/MillenniumEarl/YAM/main/app/src/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "Raj2503--Pacman-Flutter",
+   "last_tried": "https://raw.githack.com/Raj2503/Pacman-Flutter/master/web/index.html",
+   "fail_reason": "text page, not a game"
   },
   {
    "id": "GothicKit--ZenKit",
@@ -5119,9 +8535,34 @@
    "fail_reason": "Pass A: no address is a game page (9 x HTTP 404, 3 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
   },
   {
+   "id": "malulleybovo--SymbolArtEditorOnline",
+   "last_tried": "https://malulleybovo.github.io/SymbolArtEditorOnline/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "hellodeborahuk--buzzphonics",
+   "last_tried": "https://www.buzzphonics.com/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "gonnavis--annihilate",
+   "last_tried": "https://raw.githack.com/gonnavis/annihilate/dev/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "PerpetuumOnline--PerpetuumServer",
+   "last_tried": "https://www.perpetuum-online.com/",
+   "fail_reason": "text page, not a game"
+  },
+  {
    "id": "rufaswan--Web2D_Games",
    "last_tried": "https://rufaswan.github.io/Web2D_Games/",
    "fail_reason": "Pass A: no address is a game page (8 x HTTP 404, 4 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
+  },
+  {
+   "id": "ao-libre--ao-cliente",
+   "last_tried": "https://www.argentumonline.org",
+   "fail_reason": "did not answer in 18s"
   },
   {
    "id": "esports-manager--esports-manager",
@@ -5129,9 +8570,74 @@
    "fail_reason": "Pass A: no address is a game page (8 x HTTP 404, 5 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
   },
   {
+   "id": "K-Adam--UT2004",
+   "last_tried": "https://ut2004.dev/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "alanrsoares--redux-game-of-life",
+   "last_tried": "https://alanrsoares.github.io/redux-game-of-life/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "yelynn1--tictactoe",
+   "last_tried": "https://yelynn1.github.io/tictactoe/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "chubrik--LogicArrows",
+   "last_tried": "https://logic-arrows.io/map-computer/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
    "id": "chukwumaijem--ludo-game",
    "last_tried": "https://raw.githack.com/chukwumaijem/ludo-game/develop/public/index.html",
    "fail_reason": "Pass A: no address is a game page (8 x HTTP 404, 5 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
+  },
+  {
+   "id": "FlorianRappl--Mario5TS",
+   "last_tried": "https://raw.githack.com/FlorianRappl/Mario5TS/master/src/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "tiny-devs--tiny-dungeon-online",
+   "last_tried": "https://raw.githack.com/tiny-devs/tiny-dungeon-online/master/client/public/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "StormFireGame--game",
+   "last_tried": "https://stormfiregame.github.io/game/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "xieisabug--card-game",
+   "last_tried": "https://raw.githack.com/xieisabug/card-game/master/card-game-client/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "blopa--top-down-react-phaser-game-template",
+   "last_tried": "https://blopa.github.io/top-down-react-phaser-game-template/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "jaxankey--Virtual-Game-Table",
+   "last_tried": "https://raw.githack.com/jaxankey/Virtual-Game-Table/VGT3/common/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "OmarShehata--I-Spy-A-Ghost",
+   "last_tried": "https://raw.githack.com/OmarShehata/I-Spy-A-Ghost/master/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "bridge-mind--turbo-kart-rally",
+   "last_tried": "https://bridge-mind.github.io/turbo-kart-rally/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "Next2D--player",
+   "last_tried": "https://next2d.app",
+   "fail_reason": "did not answer in 18s"
   },
   {
    "id": "blupi-games--planetblupi-dev",
@@ -5139,9 +8645,19 @@
    "fail_reason": "Pass A: no address is a game page (9 x HTTP 404, 4 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
   },
   {
+   "id": "kqcoxn--MaaDuDuL",
+   "last_tried": "https://mddl.codax.site",
+   "fail_reason": "request failed: The operation was aborted due to timeout"
+  },
+  {
    "id": "adampraszywka--checkers",
    "last_tried": "https://raw.githack.com/adampraszywka/checkers/main/UserInterface/src/index.html",
    "fail_reason": "Pass A: no address is a game page (11 x HTTP 404, 2 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
+  },
+  {
+   "id": "mdsteele--azimuth",
+   "last_tried": "https://mdsteele.games/azimuth/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
   },
   {
    "id": "dnikolovv--haskell-tic-tac-toe",
@@ -5149,9 +8665,44 @@
    "fail_reason": "Pass A: no address is a game page (11 x HTTP 404, 2 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
   },
   {
+   "id": "waterkube--waterkube",
+   "last_tried": "https://waterkube.github.io",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
    "id": "bigmacman1129--slot-casino-game",
    "last_tried": "https://raw.githack.com/bigmacman1129/slot-casino-game/main/src/index.html",
    "fail_reason": "Pass A: no address is a game page (8 x HTTP 404, 5 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
+  },
+  {
+   "id": "tina1998612--CryptoBeauty",
+   "last_tried": "https://tina1998612.github.io/CryptoBeauty/#/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "jackyef--kotla",
+   "last_tried": "https://kotla.vercel.app",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "MartB--RETC",
+   "last_tried": "https://martb.github.io/RETC/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "tetreum--brickcraft",
+   "last_tried": "https://tetreum.github.io/brickcraft/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "ModdingLinked--The-Midnight-Ride",
+   "last_tried": "https://themidnightride.moddinglinked.com",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "leereilly--Coil",
+   "last_tried": "https://leereilly.github.io/Coil/",
+   "fail_reason": "did not answer in 18s"
   },
   {
    "id": "Apoorv-cloud--Flutter_Ludo",
@@ -5164,9 +8715,54 @@
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
   },
   {
+   "id": "EXL--Gish",
+   "last_tried": "https://exlmoto.ru/gish-droid/",
+   "fail_reason": "did not load: Navigation timeout of 12000 ms exceeded"
+  },
+  {
+   "id": "alexdantas--www",
+   "last_tried": "https://raw.githack.com/alexdantas/www/master/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "cassidoo--jumblie",
+   "last_tried": "https://jumblie.com/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "vittorioPiotti--Bingo-Bootstrap",
+   "last_tried": "https://vittoriopiotti.altervista.org/Bingo/Offline/index.html",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "shurcooL--Hover",
+   "last_tried": "https://dmitri.shuralyov.com/projects/Hover/demo/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
    "id": "trackballs--trackballs",
    "last_tried": "https://trackballs.github.io/",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
+  },
+  {
+   "id": "Abdur-rahmaanJ--hooman",
+   "last_tried": "https://abdur-rahmaanj.github.io/hooman/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "RabiRoshan--snake_game",
+   "last_tried": "https://rabiroshan.github.io/snake_game/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "rystills--rock-raiders-remake",
+   "last_tried": "https://rystills.github.io/rock-raiders-remake/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "aldy-san--zero-neko",
+   "last_tried": "https://zeroneko.vercel.app/",
+   "fail_reason": "did not answer in 18s"
   },
   {
    "id": "JamesCraster--OpenWerewolf",
@@ -5179,9 +8775,49 @@
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 1 x text page: no canvas, no script)"
   },
   {
+   "id": "SpaceManiac--HamSandwich",
+   "last_tried": "https://spacemaniac.github.io/HamSandwich/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "tickbh--VisualUIEditor",
+   "last_tried": "https://raw.githack.com/tickbh/VisualUIEditor/master/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "kesiev--pvp",
+   "last_tried": "https://www.kesiev.com/pvp/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "pterodactyl--images",
+   "last_tried": "https://pterodactyl.io",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "team-eternity--calico-doom",
+   "last_tried": "https://raw.githack.com/team-eternity/calico-doom/master/src/glm-0.9.9.6/doc/api/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
    "id": "edemaine--font-tetris",
    "last_tried": "https://erikdemaine.org/fonts/tetris/",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "proyecto26--thecryptopurge",
+   "last_tried": "https://proyecto26.github.io/thecryptopurge/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "bamr87--bashcrawl",
+   "last_tried": "https://bamr87.github.io/bashcrawl/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "DasCondor--kubefactory",
+   "last_tried": "https://dascondor.github.io/kubefactory/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
   },
   {
    "id": "corbamico--bevy-tetris",
@@ -5189,9 +8825,24 @@
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 5 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
   },
   {
+   "id": "yadavnikhil03--GameUnlocker",
+   "last_tried": "https://raw.githack.com/yadavnikhil03/GameUnlocker/main/webroot/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "EternoSeeker--gameoflife",
+   "last_tried": "https://eternoseeker.github.io/gameoflife/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
    "id": "HCLonely--hexo-steam-games",
    "last_tried": "https://hexo-steam-games.vercel.app",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
+  },
+  {
+   "id": "YadavAkhileshh--Alien-Invasion-Defense",
+   "last_tried": "https://alienid.netlify.app/",
+   "fail_reason": "did not answer in 18s"
   },
   {
    "id": "hhhrrrttt222111--PyBox",
@@ -5209,6 +8860,31 @@
    "fail_reason": "Pass A: no address is a game page (6 x HTTP 404, 5 x request failed: The read operation timed out, 4 x text page: mostly text and links)"
   },
   {
+   "id": "ryanmpelletier--tank-game",
+   "last_tried": "https://raw.githack.com/ryanmpelletier/tank-game/master/src/client/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "thiagodnf--wumpus-world-simulator",
+   "last_tried": "https://thiagodnf.github.io/wumpus-world-simulator/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "dulnan--catenary-curve",
+   "last_tried": "https://catenary-curve.dulnan.net",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "satisfactory-factories--application",
+   "last_tried": "https://satisfactory-factories.app",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "tung--corics-quest",
+   "last_tried": "https://tung.github.io/corics-quest/play/index.html",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
    "id": "AJ92--SimITL",
    "last_tried": "https://pr0p.dev/",
    "fail_reason": "Pass A: no address is a game page (9 x HTTP 404, 4 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
@@ -5217,6 +8893,21 @@
    "id": "Astroshaper--AsteroidThermoPhysicalModels.jl",
    "last_tried": "https://astroshaper.github.io/AsteroidThermoPhysicalModels.jl/",
    "fail_reason": "Pass A: no address is a game page (10 x HTTP 404, 2 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
+  },
+  {
+   "id": "paperize--paperize",
+   "last_tried": "https://raw.githack.com/paperize/paperize/main/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "GamerKingFaiz--shouldiplay",
+   "last_tried": "https://gamerkingfaiz.github.io/shouldiplay/",
+   "fail_reason": "HTTP 403"
+  },
+  {
+   "id": "taublast--SpaceShooter",
+   "last_tried": "https://taublast.github.io/SpaceShooter/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
   },
   {
    "id": "jtsiomb--termtris",
@@ -5229,14 +8920,64 @@
    "fail_reason": "Pass A: no address is a game page (11 x HTTP 404, 1 x text page: no canvas, no script, 1 x text page: mostly text and links)"
   },
   {
+   "id": "Neilblaze--URL-Dinogame",
+   "last_tried": "https://neilblaze.github.io/URL-Dinogame/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "jeantimex--klotski",
+   "last_tried": "https://jeantimex.github.io/klotski/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "react-puzzle-games--15-puzzle",
+   "last_tried": "https://15-puzzle.ovidiu.dev/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "snayan--canvas-demo",
+   "last_tried": "https://snayan.github.io/canvas-demo/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "shurcooL--eX0",
+   "last_tried": "https://dmitri.shuralyov.com/projects/eX0/eX0-go-client/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "ouuan--codle",
+   "last_tried": "https://codle.ouuan.moe",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "hanxi--skyext",
+   "last_tried": "https://hanxi.github.io/skyext/docs/index.html",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "kejilion--game-collection",
+   "last_tried": "https://raw.githack.com/kejilion/game-collection/main/games/bomb-party/public/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
    "id": "ndrwhr--chaos-game",
    "last_tried": "https://raw.githack.com/ndrwhr/chaos-game/master/public/index.html",
    "fail_reason": "Pass A: no address is a game page (8 x HTTP 404, 5 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
   },
   {
+   "id": "danielbrendel--krepagotchi-game",
+   "last_tried": "https://www.krepagotchi.com",
+   "fail_reason": "text page, not a game"
+  },
+  {
    "id": "mdsteele--syzygy",
    "last_tried": "https://mdsteele.games/syzygy/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 2 x text page: no canvas, no script)"
+  },
+  {
+   "id": "hugeen--Match3",
+   "last_tried": "https://hugeen.github.io/Match3/",
+   "fail_reason": "text page, not a game"
   },
   {
    "id": "WorldGrower--WorldGrower",
@@ -5249,9 +8990,84 @@
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
   },
   {
+   "id": "maffi44--slice-4d-shooter",
+   "last_tried": "https://slice4d.info",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "victorqribeiro--googol",
+   "last_tried": "https://victorribeiro.com/googolGame/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "dydrmr--VerseTime",
+   "last_tried": "https://dydrmr.github.io/VerseTime/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "kevin2014123--gomoku-ai",
+   "last_tried": "https://kevin2014123.github.io/gomoku-ai/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "danielroe--pangrum",
+   "last_tried": "https://pangrum.com",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "TheCyaniteProject--exit_code_java",
+   "last_tried": "https://raw.githack.com/TheCyaniteProject/exit_code_java/master/src/main/resources/web/404/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "Flutter-Journey--Fruit-Cutting-Game",
+   "last_tried": "https://flutter-journey.github.io/Fruit-Cutting-Game/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "tall1on--ExaGameBooster",
+   "last_tried": "https://exatek.de/products/exa-game-booster/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "phaserjs--facebook-instant-games",
+   "last_tried": "https://raw.githack.com/phaserjs/facebook-instant-games/master/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "LizardByte--GameDB",
+   "last_tried": "https://app.lizardbyte.dev/GameDB/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "ZacharyPatten--dotnet-blazor-games",
+   "last_tried": "https://zacharypatten.github.io/dotnet-blazor-games/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "coppersalts--HTML5b",
+   "last_tried": "https://coppersalts.github.io/HTML5b/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
    "id": "innocenat--typingmania",
    "last_tried": "https://typingmania.stdlib.xyz/",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
+  },
+  {
+   "id": "vittorioPiotti--TicTacToe-Online",
+   "last_tried": "https://vittoriopiotti.altervista.org/FilaTre/Online/index.php",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "chrisdothtml--chrome-dino",
+   "last_tried": "https://chrisdothtml.github.io/chrome-dino/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "Shpigford--society-fail",
+   "last_tried": "https://raw.githack.com/Shpigford/society-fail/main/index.html",
+   "fail_reason": "text page, not a game"
   },
   {
    "id": "hv0905--HacknetOS",
@@ -5259,9 +9075,44 @@
    "fail_reason": "Pass A: no address is a game page (10 x HTTP 404, 2 x text page: no canvas, no script, 2 x request failed: The read operation timed out)"
   },
   {
+   "id": "ddzy--canvas-bubble-game",
+   "last_tried": "https://raw.githack.com/ddzy/canvas-bubble-game/master/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "jackrugile--start-making-games",
+   "last_tried": "https://jackrugile.com/start-making-games/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "michiel-cox--Tetris-DQN",
+   "last_tried": "https://michiel-cox.github.io/Tetris-DQN/",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "ismyrnow--Go",
+   "last_tried": "https://ismyrnow.github.io/Go/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "omenking--swap-n-pop",
+   "last_tried": "https://raw.githack.com/omenking/swap-n-pop/master/app/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "goto-bus-stop--wikibattle",
+   "last_tried": "https://raw.githack.com/goto-bus-stop/wikibattle/default/src/client/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
    "id": "Brainicism--KMQ_Discord",
    "last_tried": "https://brainicism.github.io/KMQ_Discord/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 1 x text page: no canvas, no script)"
+  },
+  {
+   "id": "t3dotgg--dogecoin-simulator",
+   "last_tried": "https://doge.t3.gg",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
   },
   {
    "id": "andrey-kudinov--games",
@@ -5279,9 +9130,29 @@
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
   },
   {
+   "id": "stravid--achtung-die-kurve",
+   "last_tried": "https://stravid.com/projects/achtung-die-kurve/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
    "id": "bencoveney--super-auto-pets-db",
    "last_tried": "https://superauto.pet/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 3 x text page: mostly text and links)"
+  },
+  {
+   "id": "blopa--top-down-react-phaser-game",
+   "last_tried": "https://blopa.github.io/top-down-react-phaser-game/",
+   "fail_reason": "nothing moved in one second and a click and a key changed nothing"
+  },
+  {
+   "id": "iamarxs--AnyWorld",
+   "last_tried": "https://raw.githack.com/iamarxs/AnyWorld/main/templates/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "ymichael--everdell",
+   "last_tried": "https://everdell.vercel.app/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
   },
   {
    "id": "UniqueDAO--pixels-metaverse",
@@ -5294,6 +9165,16 @@
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
   },
   {
+   "id": "Foundation-19--Foundation-19",
+   "last_tried": "https://foundation-19.github.io/live/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "konovalov-aleks--reSL",
+   "last_tried": "https://konovalov-aleks.github.io/shortline-railroads.html",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
    "id": "nyh-workshop--Custom-ROM-Sup-Game-Box-400in1",
    "last_tried": "https://nyh-workshop.github.io/Custom-ROM-Sup-Game-Box-400in1/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 1 x text page: no canvas, no script)"
@@ -5302,6 +9183,21 @@
    "id": "benletchford--stratego.io",
    "last_tried": "https://stratego.io",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
+  },
+  {
+   "id": "angarg12--nucleogenesis",
+   "last_tried": "https://angarg12.github.io/nucleogenesis/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "taniarascia--tictactoe",
+   "last_tried": "https://taniarascia.github.io/tictactoe/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "TheCodeTherapy--3d-web-experience",
+   "last_tried": "https://mml.mgz.me",
+   "fail_reason": "did not answer in 18s"
   },
   {
    "id": "godot-x--firebase",
@@ -5324,9 +9220,34 @@
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
   },
   {
+   "id": "kikito--luv.js",
+   "last_tried": "https://kikito.github.io/luv.js/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "devsargam--SnakeGame",
+   "last_tried": "https://snakeinjs.netlify.app/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "torch2424--responsive-gamepad",
+   "last_tried": "https://torch2424.github.io/responsive-gamepad/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "Littlefean--CannonWar",
+   "last_tried": "https://littlefean.github.io/CannonWar/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
    "id": "lisongmechlab--lsml",
    "last_tried": "https://lisongmechlab.github.io/lsml/",
    "fail_reason": "Pass A: no address is a game page (6 x request failed: The read operation timed out, 6 x HTTP 404, 2 x text page: mostly text and links)"
+  },
+  {
+   "id": "tuturto--pyherc",
+   "last_tried": "https://tuturto.github.io/pyherc/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
   },
   {
    "id": "TaloDev--unity",
@@ -5334,14 +9255,69 @@
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 2 x text page: mostly text and links)"
   },
   {
+   "id": "p-v-z--DialogueDreamland",
+   "last_tried": "https://p-v-z.github.io/DialogueDreamland/WebGL/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
    "id": "uggla--rock_run",
    "last_tried": "https://raw.githack.com/uggla/rock_run/main/wasm/index.html",
    "fail_reason": "Pass A: no address is a game page (8 x HTTP 404, 5 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
   },
   {
+   "id": "electricg--jQuery-Html5-Crossword",
+   "last_tried": "http://giugee.com/demo/crossword/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "8tentaculos--jsPacman",
+   "last_tried": "https://8tentaculos.github.io/jsPacman/",
+   "fail_reason": "title, menu, splash, loading, empty or non-game page: the game was not seen in play"
+  },
+  {
+   "id": "vittorioPiotti--BingoOnline-Bootstrap",
+   "last_tried": "https://vittoriopiotti.altervista.org/Bingo/Online/index.php",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "andordavoti--tic-tac-toe-app",
+   "last_tried": "https://tictactoe.no/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "maxscharwath--toonks-game",
+   "last_tried": "https://raw.githack.com/maxscharwath/toonks-game/main/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
    "id": "foonull--HaloMD",
    "last_tried": "https://halomd.net",
    "fail_reason": "Pass A: no address is a game page (7 x HTTP 404, 6 x request failed: The read operation timed out, 1 x text page: no canvas, no script)"
+  },
+  {
+   "id": "kaiwalyakoparkar--sense-hacker",
+   "last_tried": "https://kaiwalyakoparkar.github.io/sense-hacker/",
+   "fail_reason": "no game surface: no canvas, WebGL or board"
+  },
+  {
+   "id": "Br3nnabee--magium-recrystallized",
+   "last_tried": "https://br3nnabee.github.io/magium-recrystallized/",
+   "fail_reason": "the click opened a menu or a new page, not a game"
+  },
+  {
+   "id": "kaifansariw--GameHub",
+   "last_tried": "https://game-hub-jade-three.vercel.app/",
+   "fail_reason": "did not answer in 18s"
+  },
+  {
+   "id": "vpusher--game-card",
+   "last_tried": "https://raw.githack.com/vpusher/game-card/master/index.html",
+   "fail_reason": "text page, not a game"
+  },
+  {
+   "id": "Siziff--musloop",
+   "last_tried": "https://raw.githack.com/Siziff/musloop/main/frontend/index.html",
+   "fail_reason": "text page, not a game"
   },
   {
    "id": "DigitalDreams-Lab--OpenVorld",

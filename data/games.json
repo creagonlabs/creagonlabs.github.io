@@ -80091,15 +80091,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://iliagrigorevdev.github.io/tangram/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://iliagrigorevdev.github.io/tangram/"
+        "checked": "2026-12-13",
+        "final_url": "https://iliagrigorevdev.github.io/tangram/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.2292,
+          "idle_motion": 0,
+          "input_motion": 0.3652,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "iliagrigorevdev",
@@ -80371,15 +80380,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://spixs.github.io/TinyBubbles/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://spixs.github.io/TinyBubbles/"
+        "checked": "2026-12-13",
+        "final_url": "https://spixs.github.io/TinyBubbles/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.0139,
+          "idle_motion": 0,
+          "input_motion": 0.1911,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "SPixs",
@@ -80771,15 +80789,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://amitdas4321.github.io/Bubble-Shooter/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://amitdas4321.github.io/Bubble-Shooter/"
+        "checked": "2026-12-13",
+        "final_url": "https://amitdas4321.github.io/Bubble-Shooter/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.4375,
+          "idle_motion": 0,
+          "input_motion": 0.0191,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "AmitDas4321",
@@ -81132,15 +81159,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://elm-ecosystem.netlify.app/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://elm-ecosystem.netlify.app/"
+        "checked": "2026-12-13",
+        "final_url": "https://elm-ecosystem.netlify.app/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.2917,
+          "idle_motion": 0,
+          "input_motion": 0.2187,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "JoelQ",
@@ -82453,15 +82489,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://singh-17.github.io/Rummy/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://singh-17.github.io/Rummy/"
+        "checked": "2026-12-13",
+        "final_url": "https://singh-17.github.io/Rummy/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.3333,
+          "idle_motion": 0,
+          "input_motion": 0.2309,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "Singh-17",
@@ -83736,15 +83781,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://elixonus.github.io/wormgame/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://elixonus.github.io/wormgame/"
+        "checked": "2026-12-13",
+        "final_url": "https://elixonus.github.io/wormgame/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0,
+          "idle_motion": 0.1041,
+          "input_motion": 0.1096,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "Elixonus",
@@ -84617,15 +84671,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://chess-up.netlify.app/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://chess-up.netlify.app/"
+        "checked": "2026-12-13",
+        "final_url": "https://chess-up.netlify.app/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.6042,
+          "idle_motion": 0,
+          "input_motion": 0.0054,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "Shubhambawner",
@@ -84737,15 +84800,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://sithumsankajith.github.io/civil-war-web-game/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://sithumsankajith.github.io/civil-war-web-game/"
+        "checked": "2026-12-13",
+        "final_url": "https://sithumsankajith.github.io/civil-war-web-game/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.7292,
+          "idle_motion": 0,
+          "input_motion": 0.0237,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "Sithumsankajith",
@@ -85658,15 +85730,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://jonesde.github.io/ghigs-tdg/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://jonesde.github.io/ghigs-tdg/"
+        "checked": "2026-12-13",
+        "final_url": "https://jonesde.github.io/ghigs-tdg/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.0903,
+          "idle_motion": 0,
+          "input_motion": 0.1331,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "jonesde",
@@ -85978,15 +86059,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://hhsw.de/sites/humwin/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://hhsw.de/sites/humwin/"
+        "checked": "2026-12-13",
+        "final_url": "https://hhsw.de/sites/humwin/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.3611,
+          "idle_motion": 0.0011,
+          "input_motion": 0.0018,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "markusfisch",
@@ -87020,15 +87110,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
-      "url": "https://net-fps.vercel.app",
-      "embed": true,
-      "mode": "embed",
+      "url": "https://net-fps.vercel.app/",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://net-fps.vercel.app"
+        "checked": "2026-12-13",
+        "final_url": "https://net-fps.vercel.app/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.5903,
+          "idle_motion": 0.0093,
+          "input_motion": 0.0174,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "ai-2070",
@@ -87060,15 +87159,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://tasm-devil.github.io/Onitama/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://tasm-devil.github.io/Onitama/"
+        "checked": "2026-12-13",
+        "final_url": "https://tasm-devil.github.io/Onitama/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.2569,
+          "idle_motion": 0,
+          "input_motion": 0.0658,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "Tasm-Devil",
@@ -87260,15 +87368,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://tyfvf.github.io/pig-clicker/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://tyfvf.github.io/pig-clicker/"
+        "checked": "2026-12-13",
+        "final_url": "https://tyfvf.github.io/pig-clicker/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.2917,
+          "idle_motion": 0,
+          "input_motion": 0.0183,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "tyfvf",
@@ -87620,15 +87737,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://v-songbird.github.io/promptly-dead/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://v-songbird.github.io/promptly-dead/"
+        "checked": "2026-12-13",
+        "final_url": "https://v-songbird.github.io/promptly-dead/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.0069,
+          "idle_motion": 0.001,
+          "input_motion": 0.3206,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "V-Songbird",
@@ -88021,15 +88147,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://heysanzu.github.io/sanzuDrive/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://heysanzu.github.io/sanzuDrive/"
+        "checked": "2026-12-13",
+        "final_url": "https://heysanzu.github.io/sanzuDrive/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.6111,
+          "idle_motion": 0.0157,
+          "input_motion": 0.0149,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "heysanzu",
@@ -88101,15 +88236,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://lukelavan.github.io/SD-D-TeamIdle/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://lukelavan.github.io/SD-D-TeamIdle/"
+        "checked": "2026-12-13",
+        "final_url": "https://lukelavan.github.io/SD-D-TeamIdle/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.4236,
+          "idle_motion": 0,
+          "input_motion": 0.0266,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "LukeLavan",
@@ -88662,15 +88806,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://elliotthiebaut.github.io/space-explorer/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://elliotthiebaut.github.io/space-explorer/"
+        "checked": "2026-12-13",
+        "final_url": "https://elliotthiebaut.github.io/space-explorer/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.0833,
+          "idle_motion": 0.032,
+          "input_motion": 0.0293,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "ElliotThiebaut",
@@ -89182,15 +89335,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
-      "url": "https://tileslide.surge.sh",
-      "embed": true,
-      "mode": "embed",
+      "url": "https://tileslide.surge.sh/",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://tileslide.surge.sh"
+        "checked": "2026-12-13",
+        "final_url": "https://tileslide.surge.sh/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.4167,
+          "idle_motion": 0,
+          "input_motion": 0.3729,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "mpetrovich",
@@ -90462,15 +90624,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://furic.github.io/bubble-2048/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://furic.github.io/bubble-2048/"
+        "checked": "2026-12-13",
+        "final_url": "https://furic.github.io/bubble-2048/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.5486,
+          "idle_motion": 0.0004,
+          "input_motion": 0.008,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "furic",
@@ -90942,15 +91113,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://tolgab35.github.io/cuphead-memory-cards/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://tolgab35.github.io/cuphead-memory-cards/"
+        "checked": "2026-12-13",
+        "final_url": "https://tolgab35.github.io/cuphead-memory-cards/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.7917,
+          "idle_motion": 0,
+          "input_motion": 0.0161,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "tolgab35",
@@ -91782,15 +91962,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://jeiel85.github.io/frost-fortress-30days/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://jeiel85.github.io/frost-fortress-30days/"
+        "checked": "2026-12-13",
+        "final_url": "https://jeiel85.github.io/frost-fortress-30days/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.1389,
+          "idle_motion": 0.0134,
+          "input_motion": 0.0257,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "jeiel85",
@@ -93904,15 +94093,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
-      "url": "https://neon-drift.alexanderluo.com",
-      "embed": true,
-      "mode": "embed",
+      "url": "https://neon-drift.alexanderluo.com/",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://neon-drift.alexanderluo.com"
+        "checked": "2026-12-13",
+        "final_url": "https://neon-drift.alexanderluo.com/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.0486,
+          "idle_motion": 0,
+          "input_motion": 0.0272,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "alexanderluo666",
@@ -95505,15 +95703,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
-      "url": "https://slop-dungeon.vercel.app",
-      "embed": true,
-      "mode": "embed",
+      "url": "https://slop-dungeon.vercel.app/",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://slop-dungeon.vercel.app"
+        "checked": "2026-12-13",
+        "final_url": "https://slop-dungeon.vercel.app/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.1111,
+          "idle_motion": 0.008,
+          "input_motion": 0.0102,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "felixpalingan",
@@ -98210,15 +98417,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://s3-d1.github.io/beltline-panic/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://s3-d1.github.io/beltline-panic/"
+        "checked": "2026-12-13",
+        "final_url": "https://s3-d1.github.io/beltline-panic/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.3333,
+          "idle_motion": 0,
+          "input_motion": 0.3053,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "S3-D1",
@@ -98645,15 +98861,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://cat-shooter.vercel.app/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://cat-shooter.vercel.app/"
+        "checked": "2026-12-13",
+        "final_url": "https://cat-shooter.vercel.app/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.7014,
+          "idle_motion": 0.0306,
+          "input_motion": 0.0312,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "dkozhukhar",
@@ -98918,15 +99143,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://jeiel85.github.io/crying-suns/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://jeiel85.github.io/crying-suns/"
+        "checked": "2026-12-13",
+        "final_url": "https://jeiel85.github.io/crying-suns/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.0764,
+          "idle_motion": 0,
+          "input_motion": 0.0005,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "jeiel85",
@@ -100213,16 +100447,25 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://gingerman.markusfisch.de/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "httpsFromHttp": true,
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://gingerman.markusfisch.de/"
+        "checked": "2026-12-13",
+        "final_url": "https://gingerman.markusfisch.de/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.1667,
+          "idle_motion": 0.0018,
+          "input_motion": 0.0018,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "markusfisch",
@@ -100292,15 +100535,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://gobblet.giga-school.com/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://gobblet.giga-school.com/"
+        "checked": "2026-12-13",
+        "final_url": "https://gobblet.giga-school.com/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.7708,
+          "idle_motion": 0,
+          "input_motion": 0.0311,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "GIGAyama",
@@ -100487,15 +100739,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://omercanbasboga.github.io/hollowmere-vigil/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://omercanbasboga.github.io/hollowmere-vigil/"
+        "checked": "2026-12-13",
+        "final_url": "https://omercanbasboga.github.io/hollowmere-vigil/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.1458,
+          "idle_motion": 0.006,
+          "input_motion": 0.0572,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "Omercanbasboga",
@@ -100526,15 +100787,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://w0rldwid3vib3s.github.io/hollowpath/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://w0rldwid3vib3s.github.io/hollowpath/"
+        "checked": "2026-12-13",
+        "final_url": "https://w0rldwid3vib3s.github.io/hollowpath/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.0208,
+          "idle_motion": 0,
+          "input_motion": 0.0963,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "w0rldwid3vib3s",
@@ -101390,15 +101660,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
-      "url": "https://js13kgames.com/entries/the-mongol-horde/",
-      "embed": true,
-      "mode": "embed",
+      "url": "https://reece-bennett.github.io/js13k2023/",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://js13kgames.com/entries/the-mongol-horde/"
+        "checked": "2026-12-13",
+        "final_url": "https://reece-bennett.github.io/js13k2023/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.625,
+          "idle_motion": 0,
+          "input_motion": 0.0394,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "reece-bennett",
@@ -102801,15 +103080,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://hhsw.de/sites/proto/js13k2023/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://hhsw.de/sites/proto/js13k2023/"
+        "checked": "2026-12-13",
+        "final_url": "https://hhsw.de/sites/proto/js13k2023/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.7083,
+          "idle_motion": 0,
+          "input_motion": 0.0009,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "markusfisch",
@@ -102879,16 +103167,25 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://hhsw.de/sites/proto/NineLives/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "httpsFromHttp": true,
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://hhsw.de/sites/proto/NineLives/"
+        "checked": "2026-12-13",
+        "final_url": "https://hhsw.de/sites/proto/NineLives/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.1736,
+          "idle_motion": 0,
+          "input_motion": 0.0057,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "markusfisch",
@@ -103231,15 +103528,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://pixijs-space-game.vercel.app/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://pixijs-space-game.vercel.app/"
+        "checked": "2026-12-13",
+        "final_url": "https://pixijs-space-game.vercel.app/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.3056,
+          "idle_motion": 0,
+          "input_motion": 0.0267,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "MehmetBozkir",
@@ -103859,15 +104165,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
-      "url": "https://sakura-memory-game.vercel.app",
-      "embed": true,
-      "mode": "embed",
+      "url": "https://sakura-memory-game.vercel.app/",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://sakura-memory-game.vercel.app"
+        "checked": "2026-12-13",
+        "final_url": "https://sakura-memory-game.vercel.app/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.9931,
+          "idle_motion": 0,
+          "input_motion": 0.3851,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "itscacauinpt",
@@ -104329,15 +104644,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://spacechakra.github.io/signal-defense-2600-lite/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://spacechakra.github.io/signal-defense-2600-lite/"
+        "checked": "2026-12-13",
+        "final_url": "https://spacechakra.github.io/signal-defense-2600-lite/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0,
+          "idle_motion": 0,
+          "input_motion": 0.1044,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "SpaceChakra",
@@ -104563,15 +104887,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://lukelawlor.codeberg.page/software/soupdl/index.html",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://lukelawlor.codeberg.page/software/soupdl/index.html"
+        "checked": "2026-12-13",
+        "final_url": "https://lukelawlor.codeberg.page/software/soupdl/index.html",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.7361,
+          "idle_motion": 0.0805,
+          "input_motion": 0.077,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "lukelawlor",
@@ -104957,15 +105290,24 @@
     "created": "",
     "topics": [],
     "default_branch": "",
-    "playable": true,
+    "playable": false,
     "play": {
       "url": "https://lizihao449.github.io/tank-battle/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://lizihao449.github.io/tank-battle/"
+        "checked": "2026-12-13",
+        "final_url": "https://lizihao449.github.io/tank-battle/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.2222,
+          "idle_motion": 0.0006,
+          "input_motion": 0.0021,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
     "author": "lizihao449",
@@ -121900,16 +122242,25 @@
     "origin": "hunt4",
     "stars": 1449,
     "play": {
-      "url": "https://handle.antfu.me",
-      "embed": true,
-      "mode": "embed",
+      "url": "https://handle.antfu.me/",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://handle.antfu.me"
+        "checked": "2026-12-13",
+        "final_url": "https://handle.antfu.me/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.0833,
+          "idle_motion": 0.0012,
+          "input_motion": 0.0515,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "Bingeljell/image-to-3dlab",
@@ -122759,15 +123110,24 @@
     "stars": 1014,
     "play": {
       "url": "https://mitallast.github.io/diablo-js/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://mitallast.github.io/diablo-js/"
+        "checked": "2026-12-13",
+        "final_url": "https://mitallast.github.io/diablo-js/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.6944,
+          "idle_motion": 0.0064,
+          "input_motion": 0.0099,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "andymeneely/squib",
@@ -125840,15 +126200,24 @@
     "stars": 472,
     "play": {
       "url": "https://alexjlockwood.github.io/compose-multiplatform-2048/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://alexjlockwood.github.io/compose-multiplatform-2048/"
+        "checked": "2026-12-13",
+        "final_url": "https://alexjlockwood.github.io/compose-multiplatform-2048/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.4444,
+          "idle_motion": 0,
+          "input_motion": 0.0838,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "Cledersonbc/tic-tac-toe-minimax",
@@ -126425,15 +126794,24 @@
     "stars": 397,
     "play": {
       "url": "https://octokatherine.github.io/word-master/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://octokatherine.github.io/word-master/"
+        "checked": "2026-12-13",
+        "final_url": "https://octokatherine.github.io/word-master/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.0208,
+          "idle_motion": 0,
+          "input_motion": 0.0541,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "Moonlight-Panel/Moonlight",
@@ -127790,15 +128168,24 @@
     "stars": 299,
     "play": {
       "url": "https://yangyunhe369.github.io/h5-game-blockBreaker/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://yangyunhe369.github.io/h5-game-blockBreaker/"
+        "checked": "2026-12-13",
+        "final_url": "https://yangyunhe369.github.io/h5-game-blockBreaker/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.6806,
+          "idle_motion": 0,
+          "input_motion": 0.0017,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "sidhant947/Puzzle",
@@ -128102,15 +128489,24 @@
     "stars": 286,
     "play": {
       "url": "https://ml-games.tomasz-rewak.com/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://ml-games.tomasz-rewak.com/"
+        "checked": "2026-12-13",
+        "final_url": "https://ml-games.tomasz-rewak.com/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.5417,
+          "idle_motion": 0.251,
+          "input_motion": 0.0085,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "WohlSoft/Moondust-Project",
@@ -129155,15 +129551,24 @@
     "stars": 244,
     "play": {
       "url": "https://packtpublishing.github.io/Game-Development-with-Rust-and-WebAssembly/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://packtpublishing.github.io/Game-Development-with-Rust-and-WebAssembly/"
+        "checked": "2026-12-13",
+        "final_url": "https://packtpublishing.github.io/Game-Development-with-Rust-and-WebAssembly/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.4375,
+          "idle_motion": 0.0028,
+          "input_motion": 0.134,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "ecklf/flutters",
@@ -131261,15 +131666,24 @@
     "stars": 192,
     "play": {
       "url": "https://pacman-e281c.firebaseapp.com/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://pacman-e281c.firebaseapp.com/"
+        "checked": "2026-12-13",
+        "final_url": "https://pacman-e281c.firebaseapp.com/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.0556,
+          "idle_motion": 0.0008,
+          "input_motion": 0.0612,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "gue-ni/OpenGL_Flightsim",
@@ -134147,15 +134561,24 @@
     "stars": 147,
     "play": {
       "url": "https://ruben3d.github.io/retroflightsim/dist/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://ruben3d.github.io/retroflightsim/dist/"
+        "checked": "2026-12-13",
+        "final_url": "https://ruben3d.github.io/retroflightsim/dist/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.625,
+          "idle_motion": 0,
+          "input_motion": 0.1855,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "tchx84/Gameeky",
@@ -134459,15 +134882,24 @@
     "stars": 140,
     "play": {
       "url": "https://flynngao.github.io/FlappyTube/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
         "checked": "2026-12-13",
-        "final_url": "https://flynngao.github.io/FlappyTube/"
+        "final_url": "https://flynngao.github.io/FlappyTube/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.4306,
+          "idle_motion": 0,
+          "input_motion": 0.0412,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "geckosio/phaser3-multiplayer-game-example",
@@ -136525,16 +136957,25 @@
     "origin": "hunt4",
     "stars": 108,
     "play": {
-      "url": "https://steve.fi/Software/lighthouse/",
-      "embed": true,
-      "mode": "embed",
+      "url": "https://steve.fi/software/lighthouse/",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://steve.fi/Software/lighthouse/"
+        "checked": "2026-12-13",
+        "final_url": "https://steve.fi/software/lighthouse/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.4236,
+          "idle_motion": 0.0189,
+          "input_motion": 0.2152,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "philipborg/CubeShuffle",
@@ -136720,16 +137161,25 @@
     "origin": "hunt4",
     "stars": 105,
     "play": {
-      "url": "https://www.seedsgame.com",
-      "embed": true,
-      "mode": "embed",
+      "url": "https://seedsgame.com/",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://www.seedsgame.com"
+        "checked": "2026-12-13",
+        "final_url": "https://seedsgame.com/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.0417,
+          "idle_motion": 0.0173,
+          "input_motion": 0.0184,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "the-butterfly-effect/tbe",
@@ -139763,15 +140213,24 @@
     "stars": 82,
     "play": {
       "url": "https://endlessm.github.io/moddable-platformer/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://endlessm.github.io/moddable-platformer/"
+        "checked": "2026-12-13",
+        "final_url": "https://endlessm.github.io/moddable-platformer/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.6944,
+          "idle_motion": 0.0075,
+          "input_motion": 0.0283,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "YeyingLab/SCOPE",
@@ -140425,16 +140884,25 @@
     "origin": "hunt4",
     "stars": 79,
     "play": {
-      "url": "https://geoquest.gg",
-      "embed": true,
-      "mode": "embed",
+      "url": "https://geoquest.gg/",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://geoquest.gg"
+        "checked": "2026-12-13",
+        "final_url": "https://geoquest.gg/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.4375,
+          "idle_motion": 0.2768,
+          "input_motion": 0.0052,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "Steve245270533/character-simulator",
@@ -141050,15 +141518,24 @@
     "stars": 75,
     "play": {
       "url": "https://anubisthejackle.github.io/2048-Deep-Learning/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
         "checked": "2026-12-13",
-        "final_url": "https://anubisthejackle.github.io/2048-Deep-Learning/"
+        "final_url": "https://anubisthejackle.github.io/2048-Deep-Learning/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.2361,
+          "idle_motion": 0,
+          "input_motion": 0.0297,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "playhex/playhex",
@@ -141167,15 +141644,24 @@
     "stars": 74,
     "play": {
       "url": "https://legends2k.github.io/2d-fov/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://legends2k.github.io/2d-fov/"
+        "checked": "2026-12-13",
+        "final_url": "https://legends2k.github.io/2d-fov/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.0556,
+          "idle_motion": 0,
+          "input_motion": 0.0225,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "iamschulz/attacke",
@@ -142337,15 +142823,24 @@
     "stars": 67,
     "play": {
       "url": "https://sadanandpai.github.io/sudoku-solver/dist/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://sadanandpai.github.io/sudoku-solver/dist/"
+        "checked": "2026-12-13",
+        "final_url": "https://sadanandpai.github.io/sudoku-solver/dist/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.1042,
+          "idle_motion": 0,
+          "input_motion": 0.001,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "rbourgeat/ImpAI",
@@ -142688,15 +143183,24 @@
     "stars": 65,
     "play": {
       "url": "https://aj-r.github.io/2048-AI/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
         "checked": "2026-12-13",
-        "final_url": "https://aj-r.github.io/2048-AI/"
+        "final_url": "https://aj-r.github.io/2048-AI/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.4375,
+          "idle_motion": 0.1128,
+          "input_motion": 0.1144,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "Hcoder10/blocksfield",
@@ -143350,16 +143854,25 @@
     "origin": "hunt4",
     "stars": 64,
     "play": {
-      "url": "https://finger-dancer.vercel.app",
-      "embed": true,
-      "mode": "embed",
+      "url": "https://finger-dancer.vercel.app/",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://finger-dancer.vercel.app"
+        "checked": "2026-12-13",
+        "final_url": "https://finger-dancer.vercel.app/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.0556,
+          "idle_motion": 0,
+          "input_motion": 0.2175,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "tiny-devs/tiny-dungeon-online",
@@ -144053,15 +144566,24 @@
     "stars": 61,
     "play": {
       "url": "https://murhafsousli.github.io/runman/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://murhafsousli.github.io/runman/"
+        "checked": "2026-12-13",
+        "final_url": "https://murhafsousli.github.io/runman/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.8611,
+          "idle_motion": 0.0029,
+          "input_motion": 0.0103,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "jackyef/kotla",
@@ -145379,15 +145901,24 @@
     "stars": 56,
     "play": {
       "url": "https://chloeliang.github.io/rhythm-game/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://chloeliang.github.io/rhythm-game/"
+        "checked": "2026-12-13",
+        "final_url": "https://chloeliang.github.io/rhythm-game/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.4097,
+          "idle_motion": 0,
+          "input_motion": 0.0145,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "sjbrown/togetherness",
@@ -145418,15 +145949,24 @@
     "stars": 55,
     "play": {
       "url": "https://sjbrown.github.io/togetherness/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://sjbrown.github.io/togetherness/"
+        "checked": "2026-12-13",
+        "final_url": "https://sjbrown.github.io/togetherness/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.0556,
+          "idle_motion": 0,
+          "input_motion": 0.0155,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "knightyun/maze-game",
@@ -145457,15 +145997,24 @@
     "stars": 55,
     "play": {
       "url": "https://knightyun.github.io/maze-game/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://knightyun.github.io/maze-game/"
+        "checked": "2026-12-13",
+        "final_url": "https://knightyun.github.io/maze-game/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.4722,
+          "idle_motion": 0,
+          "input_motion": 0.2203,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "corbamico/bevy-tetris",
@@ -146314,16 +146863,25 @@
     "origin": "hunt4",
     "stars": 51,
     "play": {
-      "url": "https://roguelike.statico.io",
-      "embed": true,
-      "mode": "embed",
+      "url": "https://roguelike.statico.io/",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://roguelike.statico.io"
+        "checked": "2026-12-13",
+        "final_url": "https://roguelike.statico.io/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.1111,
+          "idle_motion": 0,
+          "input_motion": 0.1542,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "jtsiomb/termtris",
@@ -147134,15 +147692,24 @@
     "stars": 49,
     "play": {
       "url": "https://vue-pokemon-memory-game.vinicius73.dev/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://vue-pokemon-memory-game.vinicius73.dev/"
+        "checked": "2026-12-13",
+        "final_url": "https://vue-pokemon-memory-game.vinicius73.dev/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.0347,
+          "idle_motion": 0,
+          "input_motion": 0.0417,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "victorqribeiro/googol",
@@ -147953,15 +148520,24 @@
     "stars": 47,
     "play": {
       "url": "https://irh.github.io/asteroids/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://irh.github.io/asteroids/"
+        "checked": "2026-12-13",
+        "final_url": "https://irh.github.io/asteroids/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0,
+          "idle_motion": 0.0115,
+          "input_motion": 0.0113,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "ismyrnow/Go",
@@ -148108,16 +148684,25 @@
     "origin": "hunt4",
     "stars": 47,
     "play": {
-      "url": "https://dwordly.fun",
-      "embed": true,
-      "mode": "embed",
+      "url": "https://dwordly.fun/",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://dwordly.fun"
+        "checked": "2026-12-13",
+        "final_url": "https://dwordly.fun/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.2083,
+          "idle_motion": 0,
+          "input_motion": 0.1733,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "Brainicism/KMQ_Discord",
@@ -148889,15 +149474,24 @@
     "stars": 44,
     "play": {
       "url": "https://mathsfans.github.io/Tchisla/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://mathsfans.github.io/Tchisla/"
+        "checked": "2026-12-13",
+        "final_url": "https://mathsfans.github.io/Tchisla/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.3889,
+          "idle_motion": 0,
+          "input_motion": 0.1157,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "taniarascia/tictactoe",
@@ -149669,15 +150263,24 @@
     "stars": 42,
     "play": {
       "url": "https://theajack.github.io/piano/",
-      "embed": true,
-      "mode": "embed",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://theajack.github.io/piano/"
+        "checked": "2026-12-13",
+        "final_url": "https://theajack.github.io/piano/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0,
+          "idle_motion": 0,
+          "input_motion": 0.0006,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "andordavoti/tic-tac-toe-app",
@@ -150019,16 +150622,25 @@
     "origin": "hunt4",
     "stars": 41,
     "play": {
-      "url": "https://gungi.io",
-      "embed": true,
-      "mode": "embed",
+      "url": "https://www.gungi.io/",
+      "embed": false,
+      "mode": "link",
       "proof": {
         "status": 200,
-        "checked": "2026-12-12",
-        "final_url": "https://gungi.io"
+        "checked": "2026-12-13",
+        "final_url": "https://www.gungi.io/",
+        "canvas": true,
+        "render": true,
+        "recovery": {
+          "coverage": 0.0625,
+          "idle_motion": 0.0011,
+          "input_motion": 0.3397,
+          "framing": "allowed",
+          "checked_by": "tools/recover_play.js"
+        }
       }
     },
-    "playable": true
+    "playable": false
   },
   {
     "repo": "lufte/lona",
